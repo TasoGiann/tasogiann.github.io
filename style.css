@@ -119,3 +119,43 @@ main { max-width: 1040px; margin: 0 auto; padding: 0 clamp(1rem, 5vw, 2rem); }
   nav { gap: .8rem; }
   nav a { font-size: .85rem; }
 }
+
+/* news page */
+nav a.current { color: var(--text); }
+.page-title { font-size: clamp(2rem, 5vw, 2.8rem); margin: 0 0 .6rem; letter-spacing: -.02em; }
+.news-page { border-top: 0; padding-top: 2.5rem; }
+
+.ticker {
+  display: flex; align-items: center; gap: .8rem;
+  background: #0e141b; border-bottom: 1px solid var(--line);
+  padding: .55rem clamp(1rem, 5vw, 3rem); overflow: hidden;
+}
+.ticker-label {
+  flex: none; display: flex; align-items: center; gap: .4rem;
+  font-size: .75rem; font-weight: 600; color: #ff5d5d;
+}
+.live-dot { width: 8px; height: 8px; border-radius: 50%; background: #ff5d5d; animation: pulse 1.6s infinite; }
+@keyframes pulse { 0%, 100% { opacity: 1; } 50% { opacity: .25; } }
+.ticker-track {
+  flex: 1; overflow: hidden;
+  -webkit-mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+          mask-image: linear-gradient(90deg, transparent, #000 4%, #000 96%, transparent);
+}
+.ticker-items {
+  display: inline-flex; align-items: center; gap: 1.2rem; white-space: nowrap;
+  font-size: .88rem; animation: scroll linear infinite; animation-duration: 60s;
+}
+.ticker-items:hover { animation-play-state: paused; }
+.ticker-items a { color: var(--text); }
+.ticker-items .src { color: var(--accent); font-family: "JetBrains Mono", monospace; font-size: .78rem; margin-right: .3rem; }
+.ticker-items .sep { color: var(--line); }
+@keyframes scroll { from { transform: translateX(0); } to { transform: translateX(-50%); } }
+@media (prefers-reduced-motion: reduce) { .ticker-items { animation: none; } }
+
+/* about photo */
+.side { display: flex; flex-direction: column; gap: 1rem; align-self: start; }
+.avatar {
+  width: 100%; max-width: 320px; height: auto; aspect-ratio: 1; object-fit: cover;
+  border-radius: var(--radius); border: 1px solid var(--line); margin: 0 auto;
+}
+.facts .v a { word-break: break-all; }

@@ -16,7 +16,7 @@
     <nav>
       <a href="#portfolio">Portfolio</a>
       <a href="#about">About</a>
-      <a href="#news">Cyber News</a>
+      <a href="news.html" target="_blank" rel="noopener">Cyber News ↗</a>
     </nav>
   </header>
 
@@ -65,33 +65,27 @@
           <p>I'm now moving into cybersecurity, aiming to start as a <strong>SOC Tier 1 analyst</strong> and grow towards <strong>Digital Forensics &amp; Incident Response</strong>. Most of my evenings go into my home lab: generating activity, catching it in the logs and documenting what a defender would actually see.</p>
           <p>What drives me: using investigative skills to protect people who can't protect themselves.</p>
         </div>
-        <aside class="facts mono">
+        <aside class="side">
+          <img class="avatar" src="assets/tasos.jpg" alt="Photo of Anastasios Giannoulis" width="640" height="640">
+          <div class="facts mono">
           <div><span class="k">location</span><span class="v">Greece · remote-friendly</span></div>
           <div><span class="k">focus</span><span class="v">SOC · detection · DFIR</span></div>
           <div><span class="k">tools</span><span class="v">Splunk, Sysmon, Linux, Windows</span></div>
           <div><span class="k">languages</span><span class="v">Greek, English</span></div>
           <div><span class="k">thm</span><span class="v">TasosCybersec</span></div>
           <div><span class="k">htb</span><span class="v">TasosDFIR</span></div>
-          <!-- TODO: put your real email -->
-          <div><span class="k">contact</span><span class="v"><a href="mailto:you@example.com">you@example.com</a></span></div>
+          <div><span class="k">contact</span><span class="v"><a href="mailto:tasos.giannoulis@proton.me">tasos.giannoulis@proton.me</a></span></div>
+          </div>
         </aside>
       </div>
-    </section>
-
-    <!-- 3. NEWS -->
-    <section id="news" class="section">
-      <h2><span class="num mono">03</span> Cyber News</h2>
-      <p class="muted">Pulled automatically every few hours from public security feeds. <span id="news-updated" class="mono"></span></p>
-      <div id="news-filters" class="filters"></div>
-      <ol id="news-list" class="news"><li class="muted">Loading…</li></ol>
     </section>
   </main>
 
   <footer class="footer mono">
     <span>© <span id="year"></span> Anastasios Giannoulis</span>
-    <span class="dim">Headlines link to their original publishers.</span>
+    <a href="news.html" target="_blank" rel="noopener">Cyber News ↗</a>
   </footer>
 
-  <script src="app.js"></script>
+  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
 </body>
 </html>

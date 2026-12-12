@@ -1,11 +1,11 @@
 # Personal site: Portfolio · About · Cyber News
 
-Στατικό site για GitHub Pages. Οι ειδήσεις ανανεώνονται αυτόματα κάθε 4 ώρες μέσω GitHub Actions.
+Στατικό site για GitHub Pages. Οι ειδήσεις ανανεώνονται αυτόματα κάθε 1 ώρα μέσω GitHub Actions.
 
 ## Αρχεία
 - `index.html`, `style.css`, `app.js`: η σελίδα
 - `scripts/fetch_news.py`: μαζεύει τα RSS feeds και γράφει το `data/news.json`
-- `.github/workflows/update-news.yml`: τρέχει το script κάθε 4 ώρες
+- `.github/workflows/update-news.yml`: τρέχει το script κάθε 1 ώρα
 - `CNAME`: (θα προστεθεί) το domain σου
 
 ## Πριν το ανεβάσεις

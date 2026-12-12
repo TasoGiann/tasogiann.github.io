@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Cyber News | Anastasios Giannoulis</title>
+  <meta name="description" content="Live cybersecurity headlines from public security feeds, updated every hour.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <header class="topbar">
+    <a class="brand" href="index.html"><span class="prompt">$</span> tasos<span class="dim">@soc</span></a>
+    <nav>
+      <a href="index.html#portfolio">Portfolio</a>
+      <a href="index.html#about">About</a>
+      <a href="news.html" class="current">Cyber News</a>
+    </nav>
+  </header>
+
+  <div class="ticker" aria-label="Latest headlines">
+    <span class="ticker-label mono"><span class="live-dot"></span>LIVE</span>
+    <div class="ticker-track"><div id="ticker-items" class="ticker-items"></div></div>
+  </div>
+
+  <main>
+    <section class="section news-page">
+      <p class="eyebrow mono">// threat feed</p>
+      <h1 class="page-title">Cyber News</h1>
+      <p class="muted">Headlines from public security feeds, refreshed every hour. This page reloads new items on its own. <span id="news-updated" class="mono"></span></p>
+      <div id="news-filters" class="filters"></div>
+      <ol id="news-list" class="news"><li class="muted">Loading…</li></ol>
+    </section>
+  </main>
+
+  <footer class="footer mono">
+    <span>© <span id="year"></span> Anastasios Giannoulis</span>
+    <span class="dim">Headlines link to their original publishers.</span>
+  </footer>
+
+  <script src="news.js"></script>
+</body>
+</html>

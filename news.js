@@ -4,13 +4,17 @@
   const list = document.getElementById("news-list");
   const filters = document.getElementById("news-filters");
   const updatedEl = document.getElementById("news-updated");
-  const PAGE = 15;
+  const ticker = document.getElementById("ticker-items");
+  const PAGE = 20;
+  const REFRESH_MS = 5 * 60 * 1000; // re-check for new headlines every 5 minutes
   let items = [];
   let active = "All";
   let shown = PAGE;
+  let lastUpdated = null;
 
   const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
     ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
 
   const ago = (iso) => {
     if (!iso) return "";
@@ -21,7 +25,16 @@
     return new Date(iso).toLocaleDateString("en-GB", { day: "numeric", month: "short" });
   };
 
-  const safeUrl = (u) => (/^https?:\/\//i.test(u) ? u : "#");
+  function renderTicker() {
+    const top = items.slice(0, 15);
+    if (!top.length) { ticker.innerHTML = `<span class="muted">Waiting for the first update…</span>`; return; }
+    const html = top.map((i) =>
+      `<a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer"><span class="src">${esc(i.source)}</span> ${esc(i.title)}</a>`
+    ).join('<span class="sep">◆</span>');
+    // the list is duplicated so the scroll loops without a gap
+    ticker.innerHTML = html + '<span class="sep">◆</span>' + html;
+    ticker.style.animationDuration = `${Math.max(top.length * 7, 40)}s`;
+  }
 
   function renderFilters() {
     const sources = ["All", ...new Set(items.map((i) => i.source))];
@@ -29,14 +42,14 @@
       .map((s) => `<button class="${s === active ? "active" : ""}" data-s="${esc(s)}">${esc(s)}</button>`)
       .join("");
     filters.querySelectorAll("button").forEach((b) =>
-      b.addEventListener("click", () => { active = b.dataset.s; shown = PAGE; render(); }));
+      b.addEventListener("click", () => { active = b.dataset.s; shown = PAGE; renderList(); }));
   }
 
-  function render() {
+  function renderList() {
     renderFilters();
     const view = active === "All" ? items : items.filter((i) => i.source === active);
     if (!view.length) {
-      list.innerHTML = `<li class="muted">No headlines yet. The first update runs within a few hours.</li>`;
+      list.innerHTML = `<li class="muted">No headlines yet. The feed updates every hour.</li>`;
       return;
     }
     list.innerHTML = view.slice(0, shown).map((i) => `
@@ -48,17 +61,25 @@
       const li = document.createElement("li");
       li.className = "more";
       li.innerHTML = `<button class="btn">Show more</button>`;
-      li.querySelector("button").onclick = () => { shown += PAGE; render(); };
+      li.querySelector("button").onclick = () => { shown += PAGE; renderList(); };
       list.appendChild(li);
     }
   }
 
-  fetch("data/news.json", { cache: "no-store" })
-    .then((r) => r.json())
-    .then((data) => {
-      items = data.items || [];
-      if (data.updated) updatedEl.textContent = `Last update: ${ago(data.updated)}.`;
-      render();
-    })
-    .catch(() => { list.innerHTML = `<li class="muted">News feed unavailable right now.</li>`; });
+  function load() {
+    fetch(`data/news.json?t=${Date.now()}`, { cache: "no-store" })
+      .then((r) => r.json())
+      .then((data) => {
+        if (data.updated) updatedEl.textContent = `Last update: ${ago(data.updated)}.`;
+        if (data.updated === lastUpdated && items.length) return; // nothing new
+        lastUpdated = data.updated;
+        items = data.items || [];
+        renderTicker();
+        renderList();
+      })
+      .catch(() => { if (!items.length) list.innerHTML = `<li class="muted">News feed unavailable right now.</li>`; });
+  }
+
+  load();
+  setInterval(load, REFRESH_MS);
 })();
