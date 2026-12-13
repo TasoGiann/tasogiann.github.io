@@ -1,7 +1,56 @@
 {
-  "updated": "2026-12-12T09:45:15+00:00",
+  "updated": "2026-12-13T02:02:46+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "EVE Online data breach exposes players' real-world identities",
+      "link": "https://www.bleepingcomputer.com/news/security/eve-online-data-breach-exposes-players-real-world-identities/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "published": "2026-12-12T17:50:56+00:00"
+    },
+    {
+      "title": "AI-powered cyberattacks can be disrupted by Tetris, Breakout",
+      "link": "https://www.bleepingcomputer.com/news/security/ai-powered-cyberattacks-can-be-disrupted-by-tetris-breakout/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "published": "2026-12-12T15:16:54+00:00"
+    },
+    {
+      "title": "Mobile Apps Are on the Front Line of Financial Cybercrime",
+      "link": "https://www.bleepingcomputer.com/news/security/mobile-apps-are-on-the-front-line-of-financial-cybercrime/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "published": "2026-12-12T14:10:19+00:00"
+    },
+    {
+      "title": "Ledger Urges Affected Users to Move Funds as Signing Flaw Risks Private Keys in 8 Crypto Apps",
+      "link": "https://thehackernews.com/2026/12/ledger-urges-affected-users-to-move.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "published": "2026-12-12T11:48:35+00:00"
+    },
+    {
+      "title": "HashiCorp Confirms HCP Terraform Breach Impacted Customers as Service Remains Offline",
+      "link": "https://thehackernews.com/2026/12/hashicorp-confirms-hcp-terraform-breach.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "published": "2026-12-12T10:53:27+00:00"
+    },
+    {
+      "title": "NemesIIS Hackers Use ARTEX AI to Hunt for ASP.NET Keys That Could Preserve Post-Patch Access",
+      "link": "https://thehackernews.com/2026/12/nemesiis-hackers-use-artex-ai-to-hunt.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "published": "2026-12-12T10:10:06+00:00"
+    },
+    {
+      "title": "Microsoft Details ShadowWraith Windows Backdoor That Compiles and Runs C# in Memory",
+      "link": "https://thehackernews.com/2026/12/microsoft-details-shadowwraith-windows.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "published": "2026-12-12T09:44:28+00:00"
+    },
     {
       "title": "International Police Take Down Chaos Ransomware, Arrest 4",
       "link": "https://www.darkreading.com/threat-intelligence/police-take-down-chaos-ransomware-arrest-4",
@@ -136,20 +185,6 @@
       "published": "2026-12-11T12:00:00+00:00"
     },
     {
-      "title": "GitHub says hackers breached 4,300 internal repos in May incident",
-      "link": "https://www.bleepingcomputer.com/news/security/github-says-hackers-breached-4-300-internal-repos-in-may-incident/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "published": "2026-12-11T10:58:58+00:00"
-    },
-    {
-      "title": "F5 warns of BIG-IP APM, AI security zero-days exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/f5-patches-big-ip-apm-ai-security-flaws-exploited-as-zero-days/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "published": "2026-12-11T09:34:17+00:00"
-    },
-    {
       "title": "SharePoint 0-Day Exploited 2 Months Pre-Patch, NetScaler Hit With Firmware-Resistant Bootkit",
       "link": "https://thehackernews.com/2026/12/sharepoint-0-day-exploited-2-months-pre.html",
       "source": "The Hacker News",
@@ -157,46 +192,11 @@
       "published": "2026-12-11T09:19:37+00:00"
     },
     {
-      "title": "Microsoft confirms Windows Hello issues after December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-confirms-windows-hello-issues-after-december-updates/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "published": "2026-12-11T08:23:15+00:00"
-    },
-    {
       "title": "GitLab Quietly Shipped Hidden Instructions for AI Agents, Pointing Them to a File It Controls",
       "link": "https://thehackernews.com/2026/12/gitlab-quietly-shipped-hidden.html",
       "source": "The Hacker News",
       "tag": "news",
       "published": "2026-12-11T08:13:21+00:00"
-    },
-    {
-      "title": "Thai Opposition Leader's iPhone Hacked With Spyware Built to Survive Reboots and iOS Updates",
-      "link": "https://thehackernews.com/2026/12/thai-opposition-leaders-iphone-hacked.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "published": "2026-12-11T07:19:57+00:00"
-    },
-    {
-      "title": "Citrix Patches Six Critical NetScaler Flaws That Could Allow RCE and Authentication Bypass",
-      "link": "https://thehackernews.com/2026/12/citrix-patches-six-critical-netscaler.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "published": "2026-12-11T07:06:30+00:00"
-    },
-    {
-      "title": "Hackers Use Malicious Chrome Extension to Hijack Bank Transfers and Hide Payment Fraud",
-      "link": "https://thehackernews.com/2026/12/hackers-use-malicious-chrome-extension.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "published": "2026-12-11T06:35:13+00:00"
-    },
-    {
-      "title": "Microsoft Issues Emergency Patch for Another Actively Exploited IIS RCE Vulnerability",
-      "link": "https://thehackernews.com/2026/12/microsoft-releases-emergency-patch-for.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "published": "2026-12-11T05:03:54+00:00"
     },
     {
       "title": "ISC Stormcast For Friday, December 11th, 2026 https://isc.sans.edu/podcastdetail/10214, (Fri, Dec 11th)",
