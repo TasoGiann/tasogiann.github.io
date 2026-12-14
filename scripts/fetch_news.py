@@ -12,19 +12,27 @@ from datetime import datetime, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
+GNEWS_GR = ("https://news.google.com/rss/search?q=%CE%BA%CF%85%CE%B2%CE%B5%CF%81%CE%BD%CE%BF%CE%B1%CF%83%CF%86%CE%AC%CE%BB%CE%B5%CE%B9%CE%B1"
+            "+OR+%CE%BA%CF%85%CE%B2%CE%B5%CF%81%CE%BD%CE%BF%CE%B5%CF%80%CE%AF%CE%B8%CE%B5%CF%83%CE%B7"
+            "+OR+%CE%BA%CF%85%CE%B2%CE%B5%CF%81%CE%BD%CE%BF%CE%AD%CE%B3%CE%BA%CE%BB%CE%B7%CE%BC%CE%B1"
+            "&hl=el&gl=GR&ceid=GR:el")  # κυβερνοασφάλεια OR κυβερνοεπίθεση OR κυβερνοέγκλημα
+
 FEEDS = [
-    # (display name, tag, feed URL)
-    ("The Hacker News", "news", "https://feeds.feedburner.com/TheHackersNews"),
-    ("BleepingComputer", "news", "https://www.bleepingcomputer.com/feed/"),
-    ("Krebs on Security", "news", "https://krebsonsecurity.com/feed/"),
-    ("Dark Reading", "news", "https://www.darkreading.com/rss.xml"),
-    ("SANS ISC", "threat-intel", "https://isc.sans.edu/rssfeed.xml"),
-    ("The DFIR Report", "dfir", "https://thedfirreport.com/feed/"),
-    ("CISA Advisories", "advisory", "https://www.cisa.gov/cybersecurity-advisories/all.xml"),
+    # (display name, tag, feed URL, language)
+    ("The Hacker News", "news", "https://feeds.feedburner.com/TheHackersNews", "en"),
+    ("BleepingComputer", "news", "https://www.bleepingcomputer.com/feed/", "en"),
+    ("Krebs on Security", "news", "https://krebsonsecurity.com/feed/", "en"),
+    ("Dark Reading", "news", "https://www.darkreading.com/rss.xml", "en"),
+    ("SANS ISC", "threat-intel", "https://isc.sans.edu/rssfeed.xml", "en"),
+    ("The DFIR Report", "dfir", "https://thedfirreport.com/feed/", "en"),
+    ("CISA Advisories", "advisory", "https://www.cisa.gov/cybersecurity-advisories/all.xml", "en"),
+    # Greek
+    ("SecNews", "security", "https://www.secnews.gr/category/security/feed/", "el"),
+    ("Google News GR", "news", GNEWS_GR, "el"),
 ]
 
-PER_SOURCE = 10      # newest items kept per source
-TOTAL = 60           # total items written to the page
+PER_SOURCE = {"en": 10, "el": 25}   # newest items kept per source
+TOTAL = {"en": 60, "el": 40}        # items kept per language
 OUT = Path(__file__).resolve().parent.parent / "data" / "news.json"
 UA = "Mozilla/5.0 (personal portfolio news fetcher)"
 
@@ -65,7 +73,7 @@ def parse_date(raw):
     return dt.astimezone(timezone.utc)
 
 
-def fetch(name, tag, url):
+def fetch(name, tag, url, lang):
     req = urllib.request.Request(url, headers={"User-Agent": UA})
     with urllib.request.urlopen(req, timeout=20) as resp:
         root = ET.fromstring(resp.read())
@@ -77,22 +85,30 @@ def fetch(name, tag, url):
         dt = parse_date(text(e, "pubDate", "published", "updated", "date"))
         if not title or not link:
             continue
+        title = " ".join(title.split())
+        source = name
+        publisher = text(e, "source")  # Google News names the real outlet here
+        if publisher:
+            source = publisher
+            if title.endswith(" - " + publisher):
+                title = title[: -len(" - " + publisher)]
         items.append({
-            "title": " ".join(title.split()),
+            "title": title,
             "link": link,
-            "source": name,
+            "source": source,
             "tag": tag,
+            "lang": lang,
             "published": dt.isoformat() if dt else None,
         })
     items.sort(key=lambda i: i["published"] or "", reverse=True)
-    return items[:PER_SOURCE]
+    return items[:PER_SOURCE[lang]]
 
 
 def main():
     all_items, errors = [], []
-    for name, tag, url in FEEDS:
+    for name, tag, url, lang in FEEDS:
         try:
-            got = fetch(name, tag, url)
+            got = fetch(name, tag, url, lang)
             all_items.extend(got)
             print(f"[ok]   {name}: {len(got)} items")
         except Exception as exc:  # one broken feed must not break the page
@@ -104,13 +120,20 @@ def main():
         return 1
 
     all_items.sort(key=lambda i: i["published"] or "", reverse=True)
+    # drop duplicate links, then cap each language separately
+    seen, kept, count = set(), [], {"en": 0, "el": 0}
+    for i in all_items:
+        if i["link"] in seen or count[i["lang"]] >= TOTAL[i["lang"]]:
+            continue
+        seen.add(i["link"]); count[i["lang"]] += 1; kept.append(i)
+    all_items = kept
     OUT.parent.mkdir(parents=True, exist_ok=True)
     OUT.write_text(json.dumps({
         "updated": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "failed_sources": errors,
-        "items": all_items[:TOTAL],
+        "items": all_items,
     }, ensure_ascii=False, indent=2), encoding="utf-8")
-    print(f"Wrote {min(len(all_items), TOTAL)} items to {OUT}")
+    print(f"Wrote {count['en']} English + {count['el']} Greek items to {OUT}")
     return 0
 
 

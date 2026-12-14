@@ -159,3 +159,8 @@ nav a.current { color: var(--text); }
   border-radius: var(--radius); border: 1px solid var(--line); margin: 0 auto;
 }
 .facts .v a { word-break: break-all; }
+
+/* language tabs */
+.lang-tabs { display: inline-flex; gap: .3rem; margin: 1.2rem 0 .2rem; padding: .25rem; background: var(--panel); border: 1px solid var(--line); border-radius: 10px; }
+.lang-tabs button { font: 500 .92rem "Inter", sans-serif; color: var(--muted); background: none; border: 0; border-radius: 7px; padding: .45rem 1rem; cursor: pointer; }
+.lang-tabs button.active { background: var(--accent); color: #04130c; }

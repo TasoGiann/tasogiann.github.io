@@ -9,6 +9,17 @@
   const REFRESH_MS = 5 * 60 * 1000; // re-check for new headlines every 5 minutes
   let items = [];
   let active = "All";
+  let lang = location.hash === "#gr" ? "el" : "en";
+  const langOf = (i) => i.lang || "en";
+  const inLang = () => items.filter((i) => langOf(i) === lang);
+  const tabs = document.querySelectorAll(".lang-tabs button");
+  function setLang(l) {
+    lang = l; active = "All"; shown = PAGE;
+    tabs.forEach((t) => t.classList.toggle("active", t.dataset.lang === l));
+    history.replaceState(null, "", l === "el" ? "#gr" : location.pathname);
+    renderTicker(); renderList();
+  }
+  tabs.forEach((t) => t.addEventListener("click", () => setLang(t.dataset.lang)));
   let shown = PAGE;
   let lastUpdated = null;
 
@@ -26,7 +37,7 @@
   };
 
   function renderTicker() {
-    const top = items.slice(0, 15);
+    const top = inLang().slice(0, 15);
     if (!top.length) { ticker.innerHTML = `<span class="muted">Waiting for the first update…</span>`; return; }
     const html = top.map((i) =>
       `<a href="${esc(safeUrl(i.link))}" target="_blank" rel="noopener noreferrer"><span class="src">${esc(i.source)}</span> ${esc(i.title)}</a>`
@@ -37,7 +48,7 @@
   }
 
   function renderFilters() {
-    const sources = ["All", ...new Set(items.map((i) => i.source))];
+    const sources = ["All", ...new Set(inLang().map((i) => i.source))];
     filters.innerHTML = sources
       .map((s) => `<button class="${s === active ? "active" : ""}" data-s="${esc(s)}">${esc(s)}</button>`)
       .join("");
@@ -47,7 +58,8 @@
 
   function renderList() {
     renderFilters();
-    const view = active === "All" ? items : items.filter((i) => i.source === active);
+    const pool = inLang();
+    const view = active === "All" ? pool : pool.filter((i) => i.source === active);
     if (!view.length) {
       list.innerHTML = `<li class="muted">No headlines yet. The feed updates every hour.</li>`;
       return;
@@ -74,8 +86,7 @@
         if (data.updated === lastUpdated && items.length) return; // nothing new
         lastUpdated = data.updated;
         items = data.items || [];
-        renderTicker();
-        renderList();
+        setLang(lang);
       })
       .catch(() => { if (!items.length) list.innerHTML = `<li class="muted">News feed unavailable right now.</li>`; });
   }
