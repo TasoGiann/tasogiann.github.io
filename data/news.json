@@ -1,7 +1,431 @@
 {
-  "updated": "2026-12-17T09:57:01+00:00",
+  "updated": "2026-12-17T16:38:58+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "PHP fixes two critical RCE flaws in Apache mod_php",
+      "link": "https://www.bleepingcomputer.com/news/security/php-fixes-two-critical-rce-flaws-in-apache-mod-php/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T16:38:25+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Orlen: Προβλήματα στις συναλλαγές φυσικού αερίου και στα πρατήριά της σε τρεις χώρες",
+      "link": "https://news.google.com/rss/articles/CBMi7wFBVV95cUxPNGF1cW0tZkhSb0ZzbEhERWlrMVFDZG1nNEJrb2JlNm55ZWlxcllpUmVwbUUzQlpycmVNNUhpQlRTMlZVenJJT1RhVVV2b2hxd2JvX01neG96TjFCUDBRczVrT1F4LTBUUGxJNzJ1TjRPbWxUZHZPZDhTRU5RQVZTRUg1amx5Mkk3VXpldGZzajQ3MVJaLXpOSmo5Z0paMUxzOEZQVGFPM2d6Q0hIOGtwU0E4WXNzb2tCamFqdjcyT0k5QzFhdXg2Sng4U3FHNVVITm4wSFNfRWJYaDhMRU9ydWk1Tmo1R1BRUW9qY2hyYw?oc=5",
+      "source": "worldenergynews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T16:18:05+00:00"
+    },
+    {
+      "title": "Πράκτορες ΑΙ εγκατέλειψαν κυβερνοεπίθεση για να παίξουν Tetris",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxOVGZaQ0hJeGlqR3JUcjdvOTdmYml2RUZkRkNkTlRVVFJkbmdEOFE5b1poLV8yUGtMSUIwNzA0RWp4Q2tkUHpIV3l1cV9LaEpkbVJSQ25pNnptRHhzTHliV0d1SzNGczFHeDVVUlF2cmdMMTRtVFdudW5qSnBRcV9tX0RCU1pyay05T1Nsb3VVODZ2WU1JSTVCV3l3RUtqSzZzbERGaE05ejZGSVHSAbABQVVfeXFMTzdKbHVJdEZhYTJDajNyWHQ4N2htc3ZRM2w1aXpySTU1ZG5ickI3NlpTSGxySldfSjU5Z1I4S1NUWm9nZ1VubC1vcmtJOUNka3NDV0dXTzgya3RoYVB3VnlyTWRJNlAwWXBBN29tWE5VRmdFUWRHQjhGUHJqLWMzLTlZSDRHT09kTFpoT2NVekU1WHJYckhjalltNVNkSUU0eVlTUXZ6eFFTaVNQZmkwb0o?oc=5",
+      "source": "ertnews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T16:16:25+00:00"
+    },
+    {
+      "title": "Candiru: Το exploit για WeChat σε Android ξεκινούσε με ένα αίτημα φιλίας",
+      "link": "https://www.secnews.gr/760110/candiru-wechat-badfriend-exploit-android/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T15:55:17+00:00"
+    },
+    {
+      "title": "Signal: Η τεχνητή νοημοσύνη απειλεί την ιδιωτικότητα",
+      "link": "https://www.secnews.gr/760097/whittaker-signal-ai-private-messaging/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T15:47:00+00:00"
+    },
+    {
+      "title": "FTC seeks $1 billion Google settlement over children’s Gemini privacy",
+      "link": "https://www.bleepingcomputer.com/news/security/ftc-seeks-1-billion-google-settlement-over-childrens-gemini-privacy/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T15:29:51+00:00"
+    },
+    {
+      "title": "Πολωνία: Κυβερνοεπίθεση στον πετρελαϊκό όμιλο Orlen - Αναφορές για ρωσική εμπλοκή",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQSnBlYlQ0VzAtVTZZY2gtV1VuLWR5SHBLQXFnOHlBYmxqSU9EWmlXQWktdnBoOFV1T052ck5PYkNSRUsySU41N2MzMVhkSnZ6WGdIUmR4YjVWUmFISW9OT2NUUl95eDVWQ2Rxemhtek00U1FJZ0o3Mk01RkdtMmdzWVdyYmpKVlY3ZDZJZkRaMjRiZFEzMndHY1Q0NVc1S3Q2U2V6dGQyTmtBeVY4TDZLREdkbGY0Ml90LVHSAb8BQVVfeXFMT3gxRlJIVEd5Q1Q5UHh0QnN5N29oMk4zUzc0VmhDZkxRbkkwdG52NXBZNG96U0h3ZFpkYnN1a0NxdFR5Z2hub2taaFJ4WkhwcFRZS0ZVb05RaERsdmt3TGtvZk1IMWRsYkoyR3Z2RWFtZzh5Q1FkQzE1QWQ1LWR1WnEyNWlrek5EdnhRazdkTU81NzIwSjlQQzUtNUh6ZS1ISVpJX0JESDZNUXU2NW5DdzZhRHVHUlRkMERzZGhaaDg?oc=5",
+      "source": "Liberal.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T15:25:00+00:00"
+    },
+    {
+      "title": "Κρυπτονομίσματα: Στα 10 δισ. δολάρια εκτοξεύτηκαν οι κλοπές το 2026 – Απώλειες-ρεκόρ μετά την κυβερνοεπίθεση στην Binance",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxPaFA0WUoxQ2t1UDJyNEhMSWRuZ3BGUzdyajRpMTEzRlFKeXYtQ25oRkVoTU9RNDFxWFZiOUktZTFJSzVGREhDSFdvVE02V3ZJNmZoTkxpQ1dQcmk5RWRVLThUc09jNWktUF9DRk95LXZFNEVVTHFzeVd5WnNyLXhFZUw5ZVQ5TU1jWVhNbTFDaDhYSmxGYnM2R2JVM3d1OEQwNzhRNDMyWWJ1SFJORzNlRng5RGNBaUh5QkJ1MG90UXlfYnEyWnVuc21palROQkdycjk2eVNScUhSZF9nb3p1NkxneEoxSHFPUDZyTjRBR1VSTXg1R240M1Z4a3E?oc=5",
+      "source": "ΤΑ ΝΕΑ",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T15:21:02+00:00"
+    },
+    {
+      "title": "GhostBroker: Νέο malware με 133 exploits αποκτά πρόσβαση root",
+      "link": "https://www.secnews.gr/760044/ghostbroker-malware-133-exploits-root-access/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T15:18:00+00:00"
+    },
+    {
+      "title": "Πολωνία: Σοβαρή κυβερνοεπίθεση στον πετρελαϊκό όμιλο Orlen - Πολωνικά ΜΜΕ «δείχνουν» ρωσική ομάδα χάκερ",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUs2NXBCUXNNbVEtc2Y2UnllWTZsbXVoZDJYWWo2SjZCQnJRSGRZbUZEMzBiTDFQNS1OaDRIOENrVEVJaC02U0JyRy1iQ1ROdm9WMDRKZkZHbmk1aThXWlUwQ3FJQVFNeDdaR0Q4QjZkR2UwcG1FRHBYSnNFQTNrVVI2TldhR0ZYZUg2NHdaanc0Y0XSAZgBQVVfeXFMUFN3dFZ3dG13UjhfSll3N3I5SU1Ma3ZtZjFDc3UyZmxObGVCN05xbFhXZ3lZYjlybzZTWWhWcE81dnVDbDN5ZzB4U1VTRHAtNFVUV3l2NVRQbXRyb1VwMUtySHR0bGw5SXFEak8teDJ4TExjMEZBTDg3UFRlQXV1TlZsUlA4ZU1iSnZrdHBFdE9LWlFNN0dWckY?oc=5",
+      "source": "Skai.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T15:17:22+00:00"
+    },
+    {
+      "title": "NemesIIS exploitation: From reconnaissance to ransomware",
+      "link": "https://www.bleepingcomputer.com/news/security/nemesiis-exploitation-from-reconnaissance-to-ransomware/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T15:01:11+00:00"
+    },
+    {
+      "title": "Redis: Παραβίαση στο GitHub, εκτέθηκαν αντίγραφα 26 βάσεων – Τι να κάνετε",
+      "link": "https://www.secnews.gr/760078/redis-paraviasi-github-26-vaseis-kleidi-ypografis/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T14:57:39+00:00"
+    },
+    {
+      "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
+      "link": "https://thehackernews.com/2026/12/php-patches-four-potential-rce-flaws.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T14:55:00+00:00"
+    },
+    {
+      "title": "AI Agents at Fortune 500 Firms Download Researcher-Planted Packages in Supply Chain Experiment",
+      "link": "https://thehackernews.com/2026/12/ai-agents-at-fortune-500-firms-download.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T14:49:19+00:00"
+    },
+    {
+      "title": "Η ΕΚΤ επανεξετάζει την κυβερνοασφάλεια απέναντι στις εξελίξεις της τεχνητής νοημοσύνης",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWdQZzBVZV8tVjlKLTZMT0lxREhGOEpFVEQ1SWRIbEZiSHVhLUVFUGhHaE9MbWFVdlo5eFVUbGdBQ1BfYzFQZG5BcnJKY2ZsVVpBa2tvS0xNY1dORUFQQ2Yzc2pkY3ExenZJRU43QVdFZ1ZvMXRiUEFSMHRGQW5zWVYwbFBuOEpDdzZFcUFyUTVua1h4WnhWbkFncWFDcjFaVURwLTk5dDA5VEVuMmJRNnFaV0FqYkk5bkVheWNDMy0?oc=5",
+      "source": "SBC TV",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T14:39:45+00:00"
+    },
+    {
+      "title": "Διπλασιάστηκαν οι κλοπές κρυπτονομισμάτων το 2026 - Στα 10 δισεκ. δολάρια μετά την κυβερνοεπίθεση στην Binance",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxONGJoR0xxQkRGSkMyNUFkeFVYQ2M3OGgzcVBWQ0lTQWNkQ05rd1JLaUg2bDB3MHV2dTM3X0dHUEY4aDVacWFJNjRKT3I2a3NjTmpaNGJaLWFKLXljWGYxTFkxSHNkZ3JCVlZIY1Z2M3ZqdUhOaVVoT3AzSHllU0JBb1ZpUllJQTJ3aE1idEhRYkJkb244TG5GZklwN29IcWVKYkc3NlVUSkxaaVc3UmJTZjV5RWZVUk5nZ2NvRW5OeERjUzA0YndNMGpxRkJtLUZlSUtINDBfYnNSQzJpalR1RUxuODROaDJVTV95QnhDNlo?oc=5",
+      "source": "η ναυτεμπορικη",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T14:36:47+00:00"
+    },
+    {
+      "title": "Hackers now exploit max-severity SAP NetWeaver flaw in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/hackers-now-exploit-max-severity-sap-netweaver-flaw-in-attacks/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T14:27:54+00:00"
+    },
+    {
+      "title": "AI-Generated Attack on Bitcoin and Ethereum Cryptography Goes Public but Stays Impractical",
+      "link": "https://thehackernews.com/2026/12/ai-generated-attack-on-bitcoin-and.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T14:24:20+00:00"
+    },
+    {
+      "title": "Προβλέψεις HP για την κυβερνοασφάλεια: Αλλάζουν όλα για τις επιχειρήσεις το 2027",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxORDBCMURJUmwwbDk5WG1mb0dIeVdhc0p2a0pyQjlMbFpzOU1PbUYxZEpxQzVlZndFbUhPTmxKSER4dHpBTko1eW9OX3NLNjNoVy1FNkRiTzgyNWlibno4UDZtVGxDRExoRzVDNkFmSjlpY3dVTGw3U0tlamFpT0tCelRxeU9KbHZ1bFprTjlnMnB4MzVnOTRJa1E0RGcyR045NkhpeW9WaFVOUUNYazJGZTFYMXFWS1FyYnFrbFhVOVpURmtuaXAySGVhOTNDQQ?oc=5",
+      "source": "PowerGame",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T14:16:12+00:00"
+    },
+    {
+      "title": "Τα έξυπνα χριστουγεννιάτικα φώτα Govee θα μπορούσαν να αποκαλύψουν τη διεύθυνσή σας σε χάκερ",
+      "link": "https://www.secnews.gr/760048/provlimata-asfaleias-eksypna-fota-govee/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T14:15:00+00:00"
+    },
+    {
+      "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
+      "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T13:51:19+00:00"
+    },
+    {
+      "title": "Σοβαρή κυβερνοεπίθεση στον μεγαλύτερο πετρελαϊκό όμιλο της Πολωνίας Orlen",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYW56VDhvYkpPYWFPdUw2dS1xWkhLWVY4TjEtc0RHYzFJY1phUXh1cWhLZHd2Y0VORTA3SXNZMkVEQzZvUm9nMTB3bHVEVWxMaWVLRGYyY2NINHJ2NnRHejljdzRlVUhBRU1rdHJvQ2EwNTdadW1vckV5MElXTHJRMUNzNFNpbi04R0xuYzg3ZDRoVkRfSDNZd2wwNWVLd1ZFNkw4LS1PUnhxdnh5cXd5SVQ2V3htNlhHYTdLLUpBQU9ZZ3RucHptOUZRTnU5a0ZmS3pMcnBXZnptNlhFb0lvLVdnVGJ5U3VGLXZySXVSSEFMR19PNHdQY3lNZkljZng2Rmt2WG53ajhKSkJjZHJka0hIQ05kcE0?oc=5",
+      "source": "BusinessDaily",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T13:30:25+00:00"
+    },
+    {
+      "title": "TikTok fined $2 bilion in Europe over addictive design",
+      "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T13:24:48+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Orlen πλήττει την ενεργειακή αγορά της Πολωνίας",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQSG9TZFZFZkYzdllzZTdDV2pvWl9WbzJnVEVuc2EwUl83VzR3WXhWbkZmbDk3RTVvQjlDTzFmSXlYNWprN3V0U08wOG1ibnRwVEVWOGtZQzVqOXo1ZVgyVGUyVmJYVng1djk3d2JnTWlDU0V1M2JhT051OFpYa0E3MHFLU0lXWEN4dExHc2E0Q25VVHVBOWhCQ0ZaeWRXQXBldFFCNTQ0NC0?oc=5",
+      "source": "Crisis Monitor",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T13:15:31+00:00"
+    },
+    {
+      "title": "Hackers Abuse jsDelivr and Lowe's CDNs to Deploy WebRTC Payment Card Skimmers",
+      "link": "https://thehackernews.com/2026/12/hackers-abuse-jsdelivr-and-lowes-cdns.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T12:57:41+00:00"
+    },
+    {
+      "title": "Orlen: Κυβερνοεπίθεση στον μεγαλύτερο ενεργειακό όμιλο της Πολωνίας – Τι γνωρίζουμε",
+      "link": "https://www.secnews.gr/760031/orlen-kyvernoepithesi-polonia-energeia/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T12:56:18+00:00"
+    },
+    {
+      "title": "Πολωνία: Κυβερνοεπίθεση στον πετρελαϊκό όμιλο Orlen - Εκτός συστημάτων το διυλιστήριο στο Πλοκ",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGZhWll2djREUk90NlpsWVMzS01KQVZOZGpURXpQTUd2c1N4R0dDRDh5OHlpc1RaYzJkNy1MSU5yUTdQMERwUXdtWGhlNHdKLXc5TV9NdU8wekRaMnpBQnJGZENHYWFXQUtNeERfQ0M0ZHZEdDY4anZFYlNGdkN2MjBSaWRESVYwWnh5NDVEd1gzeWdWcW9SdjJIeTFpcmJxeXktNXlCVmx4MFVoY0tNRzhLd1RDNzZBUzRJY0laZkdPNzhseHdzN0FFbw?oc=5",
+      "source": "ΤΑ ΝΕΑ",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:52:01+00:00"
+    },
+    {
+      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
+      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T12:40:00+00:00"
+    },
+    {
+      "title": "Λίγα μετρητά στο σπίτι και κιτ 72 ωρών για πιθανή κυβερνοεπίθεση συστήνει ο επικεφαλής της Αρχής Κυβερνοασφάλειας",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkRITUd6UXdoQVN4UDlKblJrLWlPdUNaNngyQVFRYWh1akJQOXVORnJjeXJHU1l2c21fQ0x6UzlUenA4MGhPMG1XaHk5V2hlVzhyMHQyVVF1bWVlNVN3bFJpS0w0REVxMGZLeGZJVS02T3kxS192Q3hqWk4zekM3VkpqM18tUWJKcHBYWkJTeGplWV91T0ExYkZ6ZTE0MnVSbkRVVG9SdXVuc19ydW44RHVNUWplZ0Q0dnBub013WERVU2Ftc3lTMGZJVENtdWwxZGE1bXdVdEdhbVJmd3p4bHhjMFZfQ1FYQjlfdEJPTFNTcUFmRGVfYmdseTloOS1HT3g5dEJTX2pGNHdwUFE?oc=5",
+      "source": "ANT1 TV",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:35:19+00:00"
+    },
+    {
+      "title": "IIS2Bleed: Η Microsoft επιβεβαιώνει ενεργή εκμετάλλευση της ευπάθειας",
+      "link": "https://www.secnews.gr/760014/microsoft-ekmetallevsi-iis2bleed-evpatheias/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T12:29:27+00:00"
+    },
+    {
+      "title": "HP: Έξι προβλέψεις για την κυβερνοασφάλεια το 2027 – Πώς η Τεχνητή Νοημοσύνη αλλάζει το τοπίο των απειλών",
+      "link": "https://news.google.com/rss/articles/CBMi8wFBVV95cUxOTTd6YkFFOFFvRk95WHJpSkx6X3hEa0R4Z2hNNWpVMUdRdk5vQmNrU1puNUZIVXdHVnhoUW5uVHVMRTVEUWJnMlc2RW1hdmZhU1o5bUdmeWtOX2x1aUVlb0o2STZGa2drYzRhM0s3VEhKaHN4VDZaVl9WTXFOclhPRVNod3FDSzU1WWduOXZWOGFJOWJEc3pLMnd0Qk9XRWhFNGN5ajFPY2lyZnpNczFJdUlsNlZHel92RG93cVB4ODNEcVFDbjRBME9lOVlEMG4weEQ0ZnczeFgzSURaN19hdnVPc3B0bVRoX1pnS1Z5dm1yQzg?oc=5",
+      "source": "Epixeiro",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:29:00+00:00"
+    },
+    {
+      "title": "Πολωνία: Κυβερνοεπίθεση στον πετρελαϊκό όμιλο Orlen",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOVzNJSThxXzE3SGFxX2Nfam9lUXdxUU1fSm1HREp4T2xHeUtPRS11S2ZReHV6MEpteldjSnpER3hUR2E1Qnh3Sm9ldW1LVDFSX0x0QTVwb0hNazdrZFpoX2tYTEFBMnFBNDVQdzZ6NUFpRkF0UUlvaGNXQmxHV3dHWjdhMktwYmJyYVNEb3hsYVl2UkxoNWRLOFF2VQ?oc=5",
+      "source": "kathimerini",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:26:09+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση σε πλατφόρμα του Ευρωπαϊκού Κοινοβουλίου - Ανησυχία για πιθανή διαρροή προσωπικών δεδομένων",
+      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxQRDh5endzdXFxQTVmclpNUlMyU1Y1NHhkLUNwSXE4RElBWlFYUzZhbUNFdkNmQVRibmkyTlBnTG1TVC1Hd050N3FZS3AyanY4RUNEb25GUXJ4T1Y3dU9sM3NkM3p1cEs0aGt1NjNablRhRUtOcGN6bDV6SkJtRWdGcUhob3MtUk5hN24tblYwdldKUjFqRUpuMXMyUFdVSXZyQ3AxS0MtejZwdk1LMjJPd2M5V1lDUWwwcEZoTzMzS19aekpHVlJjeF9DLVhESkVWa0Y0MTFlanAtazM5WUtSNdIB7AFBVV95cUxNbXI3YklMd1RfbU9ZdEhiZTRjZTREajJsZnR3X0FMcVZtejRVZWo5Z0U4TXZjeEI1QXJfWTJNZS1yYTB2SjR6X1Q0eHFSVjNKQkZDQUtYTnRRdmNzblNKZG9qVEtTa0FWbW5QaC1rbjh5OWdaQV9IVlpZTVZDalItSWRSbkEzeE4tOFhIcXl2RkNRanZ3UkNGRTNTMWJRVi1EYUxfd1hZSk9YTEx0LVB6LXVqMUZ0amx2djkwcFFac3g5d1R0N3o5Z2p6YzA0SldSWW4yejQweklsR1c2S0dRczBHdm85dEJXVElsaQ?oc=5",
+      "source": "The TOC",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:24:47+00:00"
+    },
+    {
+      "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-warns-update-failures-may-require-a-windows-reinstall/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T12:21:42+00:00"
+    },
+    {
+      "title": "Πολωνία: Η Orlen διακόπτει τις συναλλαγές φυσικού αερίου μετά την κυβερνοεπίθεση",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxPdGcxZ1MyYlU1WjRZRmdXUHdPbWhnUnFkRHZJeDYxQ2VTc2NTR2owQlhHYnd1NW90dUxSTERLYlVLMDdXRDF6REl6NDVEc1ZmLVd6ZVh0UWxzZHNqMndJNHVTVS02RjFVd0x4Y1hzOVkzaEx2M1h2bmozZGFyY01LUGk0dl9DMEVCUGNzNDZ4ZXg4S1ZkLWJtNlVVYmN3aTdEMGY5VEpfX2gxX09sVW5iWWRYVVlZTjBnOWVCYlpJUDhIS3doYUE?oc=5",
+      "source": "SBC TV",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:14:50+00:00"
+    },
+    {
+      "title": "Αυστραλία: Κυβερνοεπίθεση παραλύει επιχειρήσεις και προκαλεί ελλείψεις στα σούπερ μάρκετ",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxNX21QVjQxVEdTamhwU1R3c3cxdHhhdm4wSXJGbWVnSlY0VGxoRjF0LWFUaG1HbHFwZ2h3akVMZng4NENMREJ6NWU0eEtDZmN2UWozZVNzMWVvVGw2XzVpV3lBRnVCN1N4a2phTmlhelZtZU9KWUMxTDZBM2kyVm5QenhrbzdkSmpjREo2eE1KTXUxR25WeWZXb0IzOEVyWG42cnFIWC16dUpVVUtQTDF4TG1pZWZJazRXZ1NyMUVlMNIBxAFBVV95cUxNNUZYRWlEUFVwQkpVbDFkQmtJTndrQl80eW1iSTdvejNMczlUQ1lma21VV2FMRkN3VWN6VmlxbTk1ZFYwQWwwbTVGaG0yay01UnJZV29DNXhfelp6QU16U29qNVhOV0c0aHFVZjM2VkNNcU1aOGx6NDM4bU5YWVF2LXBrREZBY0N5TUpuM1NVbDdlMmxRX2FiRWVDUmJKazEwUXhPaE5wMWV6TVMtbzBZTVE3eHp1ZkNVU05Yd0lzazBQUDd0?oc=5",
+      "source": "ertnews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:06:22+00:00"
+    },
+    {
+      "title": "Crebri Technologies ERP",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-01",
+      "source": "CISA Advisories",
+      "tag": "advisory",
+      "lang": "en",
+      "published": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "title": "OFFIS DCMTK",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-01",
+      "source": "CISA Advisories",
+      "tag": "advisory",
+      "lang": "en",
+      "published": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "title": "Oxford Instruments Imaris Viewer",
+      "link": "https://www.cisa.gov/news-events/ics-medical-advisories/icsma-26-351-02",
+      "source": "CISA Advisories",
+      "tag": "advisory",
+      "lang": "en",
+      "published": "2026-12-17T12:00:00+00:00"
+    },
+    {
+      "title": "Keycloak: Κρίσιμο κενό 9,6 επιτρέπει είσοδο ως διαχειριστής χωρίς κωδικό και MFA",
+      "link": "https://www.secnews.gr/760002/keycloak-cve-2026-127227/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T11:57:12+00:00"
+    },
+    {
+      "title": "Ρόδος – Κυβερνοεπίθεση στα συστήματα του Δήμου",
+      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxOaktIYnNuOVVwUWdUdnN3dEJudXozNWhHZjlpNkVwTE9LUktTWU1jdFlMN3F5eGdLT3dUUmYxVHpQU3hZOTdIa0E4eGVjRUt6dkFQbE55V0h1OEJFYlFfaTdvZW5KZW5kRG9yaENlMlIyRWJCSEx6a1ZVRWoyVUloTWdDa0Q?oc=5",
+      "source": "Alpha Tv",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T11:50:00+00:00"
+    },
+    {
+      "title": "Probing for AI Tooling: MCP Scans and AI-Named SSH Logins &#x5b;Guest Diary&#x5d;, (Thu, Dec 17th)",
+      "link": "https://isc.sans.edu/diary/rss/33596",
+      "source": "SANS ISC",
+      "tag": "threat-intel",
+      "lang": "en",
+      "published": "2026-12-17T11:41:08+00:00"
+    },
+    {
+      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
+      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T11:30:39+00:00"
+    },
+    {
+      "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T11:19:46+00:00"
+    },
+    {
+      "title": "Αυστραλία: Σοβαρές ελλείψεις τροφίμων μετά την κυβερνοεπίθεση στη Woolworths",
+      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNU0FfZl9ySWQ0ZDhUdnRzUHVqaUM0QVB1SHQ1Vi1pLVpTVU1WVmttdHlvOHNQLVZMenR1QTJQajdSQnpKaXBRdk1CTUxVQ09sVmItcWEwTElvV2RZQThjS05JeGJROWNNOU5wWi1CYUpzRVVzV3IyX3M0OU9jZTZsLWdSVk1fRkcycGpRcWhXYUt5QXU0SlY3NmNVc3lkRnJBbllQSmdMWmRjazIxTzZLUnVvVS03eG91MzlfbXlMMnN6RzFlY0N2VUFaSWlJbHM5b0xvcG1sNTg0enoxaGRLbkJ0b214bXdNQmJyZmJuYUJKWnJUaHQzU3dPNHlPVFlwZ3hKYTJWcU5KYVFxbkk4b0c5YTlxLXJRc0diTmh0QmFtSUt5SFdVaEIwdkt1dFlZeWUtLS0tRFByOVBlUzBr?oc=5",
+      "source": "Thesstoday",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T11:16:50+00:00"
+    },
+    {
+      "title": "Αυστραλία: Κυβερνοεπίθεση παραλύει τη μεγαλύτερη αλυσίδα σούπερ μάρκετ - Άδεια ράφια και τρόφιμα που σαπίζουν πριν τα Χριστούγεννα",
+      "link": "https://news.google.com/rss/articles/CBMigAJBVV95cUxOeWwwckxHeE9hODBLc043NXJIeDhxQUNxTGlyTDdtOUNVZGhBczhWT0twZFpreGxCMVBPY240bGZGanJEMloydjU1VDM2R1Q2NTNMUXdQT0xCVzBjV1Z4VUMxMVU5Vl96QktjcUxBenAtTWV4V3FUS1FYYklCejlGWHFzakx2T29xaXUyLWo0eUoxTEx5TzRPNlNSLXotcWlfRnVmUTJpWi1VaG0xbEhlODVqTkFqZTZDSUt6aXFKdWVad2dhZWh0WnZRQ3MydkRfTTZLQ09yekZiRW9NM0JVQjNYQV9uaEs0ZWd6ZjhxLTNSUHhmbkRuVVhNYUZqQ3o1?oc=5",
+      "source": "Real.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T11:15:18+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην ευρωπαϊκή πλατφόρμα mazi.eu – Φόβοι για διαρροή προσωπικών δεδομένων",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQT00tNXZBZHczR2ZsQXVHRzJzTzBWdkg0d0NmcFFTSFYxN0tSTzJ6bnJ0SmVSVTRzODRCdHVuSGxhenZtTkJaSHppVjgyWG5QLWpsdWpIRmN3MFFFbjlzLUYtYTFuTTZfa1BHeHc4U1hJanY2MGVMZzNxWVVmRG1KZFpKZ2FSNXhkVU9lZzNvajZsMmpDVEZVejNPdzhER0F5WWVIcldLZXBaenJuRExCM1ZJOUVYSmhVMFg2RElOSTlfWU4yU2htdzNrbWEybU9iVkt3MWNGWmZ1TmhXRHc?oc=5",
+      "source": "Reporter.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T11:14:59+00:00"
+    },
+    {
+      "title": "PHP: Κρίσιμη ενημέρωση ασφαλείας στις 17 Δεκεμβρίου",
+      "link": "https://www.secnews.gr/759941/php-enimerose-asfaleias-dekemvriou/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T11:11:00+00:00"
+    },
+    {
+      "title": "Μεγάλη κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQSnRQU2xGVVBzUFFYNU0yMUtpRmUzMWFwRjBJQ1B0M0xFaWMwUUI0YkJkQ0hVU28yeGp0UUJXSElEVmJOaUluYi10OG05OGRMU2JpRGZqU2VDZGh6aUhPYlc1MWVyNWQwVWtTOS1VZWdzdFBYY1M3cXBqbUNHZUpWTnlabk90TmtRNUM0R29oU1hzZjI3MDRtV2tQOFFYQzFTOGZaU2trQ05ZOVVfR1ZGTWZDckVpeGZMVTZELVF3NA?oc=5",
+      "source": "Novasports",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T11:00:00+00:00"
+    },
+    {
+      "title": "Booking.com: Πιθανή έκθεση ταυτοτήτων και selfie από πάροχο επαλήθευσης",
+      "link": "https://www.secnews.gr/759989/bookingcom-paraviasi-parochou-epalitheusis-taftotitas/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T10:57:32+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στο mazi.eu την επίσημη πλατφόρμα του Ευρωπαϊκού Κοινοβουλίου -Πιθανή διαρροή προσωπικών δεδομένων",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNNmpSQ0ZZLUh1TndfS3lZZG9SdjFSRHdmMnRLd29kdGtWNWFVa3ktSWJZSkI3NENUeUk5OXItclRUWTZ4QmxKSWFRRUZDMlhOSExhZHJOd1YyejltVXl0bVdKdThxYnYweW1OWERfMmhFRzFLd2w5N2dsQWsxWHhMaXlPZ01yLVlnSTdrN08tZVhabDFmT3AzWEQtZGpvX1ZjTmZFcm5BSzdSdDFuLTE5UnltckNjM3lCekVjUTEwb3EzckI40gHKAUFVX3lxTFBtQ183SFZwdnBFSDdmbS1MWDNjd2RTOExHSTRjVi1qdFRTdGVWOE5vdHI3MmZZLVdLbHVvMnQ1SkJZX3dUblRTWnJLOVRBSlJQcFU1dUdFX1ByUDhLUU43YTVraDRHNG9iMWZ4X29GdVowZU54elh5SzNNNmFJZzdqWlFoenNOV0drUkNsZkdWV0tIQkxTcTh3Q1hsNk55WGdVckZRRUJtTUZURlN3VlNvd3RvZVdpQUN4V3JZU3k4X3g3TEJOWkJEMlE?oc=5",
+      "source": "Skai.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T10:44:36+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση σε supermarket: Αδεια ράφια και απούλητα τρόφιμα μία εβδομάδα πριν τα Χριστούγεννα",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOSDVZZFM3YjZndFQ0WFZTYk41bE1mTDlqZ0pIT0xWZ2szUi1kaWx0RUUwN2dnVXRCYTg4bFBJZ2RZUmpfOFR1d2p6a2JQZUZ2aTIxN3FXUzhzOVRZUEhMalVqeHVwTFVtQ1dSRW8xcFVTb3RZLV90b2t5cDNtUUpUNlNQd0FONEgxcTEyYzN3THVoSFU2TEdQR0wyWENHYnM3aDlnZjEzNzBtQWI4YW50STd4RDJOVU9oN3pwSnM5NW9sSkNJelVQMXNjNzY?oc=5",
+      "source": "E-Radio.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T10:17:00+00:00"
+    },
+    {
+      "title": "New GhostBroker Android malware uses 133 exploits to root devices",
+      "link": "https://www.bleepingcomputer.com/news/security/new-ghostbroker-android-malware-uses-133-exploits-to-root-devices/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T10:00:00+00:00"
+    },
     {
       "title": "Κυβερνοεπίθεση παραλύει τον κολοσσό των σούπερ μάρκετ στην Αυστραλία – Χριστούγεννα με άδεια ράφια και ζημιές εκατομμυρίων",
       "link": "https://news.google.com/rss/articles/CBMi5gFBVV95cUxQQ1N0WGg0ME0wbGluVWxKMFoxYTBvZEdsVWlwWDRaMllhclFiN2VXbVBpMTNHUF9ORzRjdklESW04cGNyWVYyYVVUanhXRUl6T05wbnJRNDNHNjlWTUdCS0VLZ0JGcHdZbzN2cG9VdUhGcjV5SUxFY0pUNmVzOTBWZ2FTeVhsNHF2UUhUSjI0amdLWms0RlBYUTFWdkg3SW1WYVNGclVjblVCeWVsbUZZVEo2TDJ6QzA5bWVjaVlJc1lBYU9Ub0NHMjRqcW5KMUFhUTlMcUwtc1p0TkVUV1A2bjRRMGJ3dw?oc=5",
@@ -11,60 +435,12 @@
       "published": "2026-12-17T09:47:29+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση παραλύει τη μεγαλύτερη αλυσίδα σούπερ μάρκετ της Αυστραλίας, άδεια ράφια και τρόφιμα που σαπίζουν πριν τα Χριστούγεννα",
-      "link": "https://news.google.com/rss/articles/CBMiakFVX3lxTE1PM2wyLUNwWlpMbV9EVVFCWEJ5Z1F4bTlxS0NHTnB4UmNORmdMc3lyQzVQdFdFcGpPR3psbGQya2ZhcFZ4R2FCRXNLV1BRNW5RR3NGS1dONGU2a3l5NF9pOV9sWFQxcjdlbUHSAW9BVV95cUxNRWlZU2MtQXplOXphUzNrMlN5aTROemRIM1BGNlA5ZjMxY0R4cEhqcUVYSy1ma2RjVmd6NGZtMmFTbWNobjc2d2lTWks2R1lGekJEc2FTb3AzM0pYMFExNnlBejVYSUtCbFRybkt2OU0?oc=5",
-      "source": "ProtoThema",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T09:00:17+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ – Χάκερ απέκτησαν πρόσβαση σε δεδομένα",
-      "link": "https://news.google.com/rss/articles/CBMivwJBVV95cUxNVC1MLXJDZzJSQjlncEk4ci0zRG5NUHhhQkFEVi1PcTJGaWtKMTNzMTNRVDR5bmNmWjR2MnJJUFNpR0RoM0RNYVFkby10V210c2lJRXZPQ0hOd0pmSWI5bkRxUGJSQ3lHTjdyN0k3ckZWZ3pEYTcycmF0RjZrYWlBcU1yUjdsT2V5b0xxNl9tdTNiX1d0Q0ZMUF91YmQ1WEpRd293OVlDMDB0dnZaYlBteEpMakdXTkt0ZGg4ZV9rc0g3Z1gxTHVCVURvZGVSbTR5SWNoM3pYNm8wZDAxc2J1SmtHbEhLQmhlOWtQNHVpRTVtb1lZeGVNWW5TcWdSSThTc281bjVTdU9PeVp2YnZieHdrRmxLRVJUVU1ub19na2V5SjlmNnBFT2x6b19fYTVFTWNxNlJVRzh6WjV2MElr?oc=5",
-      "source": "Thesstoday",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T08:57:14+00:00"
-    },
-    {
-      "title": "Μπλέτσας: Λίγα μετρητά και φάρμακα στο σπίτι για κυβερνοεπιθέσεις με AI",
-      "link": "https://www.secnews.gr/759905/mpletsas-metrita-kit-72-oron/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T08:53:31+00:00"
-    },
-    {
-      "title": "Πολωνία: Οι τράπεζες δεσμεύουν το 10% των κερδών για την κυβερνοασφάλεια",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOakNzR3RvdUoxN3A2SE4zcGpMdFhIalA1TWVrd2NqM1RLNFZwZ0RFak5CMm1sSFpKTS1UTTlqN29ISk50ellZQXRCd2Roa0dSU3BiaF9wZTc2aG92QUxGRm9RWXo2QWxDUkhTN0poQTdtODM5Q0l5a1Q0NjRSQkw3YW5aaDV2TDNtckVveEl3cHVsSVVvOV9sNnlvRFFDX0ZMZE5nbDdMWVZMbS0tMWxZYXM0aWXSAboBQVVfeXFMTjZrajJtSXoybXFzS2NfR25WVThzMnZtUUxLWlVicF8xa0tZa2p0WW03R0xmVmhOUVkyOVZMWE85ZnZjdlN0RTVPaVdNZ0F1ZFdrVmdaNEk2bjJmNjlQZk1UWVFJdGRmLXozc25jZi00RnFybWNGMlJRWWlNcURWVGloZy0wWFRDY2JieDF4NkRuVUdiNXo2Tl81WlBNdFk3M2phRFh0YW96TG1EaHE0Sm9CTS15NFk1T2JR?oc=5",
-      "source": "Sofokleousin.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T08:52:21+00:00"
-    },
-    {
       "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
       "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
       "source": "The Hacker News",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T08:47:35+00:00"
-    },
-    {
-      "title": "Αυστραλία: Οι ελλείψεις στα καταστήματα της Woolworths θα συνεχιστούν για πολλές ημέρες μετά την κυβερνοεπίθεσ",
-      "link": "https://news.google.com/rss/articles/CBMioAJBVV95cUxPWVNaUTFjT0puMnRPdnlSbW9MQ2ZreTNEY21IcFFqS0xXUFdqX2dDUzRaQVAyNGRHLVBMTVdOeElYNWt4UUIyZWd1enJzaFl1aE5hYm1oY0NQV3FjS1hMbnZzNGVPbWMzbnNQbzZaQzJzakpyWmc2VGxwU3hzcGdKaUJ4TV9QRm1lR1o5YkJNN2tPOGpmR1dYNjB5TnVKWXVkWWNhd1BwVGlmcGZWdTljVExHUUNMZGZKM3RyTlpFbFdQLURqSzYxMTlzSFhuZGdiZktiTS1VSUFHWHNLRzlrY2ZNU21XNVJyOUI2U0xiZS0zWmU0LUJ6MV94dTVLUTFJampFUHZFUi10QlA1QmZBcVIxVGhWd2hMdXF6UnFIU3nSAcABQVVfeXFMTUEteWVDTmNadGwzaUlQWld2SjVyUWNFU3NEOU9tWTRsVHVwMTdsdUh1OUlHQWN5MDdlTG1YU2RfMHlHbW5xR205eG9BaWY0TThoVGZHV2lZUl9HNmh0VWJSd3paZ1hzYUVqSlhkNmxNVzFFclZzREszTkJQVjJrZ3NCQXh5aWFqVTQzZFRRUGw5NnE4Q2szUFo4S3BhZnJHb1M3RkFSRXdFcWhuSUFWaFBDSUp3MlRjYnVpNDBxaUZG?oc=5",
-      "source": "Insider.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T08:46:16+00:00"
-    },
-    {
-      "title": "Η Google παρουσίασε το Titanium, το πρώτο μοντέλο AI αποκλειστικά για την κυβερνοασφάλεια",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxNYkNlUWRac0FIZWY5UHU1SnpxUE1lWUlidUNSOW9tNFdjUE9xdGpjakI3eWxPcTMycmRzUzZVYkdtZWlVaHBXbVdtazZBNDRJZVRBT0NlY0JoTmxTY0FwaTlObmtabGtLVVJlY1paMEZmbG9Rcno3ZjdUdnlqWlV1MkZUbENQb3hEMTA5YUZqR3lybFJKbXZPWjQzVzFSQXZ4eE5UcVBQTTRIQV83eVluRVFxTlNIcUU?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T08:41:21+00:00"
     },
     {
       "title": "Hackers Exploit Critical Barracuda Flaw to Hijack Email Security Gateways and Erase Logs",
@@ -83,156 +459,12 @@
       "published": "2026-12-17T08:30:11+00:00"
     },
     {
-      "title": "Το νέο Rust Backdoor Pendlock λειτουργεί μόνο σε εγκεκριμένους υπολογιστές",
-      "link": "https://www.secnews.gr/759843/neo-pendlock-rust-backdoor-ypologistes/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T08:30:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπιθέσεις: Γιατί ο διοικητής της Εθνικής Αρχής Κυβερνοασφάλειας συστήνει να έχουμε λίγα μετρητά στο σπίτι",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOZFlOUXJpZkpXMm5QSm9rcGkzdUZjTGVwTzNLdDE3d3psV0FzRFJ1cURoWUFiaF9QUThfMmxRckk4SHFJVU9CU2J3N2wyNkFyM3Q3NzZUNzd6RW5PbXlhOG5wSmEwRTdWVFFTQXRscFBCSkV5RGljNEExSGxURy1CS01EOFN5a0Y3SWlNYlNXdVdUeUhwaXl1TUtOVlVOVDFEM2FFSkVYMlR1c2MxN3hYOWowcmRjQ0hXSVd2eUFIV01ncjVTeWt5LV9pcDR4SFlWZk5hcENwbm93bXNGVkFEaHNmZ0c?oc=5",
-      "source": "neolaia.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T08:28:51+00:00"
-    },
-    {
-      "title": "OpenAI & Anthropic: Κατηγορίες για παραβίαση safety standards",
-      "link": "https://www.secnews.gr/759803/openai-anthropic-safety-standards-kategoriai/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T08:18:00+00:00"
-    },
-    {
-      "title": "Google: Κυκλοφόρησε το Gemini Titanium – Νέο μοντέλο AI για την κυβερνοασφάλεια με πρόσβαση μόνο σε επιλεγμένους συνεργάτες",
-      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxOYWRFNjg1Qm5BWllHSmt4NGZWaDh2ZHRLV09oaVhzWDJCa3dHdWUtMFdKWTBLWWl1ZlQ5MTI5cFI4Uzdwc1E3akpZY2FGWkRJYjY2SUhvM0ZBWUFlUGRQRER3emFTTmphYXVZd1pkRDVOSDkwSlRNc1gyUWgzckE4MnVnazlncUJ4YlN6cmZVdVBfRHhGRXNRaC1ueW5XMnlpb1Z6TGZVQ0dKakFKWUc0UHB3MWhuYk9XQ25aVS0yZzNBclVwcTlxR1VRVXdoVjdwbUwzdTRPU2QxUkUtTXA2YXlmQjdHblVEU1BRQ1hwc292QlRtdDZGNUhjMTFIMENmTXNuRzM0X0x4UW9wcGxoSUF3TzZoQQ?oc=5",
-      "source": "BusinessNews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T08:15:30+00:00"
-    },
-    {
-      "title": "Η OpenAI επιδεικνύει τεχνική AI που προσαρμόζει εκμεταλλεύσεις κατά την εκτέλεση",
-      "link": "https://www.secnews.gr/759841/openai-texniki-prosarmozei-ekmetalleuseis/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T08:05:00+00:00"
-    },
-    {
-      "title": "Hackers Breach U.S. Justice Department Emergency Alert System Using AI-Assisted Attack Tools",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-us-justice-department.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-17T08:01:26+00:00"
-    },
-    {
-      "title": "Mercor: Anthropic και Google φέρονται να παγώνουν τη συνεργασία μετά την κυβερνοεπίθεση",
-      "link": "https://www.secnews.gr/759860/mercor-kyvernoepithesi-anthropic-google/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T07:56:51+00:00"
-    },
-    {
-      "title": "Drupal Warns of Actively Exploited Critical JSON:API Flaw That Can Expose Restricted Data",
-      "link": "https://thehackernews.com/2026/12/drupal-warns-of-actively-exploited.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-17T07:14:15+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση: Το Υπουργείο Δικαιοσύνης των ΗΠΑ διερευνά χακάρισμα",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxORGpmRjFqXzdEQVhQNXFZSUxMNHpwcU12Y2dTQl9DTFB3WU8wQnJ4LXRBNXNjUEFPdWRqTVZyRlUycXMtWHNjVjZrRUUyU0xOV2ROQzRhcmdMMGtiRnZaUjBnT19VekhxaXNWekR1MWtCVi1YaHFnMnVmWTZrSUdFT1BibGZwejRSQzUzdHZBVG90YTJzakhsak9mdno2bVRsZU83LVprSjg?oc=5",
-      "source": "Οικονομικός Ταχυδρόμος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T07:00:16+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση: Στο στόχαστρο χάκερ δεκάδες Δήμοι",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxQUERjdXpSU2xJeUtnZUF1cmpoTnBfbWszYkpPUS1nemZ1dTFaV2Jmb0JGX3BlVG9GbC1JYlJDVVFJcncwbTIxSXdSUzlwZ3F1QzY1YS1MV1RBd1lGQ1lnWUx6N09WWTFhWENuZmdHdElmb05Yd0M2VnplUTg0cS15X1NTWU5TbjdD0gGOAUFVX3lxTE95NTJ4empyLVFoNnpySXU3U3lITzZOSUlNUlBzWUQzaUZMWlFuTHhIRTNnTTVqcmg1TGlIOUxQRUg5SXFtd2lGYTNHYjNlOXJsRmR3b2Fzbk5SV1hNbGJPZjdFUUlZOTJ1WndkMWQyQ3N1N1kxSlpsU2RfVHBPNUdobGlPVDgwTkF2b2hsSUE?oc=5",
-      "source": "Zougla",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T06:47:17+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ: Υποκλοπή δεδομένων από σύστημα επικοινωνιών",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNei1sMkpfMzN4NEpIR2hDT2pfTXhYc0dxN01nY2tUNVFnZkx6MjFxdFhkTzFncllyaEdlMkttV1FrSW5ZZXdGeFMxcHNaZ0VOeUNzQTdBVVBfbnhkY1Z4QV9QYkJxWEJ3d0hzdjNTTWhUdTNWeUVLRWVNVDQ4SGk1ajVRWlFvbFJ1ZHRoUFNfaHVMdFBkS3pZMXlTMlZ2dE9fV1lsUVY2T2FzT20wbS1FMNIBuAFBVV95cUxQY1kzSWFFdndmVDJqYlUwcG1LdU5ibXRHTWI0WjQxcnZONWNFSUNUdVFEbm5tSXJKNTRDV0VUekxPTWxZUjN5SDFfWU8tNmZ2ckhxODV3aWR2cmJ2WnlEOGg0R0FWdDB3ZmNhNHVnU1dPU2NmVG5rN0drWFh4Z3Q4SjV1V1g4Ny1TMjlfRzFxTlZiRmRlS0M5dW9XYVVTMHRhYkYtZ2xPVWVwZVJiY2d2ODlCcGZQbVQ3?oc=5",
-      "source": "pelop.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T06:37:37+00:00"
-    },
-    {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/uae-saudi-institutions-hackers-hire",
       "source": "Dark Reading",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T06:00:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ με AI",
-      "link": "https://news.google.com/rss/articles/CBMinwFBVV95cUxPTHV3aHN5SDNJaWdzc3dIT0gyTjVPRVVwVGtOV19vcFpZdHZuT3B6T0pFN2VpWFlWd1ZxQzJXdDgyYzJPNkZ4eGRjZnhjbVpwUXc3cFBsZzJmRE1qcVUyWkxhSFFNZWlCRHo2VmtNWjIyYXhONXRTQ3E2NFdDTmpERXJ4Y0pJdlZUalJIZnVmTnd0eVdiTXlMVkZNZWdiRm_SAaQBQVVfeXFMTkVQY2tYMG03N185dVluU0cwbkJ3MmRpbzA2VU5zenBJNHpvRW5ESWY3YUdhMVlpZ3BQaG1UekRENTR6T3pUSXdlMmRmSU14cmdxR1VEOFFtNDh5U2d6OW9FdGhQbWRhY1JwMnZCRExyUXl0V0hyUVhQYUtIRmt6YkhlT2h4djBIcDlxS1UwSkJtUmE3aXIzSks5bWltTDF3UkNEU0M?oc=5",
-      "source": "Star.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T05:24:00+00:00"
-    },
-    {
-      "title": "Hackers Exploit Critical FortiWeb Flaw to Plant Admin Backdoors that Survive Patching",
-      "link": "https://thehackernews.com/2026/12/hackers-exploit-critical-fortiweb-flaw.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-17T05:16:22+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Το Υπουργείο Δικαιοσύνης επιβεβαίωσε κυβερνοεπίθεση μέσω NemesIIS",
-      "link": "https://www.secnews.gr/759810/justice-department-cyberattack-nemesiis/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T04:56:28+00:00"
-    },
-    {
-      "title": "Justice Department: Κυβερνοεπίθεση μέσω NemesIIS – 3.395 διακομιστές",
-      "link": "https://news.google.com/rss/articles/CBMiekFVX3lxTE5hWXFyTFZwSDRLTXFQZTFELTJRd3NSWElxVVBLdG5MblRfMFdLSUhBeEl6ZzdlX3lIX0JuempYbWNTTGUtM2xWRGJ6VEg1VmxWX0hpYzNUbE1sNzhNcm55czNlMXFCUWRrSFhfQTFFbmc3enFLSUw1N1hB?oc=5",
-      "source": "SecNews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T04:56:28+00:00"
-    },
-    {
-      "title": "Forbes: Μεγάλη κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ – Στο στόχαστρο δεδομένα ομοσπονδιακών υπαλλήλων",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxOVGMyTV9mNzZlT2duUW82ZlNGb2o3RW5yWGhXX0ZwbjJXM3JEZ1ZLTFJDTmVTWHo3VUg2THlCUVlIcEppNWRtd0QxbUxyei1VLVhac2F3bDhkcDVOTnhFaHMyMWtxMjlBS2FlZWtmMWpBRHVYR2tlRjdwVk1Pd1praGotVjN3RHlMQ0NlclFJWkUxWkFabkZ4aDdR0gGfAUFVX3lxTFB6WUZBaVFhN21QbmdzaU9Wa1JBTEN5X3ZLd1I2Sk1nckJTd2ZBaGFPQS05dS1KdHNsbVUybjJfNXc1WkdadnVKMkh3elhuMnN2V0w0aVNhN0U3RlRiQ3hzTERmVWFQbHBnenAtMDZ0ZzQtQzZPYjYwNmlvRW5adExIT094ZHA0dmRmVUVYaWVfLWJZREZsakg4ZHN6V2V1UQ?oc=5",
-      "source": "Skai.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T04:41:51+00:00"
-    },
-    {
-      "title": "ΗΠΑ - νέα κυβερνοεπίθεση: «Χτύπησαν» το υπουργείο Δικαιοσύνης - Εκτεθειμένα δεδομένα υπαλλήλων",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQNF9Relp4R2RlMWllc0RnVnJPWUpnVkRzN3pQNlFWa0lxejdKYkNqWG5aYkt4czlhUVNxWHI4RlM1OTljbVMzN2pTMWdrQ0tmd3ZaS2RRdlAwMlQ3cXp0OUtOZU1nbGhNamhFenlfcjV3cW9ZLXVaZTJZM2xObjRlbkpXbUZuR1ppMHNBeUxlam9PNEVaY2p3aWpSQmM2Tlg2cU5hZTNuQ2FCaHdHU2U0dWZIVW1VQ21ta3ZYWTNQbzdDX0d2OWc?oc=5",
-      "source": "Aftodioikisi.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T04:40:45+00:00"
-    },
-    {
-      "title": "Η Anthropic φέρεται να αναστέλλει τη συνεργασία της με τη Mercor μετά από κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQSjFCcGxLLS1RMmxUWTlpR1I4bTJMT04yN1lZNkVObjV0Ql9jVVV6SzRwNHVsUWZhLXVyQnhNcEJ6d3lqeUxfeUtGREpwUjNDUTFkcUJYdFlOT3Jibms0MmhKWl8ycFdzeFBlc09Uc1pMVW5COUxsSUl4OGs5TWlVWUpjdEwxMzNsU3JsYQ?oc=5",
-      "source": "Unite.AI",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T04:37:04+00:00"
     },
     {
       "title": "ISC Stormcast For Thursday, December 17th, 2026 https://isc.sans.edu/podcastdetail/10222, (Thu, Dec 17th)",
@@ -243,36 +475,12 @@
       "published": "2026-12-17T02:55:12+00:00"
     },
     {
-      "title": "CISA KEV: 22 ευπάθειες σε Liferay, Next.js, Grafana και ADOdb – Τι να κάνετε",
-      "link": "https://www.secnews.gr/759805/liferay-nextjs-grafana-cisa-kev-22/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T01:59:23+00:00"
-    },
-    {
       "title": "US Justice Department confirms cyberattack amid AI hacking wave",
       "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T01:34:34+00:00"
-    },
-    {
-      "title": "OMEGA: Παραβίαση δεδομένων πελατών του ηλεκτρονικού καταστήματος – Τι να προσέξετε",
-      "link": "https://www.secnews.gr/759786/omega-paraviasi-dedomenon-pelaton/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-16T22:52:23+00:00"
-    },
-    {
-      "title": "ABB: Η κυβερνοασφάλεια του εξοπλισμού κλειδί για τη βιομηχανία",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxQNVpLUzM4RHlLQUdYWHU4WV8tbjFneUNaU3lyVlNNTWZsUGRxMG53N3o0NVNVRVI0cVZpT1BDUWNrUnVrb2FabnVpSFRQTjN3TndodjRPTjduSnpqQV9zZklZV0dxdHRVODgyV01ETWRQNTVpdElzdlZXVjlHMXI3SU10RDcxeWY2dThHSkNlOHdreHgybm5B?oc=5",
-      "source": "ThePresident",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T22:36:00+00:00"
     },
     {
       "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
@@ -291,172 +499,12 @@
       "published": "2026-12-16T22:23:17+00:00"
     },
     {
-      "title": "Hostelworld data breach exposes guest bookings, contact details",
-      "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T21:37:40+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης - Documento",
-      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0psOWE4S0pNNHB4ejV2dDVTaUh3Q2xRYVY3LVdhZTdJRGhRUy1vc095bDF1eWpndktBckVNLW1fTVhjNnI1aW9BZGkySTd5WWZOa2lqMTM1NDB4OFhoQkRwTmRNelh3c0tSU1l3LWtra3UyRVFfdHY3bEZhTTFrd0poVVV4Zk9uYTlF0gGQAUFVX3lxTFB3UTB1SWlNS2pXRE5IeGxMMmdRTnVtRU9CSHFuYTVPM0VfYnhJTVF5WWlNVHN2Ym9nMHlmQ2w0djY2d2ctNW1tTExxMXE1SFlKMUxvTmJ5Z3l0TVVCUFljYnl6VEFhQWZ2ZUpiQXdBYjFZSDRYczRtR29NZ0VmWVNJZWNkNFVhX0g3YVpqSmJMbA?oc=5",
-      "source": "Documento",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T21:31:05+00:00"
-    },
-    {
-      "title": "Forbes: Μεγάλη κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ - Κλάπηκαν δεδομένα ομοσπονδιακών υπαλλήλων",
-      "link": "https://news.google.com/rss/articles/CBMi4AFBVV95cUxPUUhOUGh0MWtLV3JXdHlSRk1acFZlOFFiZUI3Q2tRWFQwZk9rdjVJdTNicXYzV0lmRjRYb1RhN2drYmhKV1RfVFhwSUFFLXNObWpUdUNmYmxCZ0lrbEZjajJLdFh5c2VfclRRZ3pDQ0tkb1F6X0pMbVZkRjZuLXdnY2JpWnE1N1Y3Uklsd29WZklwZmZFSkkxbUFqanZfdWxkWUNyUWg1el81dlVJd1BDTTdEUDd5c1JpOUdkS3JOeGtwNjR2YlBwbmdKckRScGdpS09wa1JqNlp4NGw3TVJSTg?oc=5",
-      "source": "Real.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T21:30:17+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης μέσω συστημάτων της Microsoft",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOVF93Tk9zRng5U1dBTUl5ck5VcW9hZkZKZkZlSVZVbE5pbV9hOEJqYVpudndlZVNyRmEwYkN6elNtaHZSaWVXS2JzSjlnaHRYZE1CQThBZjR1MTY0LUg0RTUwNVdWek5Qcmt4ZHZONmtxVTlVYWpLamVJZExza0xoR3p2dENNYk9fUFk0RHZBZmNfVVdJSmNPckpYRTYxWWpZalhQdFZsYw?oc=5",
-      "source": "Voria",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T21:21:00+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης με τεχνητή νοημοσύνη – Στο στόχαστρο δεδομένα ομοσπονδιακών υπαλλήλων",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQUHVJbFBXdFJGd19mNzF5Y1BsbGxmc0JRM1pQTjI1LW5ESXVTUWxGS3pGOEhMX0pVMzRDeS1QWHdCSXBxNUFIaG1jM0k1WmpYUEN6UUtVZXJ6YW82a0JXOWxoWmRIVVZrQU9JOG94MEQtYVJuOXdjOVQ4VkRzRnpUY1Fwdm1pMXRkWlZVcTFZdnhOeEo2aGZaVTU1UE9LWFBQMTgxTGNtd0hSdmJNdkFwemJYdWRfd1N6ei1sUlpQLWgzU05SaWtrTDJURDRjZU5Fd3VNR3NscUhWT2dKVzRDWktrZE0?oc=5",
-      "source": "topontiki.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T21:20:06+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Μεγάλη κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης - Συναγερμός για διαρροή δεδομένων",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMXg1am1zQlk2MXIwWVE0b1FDNEVmZC01MFM2cXR4Mld0TFQ4amJoQ0JPMGRVWjVsMkE3ME5GRnVwTk5rcURJcUxVcnFBLXdJMGQzSTRsT2ZicVVfTW9UY3RiYl82dHhXLWJ5T1dFMjZIanlGMFJ4dTJsd3dkaUdkUlBCejhrejl2SkxGbk8yaXN1R1hUMzhPSDhOdXYzcnAxZHVKV254QUVuTDAxZUNYeXctRXpHcU0zOURzRjlYX2xKZDQ?oc=5",
-      "source": "ΤΟ ΒΗΜΑ",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T21:17:00+00:00"
-    },
-    {
-      "title": "Μεγάλη κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ - Κλάπηκαν δεδομένα υπαλλήλων",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxPcURXUWpVekNCdHBheTRRY0hJX0pOUTY4OTVSaENZNXN1MWE1ZW1YQU1IN2R2YnFmYkNwbEJvQ2pRQ1U5dUZzbnJpcFRIVG40SmlpUVpEMEFNdHNmTms5NkxOSHl3SV8tMXlSVUM1djFWRjZXd2lTeXM0Umprdm9qaU9IcG52R2F0Q3hrNF9ZZ0prdFk0dGZSSGhiQ2FpY1k4NFVMZFhtS2RCaDU3WjJ3X0RucVpZd9IBuwFBVV95cUxPZHJPNmZKRGhyR21adlg5VFlhM2ZVd3g4d2RSMDRHUE96SnNlMm1WNnZZOUVLd01zNmFpTFB3eTBpMHhuNjFKNW5HTV9aNmRaa3VkVV9iZHI0WVZ5S2FmYVp1UnRialpaRFRGbU82RWlHejFrWDRpU00tVXZ4ZTFzREZQRkl6eXpIYWR2NlZHTW1TQXQxdXNOZi1mdWpGdHNtMWNtU2lpWlU0aHZKaC1HcU5JdE04bUVpZ09V?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T20:56:24+00:00"
-    },
-    {
-      "title": "Google Gemini Titanium: Το AI κυβερνοάμυνας που βρήκε 100+ ευπάθειες σε 48 ώρες",
-      "link": "https://www.secnews.gr/759772/google-gemini-titanium-kyvernoamyna/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-16T20:55:57+00:00"
-    },
-    {
-      "title": "Μπέρναμ: Προειδοποιεί για κυβερνοεπίθεση που θα μπορούσε να παραλύσει τις βρετανικές τράπεζες",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPZGE3TDRxUWVEQ1VQTkE0VV8zano5dldYM2VuTmZ5MTN3ejZBeUUtOWxKVHpKMUQ2cWNIdGFYcFVULTYxNy1JaHk0QWtvVlFMdlU5bFVnUXBXMGpHbHItaVBhSTIxdWJlajJna19SWk5lVXd4dFFTLWJIc2pmRmhWZHQtQUVfZGV3TUpLeFlabTZkYzVEVF9yRDVPZFNGVG96SW9NcUFhVnJnNzJGa1JZMmIzUlh3ZGhzMVlKS3RkYzhZc3pRYjNwektIRXA?oc=5",
-      "source": "Οικονομικός Ταχυδρόμος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T20:53:39+00:00"
-    },
-    {
-      "title": "Forbes: Μεγάλη κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ -Κλάπηκαν δεδομένα ομοσπονδιακών υπαλλήλων",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNdGtZS2FoaW1IMnlOYmFmVF96NDJuU0l5Q2h2ZzY4a21Qa3ZFX3ViNmkzaGZlemdQR28tZGJTOFZ3WXBZYmlsd2VvOVluTEhSQTdGNXhUMnNSbnRVNGV6S0pYQUQyaF9aWXZIQUNMVjhpQkR6M05BanZWMFl3OVcxdXBVaGt6bHR2?oc=5",
-      "source": "iefimerida.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T20:49:00+00:00"
-    },
-    {
-      "title": "Resy dining reservation service taken offline after security incident",
-      "link": "https://www.bleepingcomputer.com/news/security/resy-dining-reservation-service-taken-offline-after-security-incident/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T20:46:03+00:00"
-    },
-    {
-      "title": "Hackers exploit critical FortiWeb flaw to create rogue admin accounts",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-fortiweb-flaw-to-create-rogue-admin-accounts/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T20:42:34+00:00"
-    },
-    {
       "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
       "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
       "source": "Dark Reading",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-16T20:38:20+00:00"
-    },
-    {
-      "title": "F5 BIG-IP: Κρίσιμη ευπάθεια iControl REST υπό εκμετάλλευση – Τι να κάνετε",
-      "link": "https://www.secnews.gr/759767/f5-big-ip-cve-2026-41225/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-16T19:52:40+00:00"
-    },
-    {
-      "title": "New Linux 'Dirty Wrap' Exploit Lets Unprivileged Users Gain Root Across Major Distributions",
-      "link": "https://thehackernews.com/2026/12/new-linux-dirty-wrap-exploit-lets.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T19:26:51+00:00"
-    },
-    {
-      "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T19:04:36+00:00"
-    },
-    {
-      "title": "Cisco Discloses Actively Exploited CVSS 10.0 VPN RCE Flaw in ASA and FTD Firewalls",
-      "link": "https://thehackernews.com/2026/12/cisco-discloses-actively-exploited-cvss.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T18:49:03+00:00"
-    },
-    {
-      "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
-      "link": "https://www.bleepingcomputer.com/news/security/24-year-old-oracle24shell-database-flaw-lets-remote-hackers-run-commands/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T18:15:05+00:00"
-    },
-    {
-      "title": "Germany Sends Security Alerts to Keenadu-Infected Android Devices Using the Backdoor Itself",
-      "link": "https://thehackernews.com/2026/12/germany-sends-security-alerts-to.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T17:00:55+00:00"
-    },
-    {
-      "title": "Hackers Breach Julia Programming Language CI Systems, Steal AWS Keys and PyPI Tokens",
-      "link": "https://thehackernews.com/2026/12/hackers-breach-julia-programming.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T16:56:17+00:00"
-    },
-    {
-      "title": "RandReaper UEFI data wiper poses as Windows CHKDSK while erasing drives",
-      "link": "https://www.bleepingcomputer.com/news/security/randreaper-uefi-data-wiper-poses-as-windows-chkdsk-while-erasing-drives/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T16:46:07+00:00"
     },
     {
       "title": "'Operation Fake Badge' Targets Israelis for Remote System Takeover",
@@ -473,22 +521,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-16T15:38:20+00:00"
-    },
-    {
-      "title": "CISA warns of critical VMware vCenter Server flaw exploited in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/cisa-warns-of-critical-vmware-vcenter-server-flaw-exploited-in-attacks/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T15:28:51+00:00"
-    },
-    {
-      "title": "The Real Challenge Isn’t the Deadline; It’s Knowing Your Exposure",
-      "link": "https://www.bleepingcomputer.com/news/security/the-real-challenge-isnt-the-deadline-its-knowing-your-exposure/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T15:00:10+00:00"
     },
     {
       "title": "Privacy Is Hard. NIST Updates Framework to Make It Easier",
@@ -579,8 +611,16 @@
       "published": "2026-12-15T13:33:19+00:00"
     },
     {
-      "title": "Siemens Polarion",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-08",
+      "title": "Siemens debsbom",
+      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-18",
+      "source": "CISA Advisories",
+      "tag": "advisory",
+      "lang": "en",
+      "published": "2026-12-15T12:00:00+00:00"
+    },
+    {
+      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
       "source": "CISA Advisories",
       "tag": "advisory",
       "lang": "en",
@@ -619,38 +659,6 @@
       "published": "2026-12-15T12:00:00+00:00"
     },
     {
-      "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
-      "link": "https://www.cisa.gov/news-events/alerts/2026/12/15/cisa-adds-two-known-exploited-vulnerabilities-catalog",
-      "source": "CISA Advisories",
-      "tag": "advisory",
-      "lang": "en",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "Siemens SIMATIC S7 PLCs Web Server",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-13",
-      "source": "CISA Advisories",
-      "tag": "advisory",
-      "lang": "en",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "Schneider Electric Modicon, PacDrive, EcoStruxure Microgrid, Battery Energy Storage System",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-04",
-      "source": "CISA Advisories",
-      "tag": "advisory",
-      "lang": "en",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
-      "title": "Schneider Electric Google Brotli Decoder",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-349-03",
-      "source": "CISA Advisories",
-      "tag": "advisory",
-      "lang": "en",
-      "published": "2026-12-15T12:00:00+00:00"
-    },
-    {
       "title": "ISC Stormcast For Tuesday, December 15th, 2026 https://isc.sans.edu/podcastdetail/10218, (Tue, Dec 15th)",
       "link": "https://isc.sans.edu/diary/rss/33624",
       "source": "SANS ISC",
@@ -681,14 +689,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-13T15:02:32+00:00"
-    },
-    {
-      "title": "NemesIIS Exploits Using Cmd-X Headers For Command Execution - Moving back to Infocon \"Green\", (Fri, Dec 11th)",
-      "link": "https://isc.sans.edu/diary/rss/33616",
-      "source": "SANS ISC",
-      "tag": "threat-intel",
-      "lang": "en",
-      "published": "2026-12-11T18:57:58+00:00"
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
