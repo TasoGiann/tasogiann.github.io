@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-16T21:47:10+00:00",
+  "updated": "2026-12-17T02:29:42+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "CISA KEV: 22 ευπάθειες σε Liferay, Next.js, Grafana και ADOdb – Τι να κάνετε",
+      "link": "https://www.secnews.gr/759805/liferay-nextjs-grafana-cisa-kev-22/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T01:59:23+00:00"
+    },
+    {
+      "title": "US Justice Department confirms cyberattack amid AI hacking wave",
+      "link": "https://www.bleepingcomputer.com/news/security/us-justice-department-confirms-cyberattack-amid-ai-hacking-wave/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T01:34:34+00:00"
+    },
+    {
+      "title": "OMEGA: Παραβίαση δεδομένων πελατών του ηλεκτρονικού καταστήματος – Τι να προσέξετε",
+      "link": "https://www.secnews.gr/759786/omega-paraviasi-dedomenon-pelaton/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-16T22:52:23+00:00"
+    },
+    {
+      "title": "Luxury watchmaker OMEGA discloses data breach impacting customers",
+      "link": "https://www.bleepingcomputer.com/news/security/luxury-watchmaker-omega-discloses-data-breach-impacting-customers/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-16T22:32:21+00:00"
+    },
+    {
+      "title": "Insurance Sector's Cybersecurity Challenges Spiral Amid Spate of Attacks",
+      "link": "https://www.darkreading.com/cyber-risk/insurance-sector-cybersecurity-challenges-attacks",
+      "source": "Dark Reading",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-16T22:23:17+00:00"
+    },
     {
       "title": "Hostelworld data breach exposes guest bookings, contact details",
       "link": "https://www.bleepingcomputer.com/news/security/hostelworld-data-breach-exposes-guest-bookings-contact-details/",
@@ -9,6 +49,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-16T21:37:40+00:00"
+    },
+    {
+      "title": "ΗΠΑ: Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης - Documento",
+      "link": "https://news.google.com/rss/articles/CBMiiwFBVV95cUxPV0psOWE4S0pNNHB4ejV2dDVTaUh3Q2xRYVY3LVdhZTdJRGhRUy1vc095bDF1eWpndktBckVNLW1fTVhjNnI1aW9BZGkySTd5WWZOa2lqMTM1NDB4OFhoQkRwTmRNelh3c0tSU1l3LWtra3UyRVFfdHY3bEZhTTFrd0poVVV4Zk9uYTlF0gGQAUFVX3lxTFB3UTB1SWlNS2pXRE5IeGxMMmdRTnVtRU9CSHFuYTVPM0VfYnhJTVF5WWlNVHN2Ym9nMHlmQ2w0djY2d2ctNW1tTExxMXE1SFlKMUxvTmJ5Z3l0TVVCUFljYnl6VEFhQWZ2ZUpiQXdBYjFZSDRYczRtR29NZ0VmWVNJZWNkNFVhX0g3YVpqSmJMbA?oc=5",
+      "source": "Documento",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-16T21:31:05+00:00"
     },
     {
       "title": "Forbes: Μεγάλη κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης των ΗΠΑ - Κλάπηκαν δεδομένα ομοσπονδιακών υπαλλήλων",
@@ -131,6 +179,14 @@
       "published": "2026-12-16T19:26:51+00:00"
     },
     {
+      "title": "Έφορος Εταιρειών: Προληπτική αναστολή υπηρεσιών για κυβερνοασφάλεια",
+      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlVuTHVrX3I1eVFjMno5ZzRObE9EREJmWThNUzM1c1lfLXRiaklwUndXYU4zd0trUGhkQWRmVkUtcFYtWjNRMzhpbnpxUXR1UTBEZUtHYjZtRTU2VkRncVF4dnRuSVd2bzdIOUNDUUw1UHFtTFVpbUlZcWw5a3BETGhpTDVNMklGSktQdHh6bjVTSmdxU1lGNDJKLW1udjhQXzlST3FhTXo5Nll4?oc=5",
+      "source": "ΡΙΚ News",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-16T19:18:34+00:00"
+    },
+    {
       "title": "Cisco warns of max severity ASA, FTD firewall flaw exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/security/cisco-warns-of-max-severity-asa-ftd-firewall-flaw-exploited-in-attacks/",
       "source": "BleepingComputer",
@@ -145,14 +201,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-16T18:49:03+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Κυβερνοεπίθεση στο υπουργείο Δικαιοσύνης με εργαλεία τεχνητής νοημοσύνης – Στο στόχαστρο σύστημα έκτακτης ανάγκης",
-      "link": "https://news.google.com/rss/articles/CBMi7gJBVV95cUxQeWlSWmY4TUtTM3poclVrSW9rV01NazNPdmstLXhqUXc1TExEZ0tWZnNjSzRTai1uSVp6TWhSY2dlUk5MTVBUQzVteFA1Uk9NVGNBOEFjVlpMVFBQaFhULXhFREtKcFJsV2NPRFU1SVNqdldIcDZSNGZzUWtXTHRYOHFuSE4tWVNpZGRTTEQ0Y01pZ2N1d2NoMkRKRDN0VjdFN0NNSWxZQk5VRkw5bFZSbnVZNEFSUDhlb3ZtX0NzOGVfcl9LMXQxTDNwX21zUjhzc0Q5Ni1qRm1vTUp3ZXBIQ2RpSWRTRWdMa3AzalBCdDkyMDlsa1NINkhXV3haMEFnMU5iOTJ1NXFNUjBnc2Y1eXB3VUUxTjVCV2h6eWZNaHFnS3FqTVdaYlJnaTBJdDQtbmk2MGNrTG9VVzViZlJHcEpOeTRfMUt4VmF3VHMyWi1GM1BhYlJ0UHJWeVYyM282WF8tcTNWSURiSnFTMnc?oc=5",
-      "source": "ANT1 TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T18:42:00+00:00"
     },
     {
       "title": "24-year-old Oracle24Shell database flaw lets remote hackers run commands",
@@ -219,7 +267,7 @@
       "published": "2026-12-16T16:36:35+00:00"
     },
     {
-      "title": "Το πιο μοντέλο AI για την κυβερνοασφάλεια λανσάρει η Google",
+      "title": "Το πιο ισχυρό μοντέλο AI για την κυβερνοασφάλεια λανσάρει η Google",
       "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxPN0FFZjloQk1vMWhSaEp1SGw1b2pKSkF2R1hqdWQ5SWFFRnN0ZjhrbDJaTlBOUkxscTFfZm5vNEI1WE16NGFCYTlzcEd5bzA5OEZSanZOQ0NoY2M2cU0yTFlsbkdiUXV2dXV5a3k5N2pzUUxjeXR5aUVLX3pOZ0ZBV21RQ1FEUTZsY3dCRUtNWjZvYXpydWlSS1hkZERxbjZ5Z3luUnlLdjNObUgzbU5QMw?oc=5",
       "source": "PowerGame",
       "tag": "news",
@@ -323,14 +371,6 @@
       "published": "2026-12-16T14:30:00+00:00"
     },
     {
-      "title": "Έφορος Εταιρειών: Προληπτική αναστολή υπηρεσιών για κυβερνοασφάλεια",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNSlVuTHVrX3I1eVFjMno5ZzRObE9EREJmWThNUzM1c1lfLXRiaklwUndXYU4zd0trUGhkQWRmVkUtcFYtWjNRMzhpbnpxUXR1UTBEZUtHYjZtRTU2VkRncVF4dnRuSVd2bzdIOUNDUUw1UHFtTFVpbUlZcWw5a3BETGhpTDVNMklGSktQdHh6bjVTSmdxU1lGNDJKLW1udjhQXzlST3FhTXo5Nll4?oc=5",
-      "source": "ΡΙΚ News",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T14:25:51+00:00"
-    },
-    {
       "title": "Origin Energy: Δεύτερη κυβερνοεπίθεση σε μία εβδομάδα – Στο στόχαστρο προσωπικά δεδομένα πελατών",
       "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQaHluUm5rTVJhTTU2RkQ3aFBqcVpZeGZFUUVaTktoQjBjQ1N5SEdOMlE1Q1Nra2wtWkhoaFlCVWxzdGpKQ2xkaDZHWENiMzFYZ25Rc0lfU1k5bkNSSGpadVJ4bW03MzlEdmRlN3dLZUZkMVphUThnVnRoZW10dFNPdmE5ay1QcFppTE1tOXk0aFpLUVhCd0NIT2x3X3h0V1Y0d25tMWtYQWxjdktWcXdqaHA3Y0JQVjAzeUszWEZOb9IBxAFBVV95cUxNR2NwN0RWZGI3ZU1ZQVp3S2E1Y29tOGFjWVpvbHllRDV6Z0tfNEFJOWUtRU4tUzJOUUcxYzM1VzJVQzN1ckw5S2VOLWYxaHZtWHNZWTl6UWowbndhaUQ4djY0Y2pjVkg1Y1hjQWV2THVGVHQ4Tk1abHpJZWFoaGducmJMaWhIZV9yd1Z4Ml83b01jY3Y2TmlydjA4QXJxQmdKdFhDaWNLZVV1Q0VBVS1maEJ5d1EwRGRNX29BNWJJdGRNYnVN?oc=5",
       "source": "Energymag.gr",
@@ -371,28 +411,12 @@
       "published": "2026-12-16T13:39:00+00:00"
     },
     {
-      "title": "Webinar: How browser-based attacks bypass traditional security defenses",
-      "link": "https://www.bleepingcomputer.com/news/security/webinar-how-browser-based-attacks-bypass-traditional-security-defenses/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T13:01:09+00:00"
-    },
-    {
       "title": "Two Redis Engineers' GitHub Accounts Hijacked in Attack Targeting Linux Package-Signing Key",
       "link": "https://thehackernews.com/2026/12/two-redis-engineers-github-accounts.html",
       "source": "The Hacker News",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-16T12:54:08+00:00"
-    },
-    {
-      "title": "Chrome 159: 236 διορθώσεις ασφαλείας, 22 κρίσιμες – Ενημερώστε τώρα το Chrome",
-      "link": "https://www.secnews.gr/759686/chrome-159-236-diorthoseis-asfaleias/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-16T12:53:18+00:00"
     },
     {
       "title": "Έφορος Εταιρειών: Προληπτική η αναστολή των ηλεκτρονικών υπηρεσιών – Δεν προηγήθηκε κυβερνοεπίθεση",
@@ -409,22 +433,6 @@
       "tag": "advisory",
       "lang": "en",
       "published": "2026-12-16T12:00:00+00:00"
-    },
-    {
-      "title": "ΑΑΔΕ: Προειδοποίηση για παραπλανητικά μηνύματα και SMS με πρόφαση κυβερνοεπίθεση στη ΓΓΠΣΔΔ",
-      "link": "https://news.google.com/rss/articles/CBMi3gJBVV95cUxNa2IteU5OZ0RmTXZXQ2RRV0o2Q25qZU9fODFWT19pc29GSTVjN1hIVUJBVUxPZVNwLXRtQlJnb3Zic1F2Z1oxNGtnQmxUeE5qM1JvaFQ4NExaZTFKUlRXWXRnN1JMbjJfWjNWZmlEUF9SMkp1cUdhaURFWFFib3FCRERPUm1ydUNtYWstYW5LVHBOYkxFSG5VanlwcDBxS0JTVFFHNWRTM2t6X2VNNC0zSzRnTUEzX1ByTmd6eW5vNWxxVU9XMDF1VEpwTVRoMW9sdHllaDRNUjdqOVRiY3pleldLRHlXRmtNUE95Qjg2d0F0bG5rVmM5azV2VW1CQWNvc2RRYVB2V0tXR1ZBY3U1VUt0eDYyOGtQX0I5ZWtfSjZjcUYza2pLUDNlSmFHUUFMZmRtNzQtZHcxOUp1YVVNZlZPUDRfMlptem9VS3p6S2dRWkhFei03dlIzYTV4Zw?oc=5",
-      "source": "ΤΟΜΗ στην ενημέρωση",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-16T11:58:50+00:00"
-    },
-    {
-      "title": "Κύπρος: Εκτός λειτουργίας το eFiling του Εφόρου Εταιρειών για λόγους ασφάλειας",
-      "link": "https://www.secnews.gr/759640/efiling-kypros-eforos-etaireion-proliptiki-diakopi/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-16T11:56:51+00:00"
     },
     {
       "title": "Deutsche Bank: Η κυβερνοασφάλεια κορυφαίος κίνδυνος για τις αγορές το 2027",
@@ -451,14 +459,6 @@
       "published": "2026-12-16T11:24:34+00:00"
     },
     {
-      "title": "Microsoft fixes Windows Hello issues caused by December updates",
-      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-fixes-windows-hello-issues-caused-by-december-updates/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T10:54:04+00:00"
-    },
-    {
       "title": "Συναγερμός στη Νέα Ζηλανδία για κυβερνοεπιθέσεις - Προετοιμάζουν τους πολίτες για 3 ημέρες χωρίς ψηφιακές υπηρεσίες",
       "link": "https://news.google.com/rss/articles/CBMiggJBVV95cUxPV3F0ejdKNE1ueTJXQWdqNmxtWDV1SHlGSkJ6SUVDMGF4U2d1emJlWTZFVUoxRk9QbnhrRkpmUHVRakg2WUtaU3pPOE9Qcm5ZdHR6V0ZkcU96UURyWXVIQ2NXQ3hPZHA2LTJIZV9WSGtLTC1fZnVOUW42QklFRE9ZSkVyRjhuVmVOYlN3U1llTkZUXzdXNGRjakNBSjQyUGw3OG5iWExHMmpaSG1iWDNVOVR4U1hDZEZxd3dPdnp5YXd1d2NsTW5TQ2ZGSlZyUGpxQU80U2tfTzE3U20ybnVPYl9YOVo3dzhPY3ZsX2lFVmRYUy0zT2dMZmdWeWdMejBYSnfSAYcCQVVfeXFMT2ZUa29uS2NyeVN1bFdlMzl3ay1xZF8yRk4wZ2N2emY4U3lTV0YxbkR0NUNTR1VQcktUSkhna3FjSUVaYWFIaGZwM2N6NGdhajRCNUJkaHp2M0FWTkhld3pFTXcwalZtWlNjeVN0NFBNa3V5d19ha0N4VVhIWXB1eS1VMFAyLWF3OXJhanJzZnlGUHFaLXRzZ3pOaWw3QUFieXZfWVprQWpMQ0xreXBhUkZwdjJGajRGeGxkYS1uOTVHMGhSNkFiTWRCREJMcWd1UHo5bXJ5Vjl3eE9MYm8zN1VwTVU0QTRVRFhhUjVuVkdjWU9helUwd1puN1pIZkJMRDhkTE0yYUE?oc=5",
       "source": "Athens Voice",
@@ -481,6 +481,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-16T07:14:09+00:00"
+    },
+    {
+      "title": "Πέρα από τους κωδικούς του Taxisnet: Γιατί η κυβερνοασφάλεια είναι δοκιμασία διακυβέρνησης και όχι μόνο τεχνολογίας",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNcG1TbUZFT3J5QnZwQjhaWjl3bjdLeURnUWhNTFE1OVN5cEUwcUxFLWIxems3eGU2SDVoNVAzeDY4Vjc4cG1TLUJmLThRajNuQWdlTFRoVzdiWld5UkJ5SjMydllrYm1yVktXeV8yRGlqZWRIT3JXTG92N0l6eW9zTEk4TExXUm5rcTFIWjlCRGpjWklHZXI2eUphcGdaQXkzaC1WZTk3QWZpN3pXdzlJYmZlcVEwLU0zeDVsVmZxM1pZWkY2M2lXY0VvbVpQNDR5VnNyRi1iLWd1Qjc2M2trZk13N2VYVEFp?oc=5",
+      "source": "HuffPost Greece",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-16T04:58:00+00:00"
     },
     {
       "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
@@ -641,14 +649,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-15T02:00:03+00:00"
-    },
-    {
-      "title": "US Government Agencies Hit by AI-Driven NemesIIS Attacks",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/us-government-agencies-hit-nemesiis-attacks",
-      "source": "Dark Reading",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-14T22:32:08+00:00"
     },
     {
       "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
