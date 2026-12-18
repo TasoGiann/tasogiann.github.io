@@ -1,7 +1,63 @@
 {
-  "updated": "2026-12-18T00:48:09+00:00",
+  "updated": "2026-12-18T06:40:09+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "Critical ServiceNow AI Platform Bug Exploited in Attacks Allows Unauthenticated Code Execution",
+      "link": "https://thehackernews.com/2026/12/critical-servicenow-ai-platform-bug.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-18T05:21:43+00:00"
+    },
+    {
+      "title": "SonicWall Warns of Suspected Exploitation Attempts Targeting Critical SMA 1000 Vulnerability",
+      "link": "https://thehackernews.com/2026/12/sonicwall-warns-of-suspected.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-18T05:21:26+00:00"
+    },
+    {
+      "title": "Four Critical VMware Flaws Could Enable VM Escape and Arbitrary Code Execution on Hosts",
+      "link": "https://thehackernews.com/2026/12/four-critical-vmware-flaws-could-enable.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-18T05:18:19+00:00"
+    },
+    {
+      "title": "Azure Storage: Διακοπή 11 ωρών από εσωτερική σάρωση ασφαλείας της Microsoft",
+      "link": "https://www.secnews.gr/760177/azure-storage-diako-pi-scan-asfaleias/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-18T04:55:21+00:00"
+    },
+    {
+      "title": "ISC Stormcast For Friday, December 18th, 2026 https://isc.sans.edu/podcastdetail/10224, (Fri, Dec 18th)",
+      "link": "https://isc.sans.edu/diary/rss/33640",
+      "source": "SANS ISC",
+      "tag": "threat-intel",
+      "lang": "en",
+      "published": "2026-12-18T03:05:10+00:00"
+    },
+    {
+      "title": "PingAM: Κρίσιμη ευπάθεια 9,5 υπό εκμετάλλευση – Τι να κάνετε τώρα",
+      "link": "https://www.secnews.gr/760168/pingam-cve-2026-133146-kev/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-18T01:56:23+00:00"
+    },
+    {
+      "title": "Proactive Leadership Communication as Part of Incident Management, (Fri, Dec 18th)",
+      "link": "https://isc.sans.edu/diary/rss/33636",
+      "source": "SANS ISC",
+      "tag": "threat-intel",
+      "lang": "en",
+      "published": "2026-12-18T01:04:20+00:00"
+    },
     {
       "title": "Αυστραλία: Νέα προβλήματα στις υπηρεσίες της National Australia Bank μετά την κυβερνοεπίθεση της 9ης Δεκεμβρίου",
       "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRjBtZlVaVUtVZk1jNVRKTnNieHV6aUwtSnI4UWd5YllTNkNRM04xdS1IdndjaGVBaHRSbFh0clJsbEJYVUpPM3FoVHJnd0RCTGNiTHJvU3p1M2l4c0hLdVNzN2NhVHdrSDlHbFpnb2pRaDZ2LUt2OGFrZGxkNE9ndV91UlhrRW0zTjBLNlJVMVhBV1p3b2lKOHNxY3BiSzI1Ymw1U0FpT0xPR0ZrQm9ua0dGOGZ4eTFnMkZDeHZITTFwUkotdjdad3kwak5jZ3gwb2RsZDZKd1E4RE1iMUNYUHVPMmxYN1XSAewBQVVfeXFMUFNjQkM2VGZRN3hobU51NGd6WWh2S1E5THp2X2Vfcml0MURzbUFkWHdKM0tCY2hUY2ozQXNsYjZJYm5JUVh4N181X3NwWk05TkFXS3FLcmMtdExZY0FWMElrckt5b3pCSDltMDJ4OEpNam1fQTQ2d0wxSkFQam9ZbkhUVEw1UmMxQUZjNXVNa2lPeE52a3ZJQWt4cldJTllLTTM4N19fX1RieGhHXzNLRkQ4S1E4X082cjhiQjR0YVVESHdGblRhUDF0QnNlQk1ILUhma0ZENWlCR0tGVG9NYnlLX2pqUl9IRUVFdGk?oc=5",
@@ -72,7 +128,7 @@
       "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-17T20:12:12+00:00"
+      "published": "2026-12-17T20:16:26+00:00"
     },
     {
       "title": "Συναγερμός στο Στέιτ Ντιπάρτμεντ για πιθανή κυβερνοεπίθεση",
@@ -97,6 +153,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T19:48:21+00:00"
+    },
+    {
+      "title": "Συναγερμός στο Στέιτ Ντιπάρτμεντ: Φόβος για κυβερνοεπίθεση- Εκτός λειτουργίας τα συστήματα",
+      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uSXk0X1VzbWhBOVljOGMtV2dmME9OWG5MQi1VUXZjXzV0SGlZM2YtV00yVkNJaUplMmlJcVozR3pLemhXSUxEXzluUEtRc0p6MjZQcUVPTG5UOVVCdFJNOFp0MWxTOGZidEVVTkotRllIVDBZVU5EcQ?oc=5",
+      "source": "Libre.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T19:44:58+00:00"
     },
     {
       "title": "Συναγερμός στο Στέιτ Ντιπάρτμεντ για πιθανή κυβερνοεπίθεση",
@@ -195,6 +259,14 @@
       "published": "2026-12-17T18:21:33+00:00"
     },
     {
+      "title": "ΗΠΑ: Εκτός λειτουργίας τα συστήματα του Στέιτ Ντιπάρτμεντ – Φόβοι για κυβερνοεπίθεση",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXAtQm9tRVphcm1jMndpTXJRaHZyejNoUzh5enptbVg2VnQwQlZWWFdQMU1LZzRXSzdUZmUxSm5Qdm9rWkRWVlZldnFWVWViTUZwV2ctT1JTVVhrTE1uMWUxa2tEcHIySVBObXk1aVNpU1B1OTRtRWk3dzNuNEpfYjVXWXZ1ZzVLMlpXZjhfN0hicjFiN2FyTmpWV28taVNfRzl5alpMRTVyTDVVM2Radw?oc=5",
+      "source": "Flash.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T18:07:55+00:00"
+    },
+    {
       "title": "Κυβερνοεπίθεση στη γαλλική διαχειρίστρια επενδύσεων Ardian: Χάκερς ζητούν 10 εκατ. σε crypto",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY3MwcU5RVnVGOWhPWjZoQWFDeUZnS0JHaTdUbUpjY2N4MjVqb2tuTGhBZEx2cExwdHVXeExXSG9ERkx4SUVkYnludzlqSFIwakhhZHpuUWRsdE93a2xrMHRqZjZHU0dNXzVUTVZpLTZJbEZ5azE5YmJuUGEtdnU3SVJ2bDIyMGdyWlhHVnJOcWtkVEs3c284MzB3NVIycnpmbkVyRUVpb1lSRlVCUUhJaVBrRW9jbndUNW90eU9NTE54TjdFUGs0aFAyZTY1VFR4MGR0M3BUUWtXN0JOd1E?oc=5",
       "source": "PowerGame",
@@ -209,6 +281,14 @@
       "tag": "security",
       "lang": "el",
       "published": "2026-12-17T17:53:48+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Ardian: Χάκερ ζητούν λύτρα 10 εκατ. δολαρίων σε crypto",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN0x0M0ktVFNESng2UFJiMkYwUkxLaXdZV1BObW1VVUJiQW5lbk9pRU9VUk1lN3M5eGVVREJFYWt6NFJNSkg3Q3Rlam1iendCRzhITHl6ZmFKWHY1NzlpY0M5QUVPOXBjOVZueDVOSmVpa0JFSU1SMi0xUmx5Mk9aN2hJemtVaXA4NldOaHdLYnZGUGFHTENhTXZYb1dQRENuU0hWMmI3LVZsQQ?oc=5",
+      "source": "Financialreport.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T17:51:16+00:00"
     },
     {
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -283,12 +363,12 @@
       "published": "2026-12-17T15:18:00+00:00"
     },
     {
-      "title": "Πολωνία: Κυβερνοεπίθεση στον μεγαλύτερο πετρελαϊκό όμιλο της χώρας - Ρωσική ομάδα χάκερς αναφέρουν τα τοπικά ρεπορτάζ",
-      "link": "https://news.google.com/rss/articles/CBMihwFBVV95cUxQWW1GSC0yd3FmLW5vcG9KMGNHYktnV2ZXLW5fLU1EUUpXSlVjMzdZNFYzcmVoQkRKR3B4X1YxdWgwYXNMOE5WYTk4VTZPNmhwaVBaMHdkZTJpa1hZQi10NDJZN1B1Nkh3am5DekprZUdJekJXX2VFU0tQaERuREpxMmdqVHJnMFE?oc=5",
-      "source": "iefimerida.gr",
+      "title": "Πολωνία: Σοβαρή κυβερνοεπίθεση στον πετρελαϊκό όμιλο Orlen - Πολωνικά ΜΜΕ «δείχνουν» ρωσική ομάδα χάκερ",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxOcUs2NXBCUXNNbVEtc2Y2UnllWTZsbXVoZDJYWWo2SjZCQnJRSGRZbUZEMzBiTDFQNS1OaDRIOENrVEVJaC02U0JyRy1iQ1ROdm9WMDRKZkZHbmk1aThXWlUwQ3FJQVFNeDdaR0Q4QjZkR2UwcG1FRHBYSnNFQTNrVVI2TldhR0ZYZUg2NHdaanc0Y0XSAZgBQVVfeXFMUFN3dFZ3dG13UjhfSll3N3I5SU1Ma3ZtZjFDc3UyZmxObGVCN05xbFhXZ3lZYjlybzZTWWhWcE81dnVDbDN5ZzB4U1VTRHAtNFVUV3l2NVRQbXRyb1VwMUtySHR0bGw5SXFEak8teDJ4TExjMEZBTDg3UFRlQXV1TlZsUlA4ZU1iSnZrdHBFdE9LWlFNN0dWckY?oc=5",
+      "source": "Skai.gr",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-17T15:11:00+00:00"
+      "published": "2026-12-17T15:17:22+00:00"
     },
     {
       "title": "NemesIIS exploitation: From reconnaissance to ransomware",
@@ -297,14 +377,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T15:01:11+00:00"
-    },
-    {
-      "title": "Redis: Παραβίαση στο GitHub, εκτέθηκαν αντίγραφα 26 βάσεων – Τι να κάνετε",
-      "link": "https://www.secnews.gr/760078/redis-paraviasi-github-26-vaseis-kleidi-ypografis/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T14:57:39+00:00"
     },
     {
       "title": "PHP Patches 5 Critical Flaws, Including Decades-Old Command Execution Bugs in Its Apache Module",
@@ -321,14 +393,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T14:49:19+00:00"
-    },
-    {
-      "title": "Η ΕΚΤ επανεξετάζει την κυβερνοασφάλεια απέναντι στις εξελίξεις της τεχνητής νοημοσύνης",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQWWdQZzBVZV8tVjlKLTZMT0lxREhGOEpFVEQ1SWRIbEZiSHVhLUVFUGhHaE9MbWFVdlo5eFVUbGdBQ1BfYzFQZG5BcnJKY2ZsVVpBa2tvS0xNY1dORUFQQ2Yzc2pkY3ExenZJRU43QVdFZ1ZvMXRiUEFSMHRGQW5zWVYwbFBuOEpDdzZFcUFyUTVua1h4WnhWbkFncWFDcjFaVURwLTk5dDA5VEVuMmJRNnFaV0FqYkk5bkVheWNDMy0?oc=5",
-      "source": "SBC TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T14:39:45+00:00"
     },
     {
       "title": "Διπλασιάστηκαν οι κλοπές κρυπτονομισμάτων το 2026 - Στα 10 δισεκ. δολάρια μετά την κυβερνοεπίθεση στην Binance",
@@ -363,14 +427,6 @@
       "published": "2026-12-17T14:16:12+00:00"
     },
     {
-      "title": "Τα έξυπνα χριστουγεννιάτικα φώτα Govee θα μπορούσαν να αποκαλύψουν τη διεύθυνσή σας σε χάκερ",
-      "link": "https://www.secnews.gr/760048/provlimata-asfaleias-eksypna-fota-govee/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-17T14:15:00+00:00"
-    },
-    {
       "title": "Candiru-Linked WeChat Exploit Enabled Zero-Click Code Execution on Android via Friend Requests",
       "link": "https://thehackernews.com/2026/12/candiru-linked-wechat-exploit-enabled.html",
       "source": "The Hacker News",
@@ -401,30 +457,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T12:57:41+00:00"
-    },
-    {
-      "title": "Πολωνία: Κυβερνοεπίθεση στον πετρελαϊκό όμιλο Orlen - Εκτός συστημάτων το διυλιστήριο στο Πλοκ",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGZhWll2djREUk90NlpsWVMzS01KQVZOZGpURXpQTUd2c1N4R0dDRDh5OHlpc1RaYzJkNy1MSU5yUTdQMERwUXdtWGhlNHdKLXc5TV9NdU8wekRaMnpBQnJGZENHYWFXQUtNeERfQ0M0ZHZEdDY4anZFYlNGdkN2MjBSaWRESVYwWnh5NDVEd1gzeWdWcW9SdjJIeTFpcmJxeXktNXlCVmx4MFVoY0tNRzhLd1RDNzZBUzRJY0laZkdPNzhseHdzN0FFbw?oc=5",
-      "source": "ΤΑ ΝΕΑ",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T12:52:01+00:00"
-    },
-    {
-      "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
-      "link": "https://thehackernews.com/2026/12/when-attackers-move-at-machine-speed-7.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-17T12:40:00+00:00"
-    },
-    {
-      "title": "Λίγα μετρητά στο σπίτι και κιτ 72 ωρών για πιθανή κυβερνοεπίθεση συστήνει ο επικεφαλής της Αρχής Κυβερνοασφάλειας",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkRITUd6UXdoQVN4UDlKblJrLWlPdUNaNngyQVFRYWh1akJQOXVORnJjeXJHU1l2c21fQ0x6UzlUenA4MGhPMG1XaHk5V2hlVzhyMHQyVVF1bWVlNVN3bFJpS0w0REVxMGZLeGZJVS02T3kxS192Q3hqWk4zekM3VkpqM18tUWJKcHBYWkJTeGplWV91T0ExYkZ6ZTE0MnVSbkRVVG9SdXVuc19ydW44RHVNUWplZ0Q0dnBub013WERVU2Ftc3lTMGZJVENtdWwxZGE1bXdVdEdhbVJmd3p4bHhjMFZfQ1FYQjlfdEJPTFNTcUFmRGVfYmdseTloOS1HT3g5dEJTX2pGNHdwUFE?oc=5",
-      "source": "ANT1 TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T12:35:19+00:00"
     },
     {
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -523,28 +555,12 @@
       "published": "2026-12-17T11:41:08+00:00"
     },
     {
-      "title": "Google Agrees to Record $1 Billion FTC Settlement Over Gemini's Child Privacy Violations",
-      "link": "https://thehackernews.com/2026/12/google-agrees-to-record-1-billion-ftc.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-17T11:30:39+00:00"
-    },
-    {
       "title": "Microsoft: Windows IIS2Bleed flaw now exploited in attacks",
       "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-flags-windows-iis2bleed-flaw-as-actively-exploited/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T11:19:46+00:00"
-    },
-    {
-      "title": "To Me, My PHP Admins! Get Ready for a Critical Security Release Coming December 17",
-      "link": "https://thehackernews.com/2026/12/to-me-my-php-admins-get-ready-for.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-17T08:47:35+00:00"
     },
     {
       "title": "UAE, Saudi Institutions Targeted by Hackers for Hire",
@@ -673,22 +689,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-14T06:30:32+00:00"
-    },
-    {
-      "title": "ISC Stormcast For Monday, December 14th, 2026 https://isc.sans.edu/podcastdetail/10216, (Mon, Dec 14th)",
-      "link": "https://isc.sans.edu/diary/rss/33620",
-      "source": "SANS ISC",
-      "tag": "threat-intel",
-      "lang": "en",
-      "published": "2026-12-14T02:00:02+00:00"
-    },
-    {
-      "title": "ArtexPot: Defensive Deception, (Sun, Dec 13th)",
-      "link": "https://isc.sans.edu/diary/rss/33618",
-      "source": "SANS ISC",
-      "tag": "threat-intel",
-      "lang": "en",
-      "published": "2026-12-13T15:02:32+00:00"
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
