@@ -1,7 +1,47 @@
 {
-  "updated": "2026-12-17T21:16:48+00:00",
+  "updated": "2026-12-18T00:48:09+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "Αυστραλία: Νέα προβλήματα στις υπηρεσίες της National Australia Bank μετά την κυβερνοεπίθεση της 9ης Δεκεμβρίου",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPRjBtZlVaVUtVZk1jNVRKTnNieHV6aUwtSnI4UWd5YllTNkNRM04xdS1IdndjaGVBaHRSbFh0clJsbEJYVUpPM3FoVHJnd0RCTGNiTHJvU3p1M2l4c0hLdVNzN2NhVHdrSDlHbFpnb2pRaDZ2LUt2OGFrZGxkNE9ndV91UlhrRW0zTjBLNlJVMVhBV1p3b2lKOHNxY3BiSzI1Ymw1U0FpT0xPR0ZrQm9ua0dGOGZ4eTFnMkZDeHZITTFwUkotdjdad3kwak5jZ3gwb2RsZDZKd1E4RE1iMUNYUHVPMmxYN1XSAewBQVVfeXFMUFNjQkM2VGZRN3hobU51NGd6WWh2S1E5THp2X2Vfcml0MURzbUFkWHdKM0tCY2hUY2ozQXNsYjZJYm5JUVh4N181X3NwWk05TkFXS3FLcmMtdExZY0FWMElrckt5b3pCSDltMDJ4OEpNam1fQTQ2d0wxSkFQam9ZbkhUVEw1UmMxQUZjNXVNa2lPeE52a3ZJQWt4cldJTllLTTM4N19fX1RieGhHXzNLRkQ4S1E4X082cjhiQjR0YVVESHdGblRhUDF0QnNlQk1ILUhma0ZENWlCR0tGVG9NYnlLX2pqUl9IRUVFdGk?oc=5",
+      "source": "ertnews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T23:22:00+00:00"
+    },
+    {
+      "title": "Abbott: Διαρροή δεδομένων 14,5 εκατ. ασθενών – Ανάκληση FreeStyle Libre 3",
+      "link": "https://www.secnews.gr/760149/abbott-diarroi-libre-anaklisi/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-17T22:57:38+00:00"
+    },
+    {
+      "title": "Abbott Suffers 14M+ Data Breach &amp; Class 1 Device Recall",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/abbott-14m-data-breach-class-1-device-recall",
+      "source": "Dark Reading",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T22:35:32+00:00"
+    },
+    {
+      "title": "Gemini Titanium: Η Google λανσάρει το ισχυρότερο AI μοντέλο της για κυβερνοασφάλεια",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxOTUtkeW1CVnVrY0FGYV9WOFpOUXlHeDFRcGtRb1NGbWVmMXlCUTlWR0lUejZMa19ycW1LY2Vod3Uzc0V0S1V5eDlYSTBoemNySlJiLVM4bmZzdXl1elBGbjR1WExGa1loeE5iQXNSUC1yZG44NjhaRVdPdHU4Tms5SFVyLU83cE1DNnZjLUg5LTBXMnVwU2NGNjk1UjFJNWRUaFVuYlg3YWlJU0FFa3FteUxDaVRkYkJveUZr0gG2AUFVX3lxTFAxWDZiblRXSFVqU0U0ZHNZRTdsWkY1Njk0djRPZER3dlJiYkdUd0hrOGd3b2M4RG5ZTTFwZ1ozV2JQQkFIT2RwbUNQbVZjQkxzS3c3aXlDLWd0LXlRenNWSngzdUFydnRkaFpRc1FYM0Rhd242QXNHbXloZzN6R0ZwT1hGMmh4M0dXb0NpZktEWjJFRU43eWlXYnpBWGxNU3BLQW1mb1V6ZFctQVZpb3ZZdW1HUGF3?oc=5",
+      "source": "Ethnos",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T21:33:14+00:00"
+    },
+    {
+      "title": "What We Missed: Chinese Code Found in Air Force's Platform One",
+      "link": "https://www.darkreading.com/application-security/what-we-missed-chinese-code-air-force-platform-one",
+      "source": "Dark Reading",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-17T21:30:07+00:00"
+    },
     {
       "title": "Συναγερμός στο Στέιτ Ντιπάρτμεντ για πιθανή κυβερνοεπίθεση – Εκτός λειτουργίας τα ηλεκτρονικά συστήματα",
       "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQS19rOEhvYm93VzNIWGZCcS1XQzhjUHh1UE00YS1fMzZyOXBidkNjRW5hOVRZc29ET0Fpczg5RzQ2NS1YWkZCSGh1MlVjb3dpWHNVR3BUQlJtNUoyVnhGdVY4V19kOERmOXI2YlFsSlFqSFVOTTJTb1k1NzZDbUJFdFozNFZzRlQzYUtpOFU0cVFMVmhOOHdUakRLNHF4YURzcjFQOUdBeFFyTW5XbU1xUUNDSXBaWDJMX1ZJMWMyc0dMaEVFd1U4X2pTRGVhdGszY2tmdzM4S2JPNS05bzJ1UnNpQ1U?oc=5",
@@ -59,14 +99,6 @@
       "published": "2026-12-17T19:48:21+00:00"
     },
     {
-      "title": "Συναγερμός στο Στέιτ Ντιπάρτμεντ: Φόβος για κυβερνοεπίθεση- Εκτός λειτουργίας τα συστήματα",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE9uSXk0X1VzbWhBOVljOGMtV2dmME9OWG5MQi1VUXZjXzV0SGlZM2YtV00yVkNJaUplMmlJcVozR3pLemhXSUxEXzluUEtRc0p6MjZQcUVPTG5UOVVCdFJNOFp0MWxTOGZidEVVTkotRllIVDBZVU5EcQ?oc=5",
-      "source": "Libre.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T19:44:58+00:00"
-    },
-    {
       "title": "Συναγερμός στο Στέιτ Ντιπάρτμεντ για πιθανή κυβερνοεπίθεση",
       "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQMUs1ZVZFSE13NXZXc0xtRDRGVWNGZVAzQ2hYZGU5cmNSYVEwdXFqZlE2ZFROS242aHZRR0JJRk14RHVJY21BMEdJX2cwX295SEJwWVdMTks0enR3N0Z2ZnhtdXhoVDNDc19TYWJzck8xckN0ekFVeHBMMEJSZEZNMGhiY2ZzMTV1NWdMb0NDOTdfSjRhNXZQWGpYa3B6dWxPTE1yVzV0UU8?oc=5",
       "source": "Parallaxi",
@@ -89,14 +121,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T19:24:00+00:00"
-    },
-    {
-      "title": "Πράκτορες ΑΙ εγκατέλειψαν κυβερνοεπίθεση για να παίξουν Tetris- Για ποιόν λόγο το έκαναν",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxOVWEyMldKWHNiWDJnekhvdEVzQklqNXp4cFAyYXh5NENHYnJicmFtNWRDd253UDI0TlRYdjNpdFVUQnItM0tJREZGa0FFa2hwWjZReVp5d3ZDRDd4Sl90WGxIVHBaVVRZSzU5TEVidS1vWEIyVU11OWJwN0oyeHh5eGxHSXgyT2lUVGJMYUl1Umg0SEQySkJLQVlOR3VnZEpqVWd5bTNXakxiOFNfcHhVTlJELXVRUlBoejY5TjhBSkZybU5FU1lCOVBLU3c0WFZmWkE?oc=5",
-      "source": "Taxydromos",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T19:23:04+00:00"
     },
     {
       "title": "Στέιτ Ντιπάρτμεντ: Εκτός λειτουργίας συστήματα μετά από πιθανή κυβερνοεπίθεση",
@@ -171,14 +195,6 @@
       "published": "2026-12-17T18:21:33+00:00"
     },
     {
-      "title": "ΗΠΑ: Εκτός λειτουργίας τα συστήματα του Στέιτ Ντιπάρτμεντ – Φόβοι για κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxOZXAtQm9tRVphcm1jMndpTXJRaHZyejNoUzh5enptbVg2VnQwQlZWWFdQMU1LZzRXSzdUZmUxSm5Qdm9rWkRWVlZldnFWVWViTUZwV2ctT1JTVVhrTE1uMWUxa2tEcHIySVBObXk1aVNpU1B1OTRtRWk3dzNuNEpfYjVXWXZ1ZzVLMlpXZjhfN0hicjFiN2FyTmpWV28taVNfRzl5alpMRTVyTDVVM2Radw?oc=5",
-      "source": "Flash.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T18:07:55+00:00"
-    },
-    {
       "title": "Κυβερνοεπίθεση στη γαλλική διαχειρίστρια επενδύσεων Ardian: Χάκερς ζητούν 10 εκατ. σε crypto",
       "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY3MwcU5RVnVGOWhPWjZoQWFDeUZnS0JHaTdUbUpjY2N4MjVqb2tuTGhBZEx2cExwdHVXeExXSG9ERkx4SUVkYnludzlqSFIwakhhZHpuUWRsdE93a2xrMHRqZjZHU0dNXzVUTVZpLTZJbEZ5azE5YmJuUGEtdnU3SVJ2bDIyMGdyWlhHVnJOcWtkVEs3c284MzB3NVIycnpmbkVyRUVpb1lSRlVCUUhJaVBrRW9jbndUNW90eU9NTE54TjdFUGs0aFAyZTY1VFR4MGR0M3BUUWtXN0JOd1E?oc=5",
       "source": "PowerGame",
@@ -193,22 +209,6 @@
       "tag": "security",
       "lang": "el",
       "published": "2026-12-17T17:53:48+00:00"
-    },
-    {
-      "title": "Alberta: Κυβερνοεπίθεση στην καναδική επαρχία – Προσπελάστηκαν προσωπικά δεδομένα",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTE9nR2ZraFdEam92ckRFWDBLWTJUVUQ4SVNXRk1teVQ1NmtfdElPSVFYZ1loeHhsNGp6aEtNcGx5MjdZbzRUZ1lNM1BmZXByVjhKMG80UnRaWjVVdzQ2ZFFSM21NZ1J2SmJRX3FpLW9ZZV9xMWZyZEtXY2RUcWo?oc=5",
-      "source": "SecNews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T17:53:48+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην Ardian: Χάκερ ζητούν λύτρα 10 εκατ. δολαρίων σε crypto",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxPN0x0M0ktVFNESng2UFJiMkYwUkxLaXdZV1BObW1VVUJiQW5lbk9pRU9VUk1lN3M5eGVVREJFYWt6NFJNSkg3Q3Rlam1iendCRzhITHl6ZmFKWHY1NzlpY0M5QUVPOXBjOVZueDVOSmVpa0JFSU1SMi0xUmx5Mk9aN2hJemtVaXA4NldOaHdLYnZGUGFHTENhTXZYb1dQRENuU0hWMmI3LVZsQQ?oc=5",
-      "source": "Financialreport.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-17T17:50:37+00:00"
     },
     {
       "title": "Germany sends Android device alerts to Keenadu malware victims",
@@ -379,6 +379,14 @@
       "published": "2026-12-17T13:51:19+00:00"
     },
     {
+      "title": "Σοβαρή κυβερνοεπίθεση στον μεγαλύτερο πετρελαϊκό όμιλο της Πολωνίας Orlen",
+      "link": "https://news.google.com/rss/articles/CBMilwJBVV95cUxPYW56VDhvYkpPYWFPdUw2dS1xWkhLWVY4TjEtc0RHYzFJY1phUXh1cWhLZHd2Y0VORTA3SXNZMkVEQzZvUm9nMTB3bHVEVWxMaWVLRGYyY2NINHJ2NnRHejljdzRlVUhBRU1rdHJvQ2EwNTdadW1vckV5MElXTHJRMUNzNFNpbi04R0xuYzg3ZDRoVkRfSDNZd2wwNWVLd1ZFNkw4LS1PUnhxdnh5cXd5SVQ2V3htNlhHYTdLLUpBQU9ZZ3RucHptOUZRTnU5a0ZmS3pMcnBXZnptNlhFb0lvLVdnVGJ5U3VGLXZySXVSSEFMR19PNHdQY3lNZkljZng2Rmt2WG53ajhKSkJjZHJka0hIQ05kcE0?oc=5",
+      "source": "BusinessDaily",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T13:30:25+00:00"
+    },
+    {
       "title": "TikTok fined $2 bilion in Europe over addictive design",
       "link": "https://www.bleepingcomputer.com/news/security/eu-fines-tiktok-record-2-billion-over-addictive-design/",
       "source": "BleepingComputer",
@@ -395,12 +403,12 @@
       "published": "2026-12-17T12:57:41+00:00"
     },
     {
-      "title": "Orlen: Κυβερνοεπίθεση στον μεγαλύτερο ενεργειακό όμιλο της Πολωνίας – Τι γνωρίζουμε",
-      "link": "https://www.secnews.gr/760031/orlen-kyvernoepithesi-polonia-energeia/",
-      "source": "SecNews",
-      "tag": "security",
+      "title": "Πολωνία: Κυβερνοεπίθεση στον πετρελαϊκό όμιλο Orlen - Εκτός συστημάτων το διυλιστήριο στο Πλοκ",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOOGZhWll2djREUk90NlpsWVMzS01KQVZOZGpURXpQTUd2c1N4R0dDRDh5OHlpc1RaYzJkNy1MSU5yUTdQMERwUXdtWGhlNHdKLXc5TV9NdU8wekRaMnpBQnJGZENHYWFXQUtNeERfQ0M0ZHZEdDY4anZFYlNGdkN2MjBSaWRESVYwWnh5NDVEd1gzeWdWcW9SdjJIeTFpcmJxeXktNXlCVmx4MFVoY0tNRzhLd1RDNzZBUzRJY0laZkdPNzhseHdzN0FFbw?oc=5",
+      "source": "ΤΑ ΝΕΑ",
+      "tag": "news",
       "lang": "el",
-      "published": "2026-12-17T12:56:18+00:00"
+      "published": "2026-12-17T12:52:01+00:00"
     },
     {
       "title": "When Attackers Move at Machine Speed: 7 Predictions for Cybersecurity in 2027",
@@ -409,6 +417,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-17T12:40:00+00:00"
+    },
+    {
+      "title": "Λίγα μετρητά στο σπίτι και κιτ 72 ωρών για πιθανή κυβερνοεπίθεση συστήνει ο επικεφαλής της Αρχής Κυβερνοασφάλειας",
+      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxOTkRITUd6UXdoQVN4UDlKblJrLWlPdUNaNngyQVFRYWh1akJQOXVORnJjeXJHU1l2c21fQ0x6UzlUenA4MGhPMG1XaHk5V2hlVzhyMHQyVVF1bWVlNVN3bFJpS0w0REVxMGZLeGZJVS02T3kxS192Q3hqWk4zekM3VkpqM18tUWJKcHBYWkJTeGplWV91T0ExYkZ6ZTE0MnVSbkRVVG9SdXVuc19ydW44RHVNUWplZ0Q0dnBub013WERVU2Ftc3lTMGZJVENtdWwxZGE1bXdVdEdhbVJmd3p4bHhjMFZfQ1FYQjlfdEJPTFNTcUFmRGVfYmdseTloOS1HT3g5dEJTX2pGNHdwUFE?oc=5",
+      "source": "ANT1 TV",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-17T12:35:19+00:00"
     },
     {
       "title": "Microsoft: Users may need to reinstall Windows to fix update failures",
@@ -633,22 +649,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-15T22:23:42+00:00"
-    },
-    {
-      "title": "Agentic Attack on German Engine Diagnostics Rapidly Infects Supply Chain",
-      "link": "https://www.darkreading.com/cyber-risk/agentic-attack-german-engine-diagnostics-supply-chain",
-      "source": "Dark Reading",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-15T22:06:45+00:00"
-    },
-    {
-      "title": "'SoftSeal' Flaw Let Hackers Spoof 100+ Brands via Microsoft 365",
-      "link": "https://www.darkreading.com/perimeter/softseal-flaw-hackers-spoof-100-brands-microsoft-365",
-      "source": "Dark Reading",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-15T21:06:58+00:00"
     },
     {
       "title": "Apple Patches December 2026, (Tue, Dec 15th)",
