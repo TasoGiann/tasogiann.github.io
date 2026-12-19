@@ -1,30 +1,110 @@
 {
-  "updated": "2026-12-19T08:06:23+00:00",
+  "updated": "2026-12-19T14:15:07+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "ΕΤΕπ: 7 στις 10 ελληνικές επιχειρήσεις επενδύουν στην κυβερνοασφάλεια – Η απόσταση από την ΕΕ",
+      "link": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxPSENEQjgtR2J6ZGtIT3I3bXQtTktfeXA4M1Y1Yy1xZFNUbzZ6bjlUM29WeG85ODROT1NjZW81RnBxd3BLcDFYNUZiODdEWWRUVU5YeW1raEE2Wnd4OE9tRmZ1UWY2OUJyWF9FLVlxellaZ3lpRUpXOTNGTXp0SnUwSTFkRWhFeUxZcThSbGlTX1BWcnlwZmFIVWFzbFhGdlZ5aEdGQnFibkllc1NIS214Z1c1T3VXbkFJMXJRYmExa0FVVUxrLUJGMDVuSkk4QWlnSnd0QVVjTFh6QQ?oc=5",
+      "source": "Reporter.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-19T13:53:03+00:00"
+    },
+    {
+      "title": "Κυβερνοασφάλεια: Μόνο το 45% των επικεφαλής δηλώνει έτοιμο απέναντι στην τεχνητή νοημοσύνη",
+      "link": "https://news.google.com/rss/articles/CBMilgJBVV95cUxQR2xGbDJhRGRjSnJlQnRTOThOaGh3c2JWdlJKUWYzVTBJTHFza3VmUS14T2t5VEJfY0NucVNuUFVMVUlSWEI3WFB1SGhiaVNqRXlxOG1neUFRbmRBaFY4emRDakx5NW9XWURYdEFjZmNlRjJ6WjNKZDFBUFBvRlJnZ2JoOG42M1YzRnZlRHkzQUdBeHRKb2JPV25uYXotTVpSQlFRaWtUZ2RPZWg3c1ZMZ20tUXNaR0ZDWDAzbkwwaGw5R1MtQkRESkp5NmhMM3NsbWZfYzRPZF9nX19RY3FZVVhsRkk5aVpLRGpFZDVEYkFIbGhadWI2QUhFRFNhOFU0RndTbTZfa3RRUk8zNTFCUi11WVBWQQ?oc=5",
+      "source": "SBC TV",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-19T13:05:50+00:00"
+    },
+    {
+      "title": "Microsoft: Μετάβαση σε υβριδική κρυπτογράφηση έως το τέλος του 2027 λόγω AI",
+      "link": "https://www.secnews.gr/760639/microsoft-ybridiki-kryptografisi-2027/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-19T12:56:22+00:00"
+    },
+    {
+      "title": "Βέλγιο: Κλάπηκαν δεδομένα περίπου 600.000 πολιτών σε κυβερνοεπίθεση στη φορολογική υπηρεσία",
+      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE9KSHhIZnRRQmxpNHJXZDMyTlVoaUlIUzZ6NmtyUFZpaDdjeDc5WG1VQWlBVGlHSk1WOEw5MkFFTEpUNW1ULWxyVldka3R6MlJ2QWc0NEMwNjk3ejZuRHVKSEpteHl3R285ZUw4RUFueHBFTmM?oc=5",
+      "source": "ΠΤΗΣΗ",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-19T10:54:28+00:00"
+    },
+    {
+      "title": "Gravity Forms: Δύο ευπάθειες επιτρέπουν ανέβασμα αρχείων χωρίς σύνδεση στο WordPress",
+      "link": "https://www.secnews.gr/760632/gravity-forms-eupatheies-wordpress/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-19T10:48:47+00:00"
+    },
+    {
+      "title": "Βέλγιο: Κυβερνοεπίθεση στη φορολογική διοίκηση - Στα χέρια χάκερ προσωπικά και τραπεζικά στοιχεία 600.000 πολιτών",
+      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxNWUxMU3otSThycWk2WlJqUmRJSWFuTktTbEUyZGNHMDA5OEpMUU5pSmo3bnFTdjFWMVdFM2lLTEIxTHNfVnZObVJXcEpjQTh3cHJDRGg3X3R3TVJNeDZMd1VaV3V1YTBpQ3N3dGhPXy1FOTlfVXFrUU80Y19hcEhZYm43T0ppeENseGlMdzdFX0F3V3NDV0prRVFaa2piajRna3g0d0VUWUtVQ2dtaEVrcnNWeUg3bVIyc1gxWlVHRHdzR1lGY0xFeWwxZ1JYSno3Z0xsUXg5LXhoc2k1UUFISERYTk4xZ0h3?oc=5",
+      "source": "Ελεύθερος Τύπος",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-19T10:10:29+00:00"
+    },
+    {
+      "title": "Απάτες της εβδομάδας (12–19 Δεκεμβρίου): ΑΑΔΕ, ΔΕΔΔΗΕ, Market Pass και Redsys",
+      "link": "https://www.secnews.gr/760627/apates-evdomadas-redsys-19-dekemvriou-2026/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-19T09:47:54+00:00"
+    },
+    {
+      "title": "Vimo: Διαρροή δεδομένων 104.000 πελατών ασφάλισης υγείας σε Illinois και Nevada",
+      "link": "https://www.secnews.gr/760622/vimo-diarroi-illinois-nevada/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-19T08:54:24+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στο Βέλγιο / Διαρροή δεδομένων 600.000 πολιτών – Εκτέθηκαν και αριθμοί τραπεζικών λογαριασμών",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNckZPMFNVb3NxZjhsdy1FQ2F6cWZmMVZyMnBXS2x0bmRxY1M4UERqdTRfX3RGM1FMTVN1TGk3SkN1cUlGbk4tdFFQbEMwemtqQktWRmtDZEw4Rk5vNGJfMkNJTXEzWURmbjNnckdERnp2NTcyaGMyX1lIU0JJMEthbjV2UlZUVUpUMmFpSUh3amJMNGZNbHhfUms1TDNYcmlzSXVHT1MxeFVtTlo1bWtzZGMwajE?oc=5",
+      "source": "Avgi",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-19T08:52:00+00:00"
+    },
+    {
+      "title": "Βέγλιο: Κυβερνοεπίθεση στη φορολογική διοίκηση – Διαρροή προσωπικών δεδομένων 600.000 πολιτών",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNdVhZOVpFV1Qyak5xYWE2RUt2VWMzUUVTMlVmZDhFclZxMTlzTVhXVGxMQTh4aHRrYnpBbjFkNU0yb3BGcTVsQkg0M3NBc0tPV2k1bWhjTDVRcTE5TlI2RlBCeHRYcy11UEFQWVhFVnJqb0lKeEFSVlB0WXRVVGhfbTMwanZyNkRNekVjUHhHZjlweUhXTUtPSVZ4c1ZxOGVjSnVYanFOQS1ucUJwNE5Xd1dmYnZPaklPZzdyb05oVm94SXFZNkHSAcsBQVVfeXFMUENtVm1zTGZLTjVVWExvMFlOS01NamREbkFNUXdoa0tpMEpzdmFla3pUaU11c1FzSG5qdzl5aU5oMnNhRmhjSHpDTGFOWGFDZ2pLY0hvcVUxM0duc0N2cUdUOFZyODNESmFSRlFlMjcweUh4RVVvZm9XOWUwVXZFWWliU0Y5VVp3TnktQ3U5R3FqZXZ1RG1oUkNWYnZNTWJLbDlNV3U1NmItQVR0OXI0aWNaaEszbmFkQUxnQzlPeGNTSWs0MjgxWURxMU0?oc=5",
+      "source": "In.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-19T08:24:25+00:00"
+    },
     {
       "title": "Η… κυβερνοεπίθεση των Καλικατζάρων!",
       "link": "https://news.google.com/rss/articles/CBMinAFBVV95cUxOMzVfWXR1VFBva0ZmOE5QS19DMUFTLTdFeUtCWjBXUDVLYnVMU2tncmhuams2a0MtWkZIZUdvRHFuclRvZV9YdXFKUHpJaE9lb0xxN3dIdjBtN0MtLTNBR3JNVDdFY1VTZXROamFvR2RTZTJvSnBvTFhNRDZSSllyNVNwNUhLelh6cTZRZkhKcS1TcWV2bnA0V3l5czc?oc=5",
       "source": "proinoslogos",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-19T08:01:30+00:00"
+      "published": "2026-12-19T08:01:04+00:00"
     },
     {
-      "title": "Κυβερνοασφάλεια: Η τεχνητή νοημοσύνη επιταχύνει τις επιθέσεις – Η εικόνα στην Ελλάδα",
-      "link": "https://news.google.com/rss/articles/CBMi7AFBVV95cUxQUlphaWpyRkhjVU42N29VZmdqOVhQTkRieWN2X1AyVldXT2djWlg1TzR5VlRGVDBkOE5nZnluTzN5NmU0bXRSNzE0TEFNY3RQVEFzbTVSMnhaZEJsTUkzOUpkUExPOEJGclU1eU9CYzkzTE1zWWJjc3BCN2RPRWVGTHRVQURBbXBlSHMycEFqa2dtOHBISXZOYmJfRDRXRzQxaHlkbHpMSHRCSmZ2b2FjSTRjdHJqVURMbjhOSkJyd0JNOS1wQXpVN1lZb0NoZkFBUldjZnpyY3RfYWZnX1RnMjhfOXFkWnBrc1RabQ?oc=5",
-      "source": "Real.gr",
+      "title": "Βέλγιο: Κυβερνοεπίθεση στη φορολογική διοίκηση – Διέρρευσαν δεδομένα 600.000 πολιτών",
+      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxQNHlTaFNUczJaTjVVNHBacTN5S2NBdU5TLXYxZHJzRElkc2p0TWo3a3RMcHpHcWFVYVVZNmpHaDRKUXpYck1GNkxaRGdxSkpwZE9BelZROW1MekdDYmtwWm5KWlRlME1TTWVMbU1NSTBoMXV2QWdSTk5waGZWYjZlUTIxQzJvSFVvcjV2dGI5dkdqMlhVZmZvT3UyX29sbFJJblktYTlB?oc=5",
+      "source": "Pieria24",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-19T08:00:02+00:00"
+      "published": "2026-12-19T08:00:55+00:00"
     },
     {
-      "title": "Βέλγιο: Κυβερνοεπίθεση στη φορολογική διοίκηση – Διέρρευσαν προσωπικά δεδομένα 600.000 πολιτών",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxOZ1c1amx2aUNCcGhkTGZXd0x3TzI1Nmd2MHFubHlnSUlHbUkyWDNuWjlqSDBmcnNIZjRKRGFkdUpleEJsdVJ1bXZ4YVBiSTdnSHJsdGJxVktlWExPd0xPSlpJbGdfNjhNOGk1cWZlaUl2OWRhcE9IVFplMmZ6TDVGSWR6eTl3TVlyQkc5emxjSjZrY2tiaFRFLUhtb3h6SU1QdVRaU2ZLazdmY0tkMGxRMzJUWkhIaktVVkFta1VERGtCZWVhWC0yeEgza2M2Z9IB0wFBVV95cUxNRW9SX1BHNklQWG9tNFh3WC1jczhYOTI5ZkxsMHp4T3dTLXNKWnJNTnJGdnJfcm1JTkQxSzVxOWx4a2xwaXJLNG93Ujg4YUE1ZzZlWXdzV2N2UDBfZXhRZk5URlFVV0tROExfOVFaSV85VHRSRDVySElMOFRJRFhKVTRydGIxNTZON1dCcmNlT1QteHAySjdMWlROc1BodGxMM1hfS0VUQnRScnFDQUo5N3hxSkVLXzVqbXd6QVlDUkVscmMxcHdrVnFIWnBEUjc0XzBj?oc=5",
-      "source": "ertnews.gr",
+      "title": "Κυβερνοασφάλεια και επιχειρησιακή ανθεκτικότητα: Η πρόκληση της ψηφιακής εποχής",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQVTVCWmJZalFIVlQ2eGdWeVpDODVseHdxc3lLOUZHeGcwaGlTdzRCQTVvc2duRDhQMXoyZ29UdjNZOGRtV0h4NVNtTzVrcGg5c0FBbFlRQVk2aEwteUE2cS13eEt1U2pYNU0xUDBVYk85UnZjUEktQ0lETjFwR2hkTUx6RC1rNDBtOFRQbzhtcEhFTnc5TVp4UEtwTmpxdXhIcUV0V21BZXJTX1plai1vWlA2aExMU3VfRlVkZTZHdURESmNPdXJCWHBrR1RaandVQXlyYmh0dw?oc=5",
+      "source": "ΠΟΛΙΤΗΣ",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-19T07:50:59+00:00"
+      "published": "2026-12-19T07:40:33+00:00"
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -57,14 +137,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-19T06:38:32+00:00"
-    },
-    {
-      "title": "Δεύτερη επείγουσα προειδοποίηση της Εθνικής Αρχής Κυβερνοασφάλειας για ευπάθεια - Τι να κάνουν οι φορείς",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOWDZjRE03WjRxUlV0SjRmLW1uQWo5OENwYmluSHdjbXlMY0tmQnB2Q0F5VTN4S3RicWN2VzBXbG5peFdEb25xVE5UWnBKUWg2TlZnVWxiYUl3eDhwa0N6c3lucFl0ZUdYUXRTOGl2WmxZYV95WUFXQU1xbktLdTlkQUpDWFh3WjRnNlpMc2p4LUtsRGk2eWNYYTZsdW03UnRWS3phczBKdGwwSW1CYS1XVWxMdFVWazh0a25OR1phZ9IBxAFBVV95cUxONjhmNlhUM3EyMUY5bEIxcDlmcGJsc0dtV3ZMVGU1VE9UM2I1bXN0aUxPYjhwSXJEUVg0T0pZQ29iMkx5b1hMSGZhem9nMGV4ZUYtRzZEMElSRVIyOXE3MHMtTl9YUXB1TUt1QkZMVnhOZkNYMHQ5TDZXaUJNZy1uUGdIT05nU2x0ZW5WWm5yT3Zqc1FIbzRrbHhZbGIycnFBdFJCSEdoN0d5dU5EczU3MGdYN21BSHBkUnFUNEpFMGJHZE5z?oc=5",
-      "source": "Skai.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-19T06:34:05+00:00"
     },
     {
       "title": "Χάσμα στις επενδύσεις για την κυβερνοασφάλεια",
@@ -155,12 +227,12 @@
       "published": "2026-12-18T22:41:27+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στη φορολογική υπηρεσία του Βελγίου",
-      "link": "https://news.google.com/rss/articles/CBMieEFVX3lxTE01M3BBZVdsOGlQbHB0OHN1cnk4cjV6TlFjR2ppczJwOFZaa1FKaTA3YklXS2Z6Mnd0UXA2WHIwX25GdWRKV0I0RU5SX0RqSm5iZDAxMEMyWm1aRWpuc19RdnFnaDR4Yzhzc0RuME5JZUFFU1JIaUJGZNIBgAFBVV95cUxPZmhjVG5zR2s2ODR0YXBEQk5zWmxZSEJRSTB6eDhqUHFsdjJRb0dEMjU2QnFoa1JwTXd6ZjlpcHlDa2dSOWVwQmFOMlFBekJvd2ZKZUtadWt3N01GVUpCbTcxVDNnYXdCUFVkQnNVUVZzMjZiM3AwNElSNmVLQ3dLNw?oc=5",
-      "source": "pelop.gr",
+      "title": "Συναγερμός στο Βέλγιο: Κυβερνοεπίθεση στη φορολογική υπηρεσία – Κλάπηκαν δεδομένα 600.000 Βέλγων πολιτών",
+      "link": "https://news.google.com/rss/articles/CBMi1gFBVV95cUxNejRZN3JhMkNxYnoxVEloZ2xxSDBSVFNWN3dkLVIxbEZwS25CaktoTGZlYTRaOWU1aWVqVUtNQ1FGR3cwQzFVYWxnSVNmOVFkc0hrOFEyVk9yMEdFTlBqUUp0UG0xRzZZbjllbFNiQXl3X3VPRm1mdTlpUmtOQUlXOEFrb1dFRGdZZ2ZxVXdVMmh2RE11TUw2X3BEOTdOZ3pJMnMzZDNGaWhTaGpNS0ZnaTVwSWhxR2U0RkQ4RDJPLUNMMkppcTZydDBPMndVRGhYajlVZHN3?oc=5",
+      "source": "topontiki.gr",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-18T21:57:50+00:00"
+      "published": "2026-12-18T21:46:11+00:00"
     },
     {
       "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
@@ -228,51 +300,11 @@
     },
     {
       "title": "Κυβερνοεπίθεση στο Βέλγιο: Κλάπηκαν δεδομένα 600.000 φορολογούμενων",
-      "link": "https://news.google.com/rss/articles/CBMiwAJBVV95cUxPVjNZcElRdmgxR1pxWVdHdEVzdlhrcHdWTl9vbzN1LXEtcVl3R2pldHFhZlJLbGN1TUxZTDdIVVp4MEpQdkc2WTBsVDQ1bTN4TVN6Q3dpNWJRNnBmV1JEYVVod1NyT29MaDdsUkhCZUhWOENQblJNOEZLNXg4WGdWWEZNelh1UThMUXp0Q0x5dm5vTzhUY0FUdU1LTW1ZWm5Xbl9KRXJVcTVIODhwUEkybXg1a3U3Y3hPMlBtLUxweUE5V19UNzdUZjJxNEdrcWVCeHZwcXI3cXdKOFUtTVRxNDBVN0R0YlhSSEFlQjN5Wnd6RXNxenN1YkZSYS1zdjhnTmUwbDFoeF9Yb1B3c2RGSmZSWUJUVnJHNUhJN3pZUjF0aXd5cDBQQjBrdWw5XzBfdmVOa0YxWXhncXUwV0hfcw?oc=5",
-      "source": "ΕΥΡΥΤΑΝΙΚΑ ΝΕΑ",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-18T20:45:28+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο Βέλγιο: Κλάπηκαν δεδομένα 600.000 φορολογούμενων",
       "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxQRXdSWXhNaUtXajRGWWJVSXFPN0lHelkxMk56Zl9pM1NXOU5ubUFvc2VuYWtTbldwdmg3dWV4aVFzcXdjUndYdzFVRUt0cWZqelh3MnY2UjhQT3BseUtacDkxQnRGdzZkQ0pkM3o3VzBTazktMk5STDBKeEY5aEtva1diWUpocmxZV0g3cnJ0NVI?oc=5",
       "source": "CRETA24",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-18T20:33:03+00:00"
-    },
-    {
-      "title": "Βέλγιο: Κυβερνοεπίθεση στη φορολογική υπηρεσία, κλάπηκαν δεδομένα 600.000 πολιτών",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQdHM3MTQ3cFZxX0F2N0V0NGhUV2RpVFJ5SVZicDE4Wld1M3Z2UlA3XzVCeWpXdnpiQzBRb1NOSHZHcHd1b3hJczdxTF9RSW5kTkxlRngzWXUteHR6Q1E5VEhaNTMtZEU3XzJXaHp5cGFKZlcyUUJyclUyVG1fRjI5ZWpTckI0MlhNODNCRkVMeUhRR3RhdW5mbERHTnowVkl6M1VxVDl2Qk14eXctVm9PN3NmSTBmaDVBV2fSAb8BQVVfeXFMT2R3SlVMNDBsX1NueDhjblJrbFp4bU9Cd2xBclFGc0VpUWJpTHctai1jYjhLMFItVUVrYWc2T3ZuV3RhTW5NWk9ubWtXWXRGTm8ybndhamIyUFZpd3FydWpuY0d3MWRVbzNFWWo2MnBFNnRRdFAzZFgxUm01Z1k0NkE2RTd6dU9Ody01Y29MZDFCUkRfODI3ZFBWMllETTYwVTh4dDM2ei1XNTJvZEJHdmduLXdKUDlMMkpCUTVBQjQ?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-18T20:21:58+00:00"
-    },
-    {
-      "title": "Βέλγιο: Κλάπηκαν δεδομένα 600.000 πολιτών μετά από κυβερνοεπίθεση στη φορολογική υπηρεσία",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxQSHVsZVZCTF9ZOHB2WFlxN2NudEtoRzlPLXRidFM1dDF0VWJ6TUdfeU9NenZhTWNSeDhyd0labWlfREE4ZXdueVM3WERGd3dDZEhsNFJRMXFpR1NIWEp2M0xON1BBS29mU1lnUlg4aGYweGJodlVoMEplZU5BeURKakd1cVRURUVJQUJwZDFvZDItRTFUT2F4RDY5SGhla0F2OE9KckZmdWVwZUF2cHJRdC1qY2w5eU5mM0JiVUpMbEJ5Rklka1HSAdIBQVVfeXFMTXZILXVDeURlaXhEV09iZFd4LVlrRnhueS16RFFGTUJBVUNFR1QxT29UUXhjTWZnZUdfekRuOWZEcE5HN1BLRlJYMkowYnlnUjY0VEN2OFZ0QWtTVFNLWVVKc2ZxcFJFZ0xEclpVUi05UnVaR2tMUUtramhqMmZBZkdhQVFyWVdvc213dDk2M1BuTDVPclFDTEdLY2swNTZHQnY3S1pia2hKTVdaTTFJZGFhNnd5TkR0RnNWNHA5aDkwa3BHemxQcXR5X1lCeWE3TTh3?oc=5",
-      "source": "The TOC",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-18T20:21:00+00:00"
-    },
-    {
-      "title": "Βέλγιο: Κυβερνοεπίθεση στη φορολογική υπηρεσία – Κλάπηκαν δεδομένα 600.000 πολιτών",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOblZDbE05R0tBNXhmVjZKTk9Vd3Y4dEkyTUM5cGM2LWtFRHppSTF1WkFWdTZjU0RaWjItM0dOR1Z6VnFiSTZXWXZQREx6Y0hxeE1QWGVZYWFQa0tKVjNZNXpJVkViWnVyN1J2dXJ1eWlNdjFTVk96QV9vMmNTai16eWJiVUxCXzdxNlRaR00wejVXMkR0dTNQOUh6OWZaOU9zVTRMY3kyUHlleEZGNG5VYmVUcnZlMFNpbUs2MDRsYVpRRGRfcHJTVmRIbG8?oc=5",
-      "source": "PowerGame",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-18T20:18:25+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο Βέλγιο: Κλάπηκαν δεδομένα 600.000 φορολογούμενων",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxOMGFqZFRDVEJWdEJTR3lOTXB2RFdMYktzbnFEV2VNcmpaV1BITmdXb3R1TGtrMk1KekhET1JILW5LREo0ZnFiMkJITXFydTFlc200M2RTZ2NjOWpBNlppclFWcUJIMV8zWVJpalp2MTBQaDVQYy1RQ0pKcHdfR085dnBVV1VyTXpLOGNxcDcyd3NOMl9mVlhNTnpHNl9RYVN0Q0ZhQzdYNm1vZ1ZTVC05ZXVhTWVtUdIBuwFBVV95cUxQM0Rtd3pXejE5ZlRCcmpfQ0ktUGgxZkZyNU03RW1zWWl2aUlreC03d2dodVNTRG9QdXBrbFVIblBqV1o4SGN6cUJwYTh6ZFV4NXpVV1ZQWldqems2ZHVpS2V4SUlrcDBuQ1dDVmNJaVM0OWRxOTV4TU14MlFGMDFJMVJGSW11RVVlbGE3aFR2Ym5mamc5cS1JUmZtRlRXOVl6OWdxM1U2ZDJLaWpueG5EbS15cHFuYmN6LTJJ?oc=5",
-      "source": "ProtoThema",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-18T20:16:00+00:00"
     },
     {
       "title": "Polish energy giants hit by cyberattacks disrupting gas station sales",
@@ -339,22 +371,6 @@
       "published": "2026-12-18T16:49:20+00:00"
     },
     {
-      "title": "Τράπεζες ΗΠΑ: Η Κίνα πίσω από τις κυβερνοεπιθέσεις με AI;",
-      "link": "https://www.secnews.gr/760533/trapezes-ipa-kina-kyvernoepitheseis-ai/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-18T16:08:40+00:00"
-    },
-    {
-      "title": "HMRC: Επίπληξη για διαρροή δεδομένων 8,5 εκατ. εγγραφών από ευπάθεια του 2017",
-      "link": "https://www.secnews.gr/760538/hmrc-diarroi-dedomenon-weblogic/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-18T15:55:53+00:00"
-    },
-    {
       "title": "Chatbots Are Your Frontline and Your Biggest Risk",
       "link": "https://www.bleepingcomputer.com/news/security/chatbots-are-your-frontline-and-your-biggest-risk/",
       "source": "BleepingComputer",
@@ -369,22 +385,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-18T15:00:00+00:00"
-    },
-    {
-      "title": "Η Block θα πληρώσει $964 εκατ. μετά από κατηγορίες για απάτη στην Cash App",
-      "link": "https://www.secnews.gr/760455/block-plironei-964-ekat-apati-stin-cash-app/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-18T14:30:00+00:00"
-    },
-    {
-      "title": "Κρίσιμα σφάλματα στο LiteLLM Proxy επιτρέπουν κατάληψη διαχειριστή και κλοπή κλειδιών API παρόχων AI",
-      "link": "https://www.secnews.gr/760451/kritika-sfalmat-litellm-proxy-katalipsi/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-18T14:05:00+00:00"
     },
     {
       "title": "Amid Increasing Attacks, Small Businesses Need More Government Support",
