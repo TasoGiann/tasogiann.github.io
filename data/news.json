@@ -1,14 +1,118 @@
 {
-  "updated": "2026-12-20T13:26:25+00:00",
+  "updated": "2026-12-20T18:28:53+00:00",
   "failed_sources": [],
   "items": [
     {
-      "title": "Κυβερνοεπίθεση στην Ελβετία: Διέρρευσαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων – Στο στόχαστρο των χάκερ αστυνομικοί και δικαστές",
-      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTG5VUGUzTVh6MEhRVElUajgtdEdKM05pWjVTcUh6eHJGSUhoS0pvMUxfTFQzd3VJdDNWWlUyNHZ2Y2hVSUJEcVhLWmNrLWRkZ2FiLUVjNmFpdkhtVjZWdlF1NENzVXBRNkJWZTFNdkN4NWQ3NldGbHNhOWRHUlJJM2FsZmZ6ODJHMmZGUTNjRWprdHNuMEFCeVB5c05aQlNmS0hWdDJWcGRmNGZ3R1ZMVFlrVV9CdU5JLTROX01Wa2hqOVBLZWc5MnFqV0NTWDhxOGZOM2Y4SUQtYjM5aTFpd2tXQXc2eUNsaWlaLWU5SHFWcUhBejdXU19YUVR6S3FmOVE3ZXd3b0l6T05BYUVEOXJESQ?oc=5",
-      "source": "Newsbeast",
+      "title": "Λιβύη: Κυβερνοεπίθεση στους διακομιστές της LTT έκοψε κυβερνητικές ιστοσελίδες",
+      "link": "https://www.secnews.gr/760745/libya-ltt-kyvernoepithesi-istoselides/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-20T17:56:26+00:00"
+    },
+    {
+      "title": "Λιβύη: Κυβερνοεπίθεση διακόπτει εν μέρει την πρόσβαση σε κυβερνητικούς ιστότοπους",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPY2pXTGpJeXFTTDNjQy1nWjJFc0ZnUmY5OW8yZEthWWRER1gyYTJJcUV0eVVQa1R4a2FuTWwwb3BxUkVvODRHX3NYamdDZmg1Z3VYLWpVeTJsVmttVTJVem0ybHVKQzl2Z0t0WnhlM3FFM25QSVViNEJIVU56bGpMcVltTllGaEVVZlNBNlNYQ3JZbzN5c1ZRMGZ1MjNycTQzbzNlMFhGMjVkMUhZSlo4eHN3c3VzYUhZR0lWZVEtd9IBxAFBVV95cUxPX0lPakhnb05zSmVIclA0NWpmNHZsMkhFQ0xxNWVCUVBTVEczSE9sTGFGUnRRWkE5VFk5RF9TN1BCRk5Qb0F3VnJ6M3FwWDY0SWZfalhFWTNnS282Q3J0TFphM0tZYlo0MHNpSWxOUll1OGItVGlHNlVhdGF2ZVhIcENlNjhEQkNzVTZoZ3N3TjdsbENycE9aVklLTHY4RTZDYk5qZncxN0tJaUdudzgtdUxSd0FkYzFHZ0NNOS1xc0d2TGVk?oc=5",
+      "source": "ertnews.gr",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-20T13:14:14+00:00"
+      "published": "2026-12-20T17:27:00+00:00"
+    },
+    {
+      "title": "Λιβύη: Κυβερνοεπίθεση στην κρατική εταιρεία τηλεπικοινωνιών -Εκτός λειτουργίας ιστοσελίδες δημόσιων υπηρεσιών",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMW1YOE01QjREOHJ5V1JMcWNxcC1VMHNfUkxOSTl5ckJrZElFMVNoNlVvYjltd2lBZGZnY09OcGd4N1BTelpPRGRUdS0yc0g2ZnRuUGxVay1wR2k0S2tyb0taaDdCMktDZWdHRTFoZDVqYlYwTGxjZTl5YUgzTnlFZGdn?oc=5",
+      "source": "iefimerida.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T17:15:35+00:00"
+    },
+    {
+      "title": "Revenskii: 100 μήνες φυλάκιση για επιθέσεις σε SCADA ενέργειας σε Ευρώπη και ΗΠΑ",
+      "link": "https://www.secnews.gr/760740/revenskii-100-minis-fylakisi-scada/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-20T16:57:11+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη Λιβύη διακόπτει πρόσβαση σε κρατικούς ιστότοπους",
+      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQMm1nQ05yVW5jR3g0QVN6TkZWUElPVjFTUmdzb1MzS0tyalRRVTJ1RmsyQTBWbTJlekQxS0pDa095SG5rM0hicGxTLU03X1NXUzFXQ2gtMkV4NUs5WEhpRjJuQjFhVWZPbTk3UmNVSWNhMTNtN1Zub0RabWRtQmx5VTJmLTZwN0lPY2xlQVMyRllGQVZjOFN4R0M1UjcwV1Fway03cGtPbElFQ3RWdXVZNTExSkZZRUZnejVUbUNzczZEOWhLRXM2Z1FNU3dsS1ZYWVdvbGVBanN3NXI0VXFGczBsTmRfVmYwNmYxdlI2Um5MU2JJdzg1TGVZbUNMZWM2UzZDd2t6N1phMi1qYjhOSGEyc2RDd09vTVAzX1B2NjQyclU?oc=5",
+      "source": "BusinessDaily",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T16:54:42+00:00"
+    },
+    {
+      "title": "Μπορεί μια κυβερνοεπίθεση να φέρει το χάος; Τα 5 γεγονότα «μαύρου κύκνου» που άλλαξαν ριζικά τις ζωές μας",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZDR0R0hIb2hSTmhOYWdDVzlmc2xyYmwwa0EwUXVVSTNVeGN3VG5BbEYwY0RZUmR1VXNJc0l5Wl9tX3NidnBYRW93ZmdSWGtUWU03ckRFS0lzQmR5eVR5VE1YaHNkY2VfLXRYclM2TDlneU13c3lETTJ5R01sSDIwSld4R1ZhUTJSY0EzSG5vRTgzckN3Ty1qbWVEWThBYnlfLVBPaG51dnptRVpaR0tSNUI2NER2bk5ZTUU0M0VFanUyQlMwVTA2WHozVm03aFc3REHSAdcBQVVfeXFMUENRNU1hQXZ5ZGJCdE8tQmZzNld2VlhfUVgzMGcxaVo2RV9pX1ZLLUtBQ3Qzd0VRc2lXc1A2WkJiUWkxdGZHb2tUMWpndkNvTEJtbmxXSk1VZlVZZ05ka3NobTlGaHZvc3Q5NXRsYkFsWENUMi1GenYwaE9xek9nbHZOemxENi1sT19udE12V1M2aGxmd2NCbHh6dnVIZjJyWXZtRUpuSkotSWFhTHZUdWRWSi01VHJhRjdxblZlRXVXNUJ6azNIY1BwRTBxTldsV0tCNFZSb28?oc=5",
+      "source": "Reader.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T16:30:02+00:00"
+    },
+    {
+      "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
+      "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-20T15:26:44+00:00"
+    },
+    {
+      "title": "Αυστραλία: Κυβερνοεπίθεση στο υπουργείο Εσωτερικών",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnFIRVplaGlkTDNnUUZ4b0d1VGVyLXdPdzRPYlFnR3dzazAxVDJDdEhEMDBGYVRhanRnRk0xS2ZISXY3OUc1UVZsRTlURWw0NlVjbVlrSDl2SlNZZ2RONTJiZDV3WndpZjE1R3plVFYxRXBuRFVfcmV3MDVfdXZnZXgzWmRUbkpoLVpoVmQ5dG1uVGNh?oc=5",
+      "source": "ΡΙΚ News",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T15:03:52+00:00"
+    },
+    {
+      "title": "Νέα κυβερνοεπίθεση – Υποκλάπηκαν στοιχεία χιλιάδων δημοσίων υπαλλήλων σε ελβετικό καντόνι",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSW1KNEZGY1dlX3pnYXQ4SXhPQ25pZzlIZWlGdG1uMDZIaDNqZWhHSnlFQ3AxTDdjNVV3b3JySjlod2Z2ZFJoLUJPbHdwVHJKMjNoNzRQYmx4azBqcnV2cVh4Tlk3elVkdmg4RUExREJvQWdQd0hlTlBkS2xuenM4Q2xjN2djRzhOZ18yN2EzVXB3dlpOMThjbUZkOXh4Z21zaHhDczN5c01RWXBuNkVqSlBCdzBZaFctVXhweEphYTAzQdIBxwFBVV95cUxPemMwWUZZZ0hpSllzYmhoUVZ6RVVneWgzSC1ZVEpCeE1jNk81ODdScEhQcVZqYjV3QzdpSmMxY1RUdU4wVVQwMWJRdVJiU0dPUTJzYi1iQmRVMXhEUVJLeVRUSjA4SU5kNHJsRW5wXzVQT01WWGVrMVFJdlRia3oxRmRMUjVLMUx2d0FHdndBN1VWTmszYjVvUERUQjVwMXF6aG9FMVlmWndSUFVVRHJxOG43bzJySXpNSk84NlVTU2xGempTSHpZ?oc=5",
+      "source": "In.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T14:09:19+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Ελβετία: Διέρρευσαν δεδομένα χιλιάδων δημοσίων υπαλλήλων",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkFYOWl6VjZGenpKbXZZN0l1Ulg1UnM2cGZ1VlhNNi1DQmxPQlpVZG1CdU5CYkxmb1FfamllOE5LckRoblcwVDFmeDkzaUFZS216ZWlhZFpPQnRCSWdUd09uTjk2TFdNT2RwY3NpSFpsaHJkRm9SMUhvck43a3pXMXhjZHdZUmxZeEVicFlsbXpKajlVOEFEZlRHZ2htc3RqbUxXYmkxLUhZMjJWLVE?oc=5",
+      "source": "Cyprus Times",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T14:02:52+00:00"
+    },
+    {
+      "title": "Valais: Κλάπηκαν στοιχεία δημοσίων υπαλλήλων, αστυνομικών και δικαστών μέσω παρόχου IT",
+      "link": "https://www.secnews.gr/760729/valais-ven0m-diarroi-ypallilon/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-20T13:58:29+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Ελβετία: Υποκλάπηκαν δεδομένα χιλιάδων δημοσίων υπαλλήλων",
+      "link": "https://news.google.com/rss/articles/CBMimgJBVV95cUxOY1ZFZGt5aTNsNXVpNkpSU19IU0xuemxUR3ZIbWlCdmJzX2FYSDVqWVR1OFo0cVlsTld1M0hhUjRLbUZOenJ6YWc3OE5xaUtqVFZpSnpVM3ByLUc3RnE3eXpjVUJfLXNVTHhtYkV4TVBPcUZmaERSMzdnZ0N4LUFJLXN6OGptcUZyMnpqMTctLWRkSGJfclF1aU1NT1hwbjJyMmUxTTVrbF81Nm9FS1NzS3VOZDFBMXNUZHZEdU9HdGpRbWFIb1ZRSlhKc1I2VjZuMnltSS0tN21pa0Jud2EyRVZMQ25OWmJBRkNwRkNXMno4TTI2WWFDTXBmNHB5Mld6ZUxWVzI5ZVlqOTNGUnFfajhZMTlGMXJObVE?oc=5",
+      "source": "BusinessDaily",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T13:37:52+00:00"
+    },
+    {
+      "title": "Αυστραλία: Κυβερνοεπίθεση στο υπουργείο Εσωτερικών, πάνω από 50 οργανισμοί στο στόχαστρο χάκερ",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNeFhUdmhZdlRvN2s3VHNsQ045VGVuak5VWkxoM2lZa0wwak9LdE51a05MdGt0ekxtdjNlNUtza290d1psWWdkM2NwWXRBMlQtSy0xVkstdnZ6cUNSY0ItV3VvRVQ2cmN2TWVkVnY0Wmdab05GSzllWGFwZnF3emplWUtGam5md0prcERyNWo3UGhDT0VKdXVjb3dtYmFyWmJmajJvS080eVlSbFhfLWh2bGNCZ9IBuwFBVV95cUxQVGlGaktHRElfNlVndTBNbDZlRG5oYVNzeWZCTGNjUFF6elAtTThBVjU4TVNBcFBoMlgyUGtZZWlVeHA4NE5ncWlzRkhPdGphQzdXRDMwZm1NY0l3ckxldnBONC01TTZHTXFPbmpZM2ZGWndpZUZlNHN4TEs3U0otd0Yzck1oc1ZNaVcxT2tzY2dKdVZFempNcUNReEtRZ2J4ck1mYjdYNTBIUUhKZ2pxT1psc094eVliOEZ3?oc=5",
+      "source": "Pelop.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T13:33:01+00:00"
+    },
+    {
+      "title": "Κλοπή δεδομένων αστυνομικών, δικαστών από κυβερνοεπίθεση στο Βαλαί της Ελβετίας",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPanpKUjg1UjRPd21aU1otYlk3cVM3YTBxWnRaRmQ2LTZLV2NKX3F3bnRqV0htR3ExeERhV1ZaY09UWXF3U0hNTHRlLVRXM0o2UjBPOFUwY3A1SkdMQTdfQnEtNEc5d212LWp2SENTQnZuOXg5TkFOejdFZ3RfNTlid3hZWEtNanVFSHZrVGYyRnh5VkUxdVVvTGZnTUpxRV9aZ1FhUG03NGdOYTdEa2hlNEw2UDNUVHlrX19aLW1TSDYxMVNFdW4tRHdWamdZdw?oc=5",
+      "source": "ΚΥΠΕ",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T13:32:00+00:00"
     },
     {
       "title": "Samba 4.25.4: 15 ευπάθειες, δύο κρίσιμες 9,8 και κίνδυνος κατάληψης domain στο AD DC",
@@ -27,20 +131,20 @@
       "published": "2026-12-20T12:54:00+00:00"
     },
     {
+      "title": "Κυβερνοεπίθεση στην Ελβετία: Διέρρευσαν προσωπικά δεδομένα χιλιάδων δημοσίων υπαλλήλων – Στο στόχαστρο των χάκερ αστυνομικοί και δικαστές",
+      "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxQTG5VUGUzTVh6MEhRVElUajgtdEdKM05pWjVTcUh6eHJGSUhoS0pvMUxfTFQzd3VJdDNWWlUyNHZ2Y2hVSUJEcVhLWmNrLWRkZ2FiLUVjNmFpdkhtVjZWdlF1NENzVXBRNkJWZTFNdkN4NWQ3NldGbHNhOWRHUlJJM2FsZmZ6ODJHMmZGUTNjRWprdHNuMEFCeVB5c05aQlNmS0hWdDJWcGRmNGZ3R1ZMVFlrVV9CdU5JLTROX01Wa2hqOVBLZWc5MnFqV0NTWDhxOGZOM2Y4SUQtYjM5aTFpd2tXQXc2eUNsaWlaLWU5SHFWcUhBejdXU19YUVR6S3FmOVE3ZXd3b0l6T05BYUVEOXJESQ?oc=5",
+      "source": "Newsbeast",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T12:44:31+00:00"
+    },
+    {
       "title": "Κυβερνοεπίθεση στην Ελβετία: Διαρροή προσωπικών δεδομένων χιλιάδων δημοσίων υπαλλήλων",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNUmVsYkNfanlCeUVocU9JQTUxeG5EM2NtS0NWM0pzOXR6OWo3ZTJNVGMwNG4xSTNLal94eGR3LS1rY09fc1lsT3FTWF9WMFNoLWJMTnBwQWdYM2F2ZURZWUIzX29sMXF3N19WcnpVdkdfSUZ3bmduTkZHNEtMZFpFbTBaVjVZb1dhYmt5dm1uNVMtN05HVVo3UUg3blZzeTZGUDN2WXlGek9ETFdNSVdzRlN0d2pCODNQbU9NT2tIYzlSR1kwYVQ0TjJ5VUdOVzJH?oc=5",
       "source": "mononews.gr",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-20T12:41:59+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην Ελβετία: Υποκλάπηκαν στοιχεία χιλιάδων δημοσίων υπαλλήλων σε καντόνι",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNOG9mTjVleGdscHEyRmY3WVVVVDBqSl9xcl9tdUxOTHN3S29yOEg4TkdUZ0hjSUZ5MWVsVGt0TU1pU3gxbHBUS0k3dVB0VjhfcGE3andYaDhnOUxRQmgxdUViNThhWmh2SVlKUzQ1REFTSVdtd2p2eXVTMXlxWXZRY3MyUVVvaTVOYlpsSVRTeEVTQ04xZHIwQUMzSy14bFFpekFlYjJXUEZwSDNTd2dEY2o5UU7SAboBQVVfeXFMTnI4a2lia2YxT1g3UU9YT0FwSDNmZHpqei1fUE50WWYtRUR2QVJnb2psT08zbFY0cURaN2I0TW1hc0pUQ05Pci1nNUcwWm9DbnRwcnFNWURKVS1ONklITTJrR1VjM1BsbXViWTlya2RQWTRGSE9YZm5KSTc3bk9EcFZtdm1SdTh6TTQxd0lWdzVfRTE3aVoydkd4ckt4dkJpVWYxM0tJUUQ4ek9HcE5WTnBrOEM2X1pmenFR?oc=5",
-      "source": "Skai.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T12:30:08+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση στο υπουργείο Εσωτερικών της Αυστραλίας",
@@ -57,6 +161,14 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-20T12:19:46+00:00"
+    },
+    {
+      "title": "Είμαστε έτοιμοι για το επόμενο ψηφιακό χτύπημα; Τι λένε δύο ειδικοί μετά την κυβερνοεπίθεση",
+      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxORGc4MjZuNUlPaXJUTUtzOWdwZnFOcHVZNFgxanZFM3JHNmRoY0JuX2xfY3NBQUt2alNfUVAzYzZOeHBQaUJ4ekpFd0pOd21WTk94LXJIMHROYXNZZS1nUldXRnVjR0x4a05pbm9pbHo2Yzl2dktHLVBXcmo5cFJpUWY2Ti16dG5qUnJ1SGpmbmdMV2hrU200MThwZ3JFZUYzYmhjSnc2UDlaTUR3bzFR0gG0AUFVX3lxTE5CZTM0TWdUWWJmRVpiUDl4blNZaGQzeUpYaXpQeHMwbUFLLTdSNkxSV3QxRVI3ZjVodklWa1UtbnpCQW1pbm1OOWU1alBZbjY0OURaR1NIUHRqY2Z4eDIycEFrVWpTdFJMR3UwNENXRlV5YmNYcTVtNElLNHpYWkpjaFlTd1VzM3djV0E4WWt2OURPUHFyTkFuSS1yS181NlFqNXFkOHNMUlFldEJnUFQ4bUdPZw?oc=5",
+      "source": "Gazzetta.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T11:07:51+00:00"
     },
     {
       "title": "Χριστουγεννιάτικες απάτες στο Internet: 8 παγίδες που πρέπει να προσέξετε",
@@ -81,14 +193,6 @@
       "tag": "security",
       "lang": "el",
       "published": "2026-12-20T09:58:00+00:00"
-    },
-    {
-      "title": "Αυστραλία: Κυβερνοεπίθεση στο υπουργείο Εσωτερικών",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNYnFIRVplaGlkTDNnUUZ4b0d1VGVyLXdPdzRPYlFnR3dzazAxVDJDdEhEMDBGYVRhanRnRk0xS2ZISXY3OUc1UVZsRTlURWw0NlVjbVlrSDl2SlNZZ2RONTJiZDV3WndpZjE1R3plVFYxRXBuRFVfcmV3MDVfdXZnZXgzWmRUbkpoLVpoVmQ5dG1uVGNh?oc=5",
-      "source": "ΡΙΚ News",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T09:28:41+00:00"
     },
     {
       "title": "Αυστραλία: Κυβερνοεπίθεση στο Υπουργείο Εσωτερικών της χώρας",
@@ -163,84 +267,12 @@
       "published": "2026-12-20T04:58:18+00:00"
     },
     {
-      "title": "Αυστραλία: Το υπουργείο Εσωτερικών αποσύρει διαδικτυακές υπηρεσίες μετά από κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMinwJBVV95cUxQYW5zdGRzRVJoU3E3V3pyR0Q1N3hqUkdlQzBzTm9va1JoSW1MUW1RSUJyQy1DMzNLZ05vU29iQ0ZsbFdZWHV0S3IteTl5eHNDdEJROVhoTk9fUEJjZ19QV0FGLVJ4d3FTSUJvTHY3bEE4SWZ6YWNaaGJET1kwQkY1MUwtUkpRbE5Fa1poOFZiX3liRjdETzVBckNELWdwM0Z5MTJLM1VWd29Ja244LVZaeFp6eWJ4SkdRVzg2cEkyNzNkbTkwV2VkM3U0RlNROEZMWnk0TzFKOGJJbmJ3dFdSVUtFZE56QzBKQW1Sd2ZNZmUyMDBqMzBhNUtEbG1LZmhybm1JSHpuM1ByTGFLaTJpd3lQSzU2R2ZqZlEyR3JCbw?oc=5",
-      "source": "SBC TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T02:06:28+00:00"
-    },
-    {
-      "title": "Αυστραλία: Κυβερνοεπίθεση στο υπουργείο Εσωτερικών - Εκτός λειτουργίας διαδικτυακές υπηρεσίες",
-      "link": "https://news.google.com/rss/articles/CBMisgFBVV95cUxOMldCU3lUTFRoQ29rQmpVSjNsdUxaSDhWY29SMWNtYmhFS3lqNWM4QkVuakpxOWxqWnBsNHJMSFhYRmZmSWJnMTdOckRMcXBZeVp4QTZwUlV0ZEp3VVZEYnpNbDVpNzBONUdwVUcwWEVWN2ZfZi1IVzhkWkpqNFlqTHlabzM3ckg4Q1hQYzRQVldiNUxkaGZDeXB1R2k3el9LSGpiLWNpcW5MY3hvem5DQ05R?oc=5",
-      "source": "Pieria24",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T01:55:49+00:00"
-    },
-    {
-      "title": "Αυστραλία: Κυβερνοεπίθεση στο υπουργείο Εσωτερικών – Εκτός λειτουργίας διαδικτυακές υπηρεσίες",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPR0Z3dkhIZUt1WVB6VTRXYTZXRXk4b2NUa0RjTHNhb3VpVF9MYWduZkZGSEdvQlRvQ0JxT1NTQ0VFQjJCTWlsbGZGLWNnVkNZa00yWnFKUHlnQktycHpCY1F1ekxjc2pqTzZVMVBSLUVvMExfV2c1N0w1ODRUcXVBM1lLQnJhaW01QVgwbEtlMkdqbEdqcnkycXh3dVZtR3lRSHY3OHg3eXhlX0x6UG45b1FXOW5Ga0lDOVhlcHI5VFZzQdIBxwFBVV95cUxOVmdnSEtaZ1U2cGVTTUFuMHpacUE5UUE0cVY3Q0pMWEVnWW5xTlZLQ0ZhMzhGd3E5amJTdVJ4c0ZrQlFUQ2JZblZGNHl5RUlXVUdLWGtadVhWU212WThnN3M4WDZjSmJ6bUhGOVZ6RHEtM0VzdGhyMmwwMjI3TFpaOXA0Rnk3c3JXOC1KZ0d4UzF1cXMzd2dNV1dJOHI4cjEzc3lZR0hpcTNlMjJvdlZZakJNS1MtX2kwVDY4RC1HbjNFd3MyUEt3?oc=5",
-      "source": "ertnews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T01:53:00+00:00"
-    },
-    {
       "title": "Bitcoin: Θεωρητική επίθεση του GPT-6.3 Astra – Δεν απειλούνται ακόμη τα κλειδιά",
       "link": "https://www.secnews.gr/760687/bitcoin-theoritiki-epithesi-toy-gpt-63-astra-den-apeiloyntai/",
       "source": "SecNews",
       "tag": "security",
       "lang": "el",
       "published": "2026-12-19T22:55:33+00:00"
-    },
-    {
-      "title": "«Τσερνόμπιλ της τεχνητής νοημοσύνης» και κυβερνοεπίθεση στο Βέλγιο",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNWjhLTUlYN3RlM3U1czV1NVNRdDZoN1BfV3VsczFvRXdoNVplQXhRWldCNmZ6cWtiTDN2SGlKTW01QlNPZFBub1N2a19oaWlNSFc1ZzRtUXI2WDdvenFhdlZwaExINTJCeS1qZ1E2X3BFTjRRUDNjdlVQWmUtNHh6V0c5TXJBbF9nU3NLYUk1b3ZkQWVxSURWV2xOUFU1Q3JWV253?oc=5",
-      "source": "η ναυτεμπορικη",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-19T22:33:36+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στον Σκλαβενίτη – Διέρρευσαν ΑΦΜ και ΑΜΚΑ 700 εργαζομένων",
-      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQNkE3TUQ0LXhOSnUxYzZ6eTYwR3FtQndyWWZfWWg0Vk1FZXVvRWpySV9IbUprWURwS3ltV3ZnR29ub2w4d0xWOWxtTmZZcFlQWHFKMmU2cUllRGJ1bkJBd1c3cWRUbnNMOVpxRngwaFJxTWduNHJYb05PdzdHTWNubQ?oc=5",
-      "source": "thepresident.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-19T22:00:00+00:00"
-    },
-    {
-      "title": "Ιταλία: Κυβερνοεπίθεση σε δικηγορική εταιρεία",
-      "link": "https://news.google.com/rss/articles/CBMijwFBVV95cUxNN3k0ZHI4ZHQ3a1pNWGNRbF9EcWRHaXdQSWNIWGFKOG1BZlUyLUhrQUdHSGMxRlRNVjY0OGJfMmUtcXVlR1ZsZldGSS1aWnZKMlBFUHYwUktaVjlPQzdYTGczdGFqQm5yTGhoWGRhQ2JCejhENnRqbUFCdEsyWkt1VUtpUWxVN2xwQ0tyUkhTWQ?oc=5",
-      "source": "Moneyreview.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-19T21:37:57+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στον Σκλαβενίτη – Διέρρευσαν προσωπικά δεδομένα 700 εργαζομένων",
-      "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxQRGFXMUk4czU1LVR0alNYSmtobExPTUlRWm1NNFBHMkdaYUZWM1ByQUNlUFVXQlNmYjlsVW9GNjJTdTRjZEdDRmNZaVFFYVZCQVdiWTUtSUtFMENqVi1pX29LYVJGaGlWSld1bUZ2NldJdldadEJwVm10a2YxanVQZm1uX2RWSnBCNXJmTFZxdlJIbjF5RU4tVEpZWEZwcFp4V1JsVTlmdndrelFX?oc=5",
-      "source": "LiFO",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-19T20:45:15+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στον Σκλαβενίτη: Στα χέρια χάκερ προσωπικά στοιχεία 700 εργαζομένων | Το Κουτί της Πανδώρας",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOZG9HQ2U4VzVYSVh3dm5lMFlJZks1ZGRrbHgtT0lMVEtNNlc5OU01X0VtdTVQMkxUMmYwVWdMNFQ0c3I5UDlQcFFzaFNFdXVRdmpsb3VTUC05UkVWN2VJSWNXZG16bGZoSlBwYjFDRE5mSEZHNGQ0RldwTUhlblVlMHQ0WmJBNG40NlZ3SUk1TGd4NTRLT3MwbUFvamNUZVZob3JvYnlPandzZGpGV2JOT2pCVVBHSHlwSzJTM3NkakbSAcYBQVVfeXFMUFp2dEswQnlOTXNKTU1VeEVJQUl6QjlrazEyUDVpbG15bW5VQk5sY1JwYkl5R0RxNmpwdnZIMExYX1hGaV93NUNmdjFXa3AxQU1sTFdSR0dHdWRPa3VRZUN2U2E2TzZhelZEVVlaOG5Sd3FDRDcybGpzeS1HRFNTSFRiNmxoQVRKMHNwQ3BWb2NKQkpzbUxtUXRWZWNGU2xzUEdQY04xdnd5TnRHRC1VTU9QRU5XNUtqWW96cXROd1hvZlVMQXRn?oc=5",
-      "source": "Το Κουτί της Πανδώρας",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-19T20:40:06+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στον «Σκλαβενίτη»: Διέρρευσαν ΑΦΜ και ΑΜΚΑ 700 εργαζομένων – Τι απαντά η εταιρεία για τα δεδομένα των πελατών",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxPU1g3alRNRGFpSVBsX2lkZ3dETXRzd2lfclBaT1J0eElFWG5WaE5adjZFMTgzeFk1V0g5VTJtTTZ0TXBFVDZkQzNPOE5MUjBvQ04wbXNibmRvN2RYMm9IaVcxWHRCU2hjU3pxQ3VQMHNTX3VCY3RBbHh3QWE1d2hodVRnZnk4aFVhS2RzN3QzazVoNFdITG9NV0lFbW9yRUQtNnhHcDVjSk9iN0NiNnl6YnVUcVU?oc=5",
-      "source": "Thriassio.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-19T20:39:44+00:00"
     },
     {
       "title": "Σκλαβενίτης: Κυβερνοεπίθεση – Υπέκλεψαν ΑΦΜ και ΑΜΚΑ 700 εργαζομένων",
@@ -259,14 +291,6 @@
       "published": "2026-12-19T17:58:43+00:00"
     },
     {
-      "title": "Konami: Διαρροή στο Konami Style εκθέτει έως 2,24 εκατ. λογαριασμούς",
-      "link": "https://www.secnews.gr/760667/konami-style-diarroi-dedomenon/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-19T16:59:47+00:00"
-    },
-    {
       "title": "Fake fixes in OpenAI Codex, Claude Code GitHub Issues push malware",
       "link": "https://www.bleepingcomputer.com/news/security/fake-fixes-in-openai-codex-claude-code-github-issues-push-malware/",
       "source": "BleepingComputer",
@@ -275,28 +299,12 @@
       "published": "2026-12-19T15:26:32+00:00"
     },
     {
-      "title": "Renfe: Κυβερνοεπίθεση και κλοπή δεδομένων πελατών – Τι να κάνουν οι ταξιδιώτες",
-      "link": "https://www.secnews.gr/760657/renfe-kyvernoepithesi-klopi-dedomenon/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-19T15:18:52+00:00"
-    },
-    {
       "title": "Konami breach impacts up to 2.24 million accounts dating back to 2003",
       "link": "https://www.bleepingcomputer.com/news/security/konami-breach-impacts-up-to-224-million-accounts-dating-back-to-2003/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-19T15:17:34+00:00"
-    },
-    {
-      "title": "Microsoft: Μετάβαση σε υβριδική κρυπτογράφηση έως το τέλος του 2027 λόγω AI",
-      "link": "https://www.secnews.gr/760639/microsoft-ybridiki-kryptografisi-2027/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-19T12:56:22+00:00"
     },
     {
       "title": "Google Finds New Way to Trigger Critical Linux Kernel Flaw Without Multipath TCP",
@@ -353,6 +361,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-18T20:12:09+00:00"
+    },
+    {
+      "title": "How CISOs Are Compressing Post-Quantum Migration Plans",
+      "link": "https://www.darkreading.com/cybersecurity-operations/how-ciso-compressing-post-quantum-migration-plans",
+      "source": "Dark Reading",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-18T20:11:56+00:00"
     },
     {
       "title": "Side-channel attack could leak 1Password vault data to any site",
@@ -465,14 +481,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-18T10:20:40+00:00"
-    },
-    {
-      "title": "SonicWall warns of critical SMA1000 flaw targeted in attacks",
-      "link": "https://www.bleepingcomputer.com/news/security/sonicwall-warns-of-critical-sma1000-flaw-targeted-in-attacks/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-18T09:16:32+00:00"
     },
     {
       "title": "CISA Flags 21 Flaws Under Active Attack, Including PingAM, Barracuda ESG, and Drupal",
@@ -625,14 +633,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-16T22:23:17+00:00"
-    },
-    {
-      "title": "RandReaper UEFI Wiper Targets Israeli Security Ecosystem",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/randreaper-uefi-wiper-targets-israeli-security-ecosystem",
-      "source": "Dark Reading",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-16T20:38:20+00:00"
     },
     {
       "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
