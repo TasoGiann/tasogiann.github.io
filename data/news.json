@@ -1,7 +1,23 @@
 {
-  "updated": "2026-12-20T22:28:20+00:00",
+  "updated": "2026-12-21T02:12:28+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
+      "link": "https://isc.sans.edu/diary/rss/33642",
+      "source": "SANS ISC",
+      "tag": "threat-intel",
+      "lang": "en",
+      "published": "2026-12-21T02:05:17+00:00"
+    },
+    {
+      "title": "Η Eurostar ανακοίνωσε κυβερνοεπίθεση και διαρροή δεδομένων επιβατών – Ποια δεδομένα κινδυνεύουν",
+      "link": "https://news.google.com/rss/articles/CBMi3AFBVV95cUxOWDJQRzN3cVhlQ3ZKVG1sckVpLTRvaEgtay1GU0FMR0VnNDRtSlY2YWJVUDFrSFNQNkJpSnAzMGNBODByMGl2MjRRTXR3eE45T01kM3MxdUhYUzA4OVZtUlpoNEs3MC0tT2x4OHY0bkVQYW5FWWN0OHBmRnFmQ3Yyc2t4MkJsQ1REczg0X3ZCT2dSUmdMUlVUbDRVdmZmak84VzExcUNSb2RVTjJfRHZWVG5xNkxCaU9VbWZUTTlISDQ0Y2podkRVcjRDa2M0eUNTVzAzLXI0S05haTNW0gHiAUFVX3lxTE1WUmtXcnk3M1ZVTVEzMVR6a2t2SGJORUh6eEM1UVBRdDY2ZUt6aWttSk90UjU2blAwMGtsSDUyUWRKU0JZdGx0T2ZYaE82SDh4VnVsSXRGVzEtZjlfdWVpWjNUNlIwdmRrTk83c2hwd0RqbUZrcXJVVThJQWx0TmZjUUNVUFJ5cXJ0QmJlY1dtS0djWHZVT0REVVJLTGtoREVTTmhuU0pzckxzVzh0SFUxTGNmOGh1NGRJdzBvbEZFZGlJUEY0eFVFVzM3WDMzOXRBTkEzRld4OURtV3RkUzhUVXc?oc=5",
+      "source": "In.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T23:21:53+00:00"
+    },
     {
       "title": "Bpost: Κυβερνοεπίθεση στα βελγικά ταχυδρομεία – Τι αλλάζει στις αποστολές",
       "link": "https://www.secnews.gr/760759/bpost-kyvernoepithesi-taxydromeia/",
@@ -11,12 +27,12 @@
       "published": "2026-12-20T21:54:06+00:00"
     },
     {
-      "title": "Bpost: Κυβερνοεπίθεση στα βελγικά ταχυδρομεία – Τι αλλάζει στις αποστολές",
-      "link": "https://news.google.com/rss/articles/CBMickFVX3lxTE1mWjRRdmFzNThHeVdpYmEwU3lYdWpWMTVjcUlCM2t1cmlyN3ppei1WaGZ1eTU3dVV2VmpfS0FlZmJQS21oRmVnRDBNbWszNjJQaERydXdjRXJfRl95aGVOQms5UmtpeW9SN0FuV2k2QTNKdw?oc=5",
-      "source": "SecNews.gr",
+      "title": "Βέλγιο: Κυβερνοεπίθεση στις ταχυδρομικές υπηρεσίες - Δυσλειτουργίες σε e-shop και εργαλεία αποστολής -",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPSHhIRUxwN0dZM3Fpb01PS1pYM3VGUDgwS055dDZjNTFPM2RNbDhkV1pUcUZSekNLVDg4SmFHQ3o1dmdlU2RzdmQtX1BzYmttRlE3aThBVHYxTDF0X2tQM0RHaXlTSmxxejJVeDJwQ3Z3cngzeGtmNnBwMWwzMzJNdHgxcXZrU0gxSGVJdUFMM2JIeFJvbUp4OFN2QmpPdHhiWjE4QW5tU3BPWXN2T2J0ZnBkNnB2UEQ2UlZEa3dQR0ZyRG56RGJVRkE2Z01xQjFUajRz0gHYAUFVX3lxTE9SX1hCUDAyRGYyYld4NVFmSlR1aXRHS3FPV0tidXhHUFI4SXhielNRYkpLblZsUGFhcXZ5V1oxWUg2ajNxNHNTQWtxV3MzREM5ck1BQXNXU05aeURJYWFxVHltaHFSQ1BQRm8weThCc1ZDamJ4dTVjOUpGV3ktVkI2cHRBT0cwUlk3NVQ0bWZYamtBNUVmMDFIN3ZxQWVpY254MDJKbkpOMGZpY3I2NzBqR2Y4bXBUQjd1VWMzckFaemRzb2RmSVdfb211V3MyR2hDZnVtcDAxNA?oc=5",
+      "source": "Documento",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-20T21:54:06+00:00"
+      "published": "2026-12-20T21:53:46+00:00"
     },
     {
       "title": "Βέλγιο: Κυβερνοεπίθεση στα ταχυδρομεία ενόψει Χριστουγέννων – Σε συναγερμό η Ευρώπη για τις ψηφιακές απειλές",
@@ -24,7 +40,7 @@
       "source": "topontiki.gr",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-20T21:45:47+00:00"
+      "published": "2026-12-20T21:45:48+00:00"
     },
     {
       "title": "Βέλγιο: Οι ταχυδρομικές υπηρεσίες επλήγησαν από κυβερνοεπίθεση ​",
@@ -51,6 +67,14 @@
       "published": "2026-12-20T21:25:00+00:00"
     },
     {
+      "title": "Κυβερνοεπίθεση στις ταχυδρομικές υπηρεσίες του Βελγίου",
+      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxPdi1SOFFTcllSZzNyYVBCYzJ0V2dvMjVhanRPOWRWTjVERmJRX2hYWXZUR2pJQURxaTJqd0I2QjlDRG1DcHp6T0JVYkdQcGhOcERFV0F6TU40b2pQOE9CaFpmaTMwdXl6R2t0Z2Jqa3hIUF9aWHJxbmNjY2ZidldhSWpsczlpWW5XM2VNYVhRSG5vdUJRZGZCX1EtVnhDMzRUZ2c?oc=5",
+      "source": "kathimerini",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T21:23:52+00:00"
+    },
+    {
       "title": "Πράκτορες ΑΙ εγκατέλειψαν κυβερνοεπίθεση για να παίξουν Tetris",
       "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNM1FYZTdYUlVqbXdPa0Fxd2RZbm5sU0gzamJELVY5Ml9HcEhaajlkdl9GWE5UcVNLSllKWjVjTGZWS3k1WlhhWktzcmw1RmZtMWd2aTB2d3hRek9yNEtyZ21Sa1RlelFOZHItd1Y2UHIyVlFqUjh1NE1xN2RzUlZMQ2EtWjFWeG9pXzViMTVpV3FUOWlla1dfdA?oc=5",
       "source": "Voria",
@@ -59,12 +83,12 @@
       "published": "2026-12-20T21:05:00+00:00"
     },
     {
-      "title": "Άλλη μια κυβερνοεπίθεση στο Βέλγιο – Στόχος οι βελγικές ταχυδρομικές υπηρεσίες",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxNc3EzRlBzV3h1X1hmR3dNdVBaazFwNjNBRVRnb09MdjI1VWIydGRhMUNocWhONERqZmVlWDhVTHlZb1pPLXo4VzdlbXZPajAyTXRPcFg3eHpiLVRCYXpIV2ZNQ18zM0g1WEt3U1BIMFoxSEJ5MWh0STZ5dXZvei1GWmw4ZG9kWkFHSnV3OGNpdmVnYzZXMk1CR0NNY1FSUGdld1h6ckp5c0Zpb0tSdnVta3FPNNIBuAFBVV95cUxQQlgyT3VpZEZyaTQxTlJTQkxiaklDVzVnd0Rvb2NMdENQdEsxNFBvXzI5SGVPVnVGVlp6c015TmhobUdkRW56RUtna2ZxRWo3NDFsTXYtc25tSWh0eDdmWWpnVm1VREcxcWxIci1jRW1udXZXOWpaS3h3LTBqVHNtQ0x1M19ydjdaLWEtY3BOT1hCZFZzTXZ0cXV6OTdMNDNaSThFYzFyeHo0WEtWbUtYOW8yUmFFUnBG?oc=5",
-      "source": "In.gr",
+      "title": "Κυβερνοεπίθεση στο Βέλγιο: Στόχος οι ταχυδρομικές υπηρεσίες – «Κάνουμε ό,τι μπορούμε για να επιστρέψουμε στην κανονική λειτουργία»",
+      "link": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPX20zRmhrdXRZV3ljdXh0VHI2MlRUUGYtUkVjVE8zYjRJUlpwZ0MwYjJDRUVFbDMyTDV5enhFLWhqWlZrSlptNEhFc3dMbUpzTTR4ekQ2TlZfUUV5REFCQWN4ZjREOTVwYjlaSUJ2TzJucGw3RGJxQnU4WGY5OTMwUFd3bGl6d0FuYWNNVmRQbHRKRUs3NUJibFEyQi1IQVVSZFB6bDI3RXFfXzFmT0lvck9MNnZMWXZENmZVZmFaZmlKaGo5V21pNlRIOEdWUEE0U3hyaHViM0Y1emZPZm14WDlXMXVHTWlWelZQNzhnS2Z2c2V4WUJIatIB_gFBVV95cUxQbmwtMjhSeGtQRWF0YW5yR05kaWl1dkdpWllZeWp0MWoyMFdtZUpvMFZfWndZTTgwLVJCZ0sxalAzcTg4Sk03NXIzVkFhbmczb0VXc0NseXF6dDZlY2dzMGt0VUVIU19QVDVIS3dPZ3FDMWtCMlFCeTJaNTdCbVliU0g0NGU2ZzlUMGUxYnlXSElvYTNad2FaZ2ZyUGZIYi1PRDcyNTlzVW1LRU1vM0NjSEhtUVVYQXZ3aGFZaElNSXh0dU9yR2ZlSzZKT0diY0g2WVZvcXR6UlRqXzdrQjFsSVlCZm9mUlRaWEZWMHVRRkdWUFNuTG1BcXVsWWttdw?oc=5",
+      "source": "NewsIT",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-20T21:03:30+00:00"
+      "published": "2026-12-20T21:02:48+00:00"
     },
     {
       "title": "Βέλγιο: Κυβερνοεπίθεση στις ταχυδρομικές υπηρεσίες -Προβλήματα σε ηλεκτρονικές αποστολές ενόψει Χριστουγέννων",
@@ -83,20 +107,20 @@
       "published": "2026-12-20T20:51:40+00:00"
     },
     {
-      "title": "Βέλγιο: Οι ταχυδρομικές υπηρεσίες επλήγησαν από κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxOM3Z4Q0lXWGFvRGhUNXR3ZW5xdDFwNDU3SmFDTHJZMlphcDNYRTRuSTF3blBiRzRUd0dISXNsVy1fSzJyeUlQUWJhYUdqaWRtSnRmb0U2bW1lQlJMaEtwUE85U25iRnNMMFo3eVFlMmJCMHBmSl9EOXFXZW5SRGpzX01uU1pIZkZFOXpBcDI0MVF4bm1nX0w0OVJfZmFUc3pPbzVOMkJn0gGrAUFVX3lxTE8tQlJtbDJiZkwzWTNxcFhDY2piUHpSenNTaGEtdE1lcTl0MGRzVWpfNWxOR1NIelMwcmRpQWxna3dJMFdGeGJQUmI5a2pyZWJXb2x5Q21obkxxY0duVlJDRC1DRVlkd3FCODkwNmY3WU1jb2tsUkt3UXl1UDRJcHlSbjlpcFZUa3BOWDBRNWNsNzJyTm1vWGRRNC16NlhDekphMXItZTNBdUlWbw?oc=5",
-      "source": "ertnews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T20:51:00+00:00"
-    },
-    {
       "title": "Κυβερνοεπίθεση στις βελγικές ταχυδρομικές υπηρεσίες",
       "link": "https://news.google.com/rss/articles/CBMikwJBVV95cUxPUllYQk5OWmk0bWszZHYwMGp5VUhmQXBIMGhwNEM3TkkxdGtnczh4QUlXdHZtdi00d3JJTzhWeURpeG42N1hXSVc1a2IzMVJXZmhQRUZUNjgzMVNKY1ZtelFnN3FMcjdoVUVnWXVRdHluVFRxeFdocEdNYUtxSmpiTlh4cGFncHlZclUtU0FocjNfczV1X2hiNjVkUnU1ODI1ZjlIN0FGbG9WWk9LQkk1Z0VwV2JIdFRVandwRWZEcHJyWEZZZFhVTkdtYjlHRXg3SlR0bDVBalZYd0I0QTBqM2xmNVc0cUxSVTg2TWdYS3NvLUFqMnV0bmw1VFBjdnFaT2x1bFNTQ0Q4NUIzVTEzZnpMOA?oc=5",
       "source": "BusinessDaily",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-20T20:33:41+00:00"
+    },
+    {
+      "title": "Μπορεί μια κυβερνοεπίθεση να φέρει το χάος; Τα 5 γεγονότα «μαύρου κύκνου» που άλλαξαν ριζικά τις ζωές μας",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxQOU5kYXZ3ZWZ2dDNmUjFoQXJPWjA3OEFSOFVncEdveVdYbV9uYkJpeldBRVFmOVA4WkRXQnR3OXc0M2pBT0JFV2p1VTNfRU11ZTFKLTJFS00tclR5T18tV1FjTk9xWEs1SFdNVHpKcjVsTXR6amFmX2xhLWU1aE4zU0lmMjdWWklUbnlBNmpCd19nOW54cjNaSXRHVndmcVZvYkVWVF9faXgxTVJhNFhNaDRBR1VoNG500gG-AUFVX3lxTE9nNkZhQWdRVk1UYjZyVDA4bkVuU2ZDR1hReG1OQmNPOFVBTGZ5RWZtYnl1dzhMNGZMM3U5bTBjdTVmRFp3SWVQNHZqQmNGb3pkeFdpX1E5bkh4Y2ZmZWJsMUViby1RS0hZUTNNVmJnZ29HSjExVXVzcVgtWUhtdUNuT2NVMkhLNlFSRFE4LXlYOGJobFcwYmlPMGxzQnNlRmlmTWJhakZOQmR3QnNmTkdTdHVpZGgwdzA2Slp1aEE?oc=5",
+      "source": "Gazzetta.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T19:32:47+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση διακόπτει την πρόσβαση σε κυβερνητικούς ιστότοπους στη Λιβύη",
@@ -131,14 +155,6 @@
       "published": "2026-12-20T17:56:26+00:00"
     },
     {
-      "title": "LTT: Κυβερνοεπίθεση έκοψε κυβερνητικούς ιστότοπους στη Λιβύη",
-      "link": "https://news.google.com/rss/articles/CBMid0FVX3lxTE96dU5DRHpIRzk0azVfSE1HSDIycDlpNElXaU1KQmY2YVNTZ1N3d1ozZ0wwQ25zNlBSRWtESXNIclJkWE02U3hueGFvY21lampRM09wazY1LWhSd2R1aktBTGxVNkpvNlRZOWhoRG5MWUdyZ0t0T1JV?oc=5",
-      "source": "SecNews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T17:56:26+00:00"
-    },
-    {
       "title": "Λιβύη: Κυβερνοεπίθεση στην κρατική εταιρεία τηλεπικοινωνιών -Εκτός λειτουργίας ιστοσελίδες δημόσιων υπηρεσιών",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxOMW1YOE01QjREOHJ5V1JMcWNxcC1VMHNfUkxOSTl5ckJrZElFMVNoNlVvYjltd2lBZGZnY09OcGd4N1BTelpPRGRUdS0yc0g2ZnRuUGxVay1wR2k0S2tyb0taaDdCMktDZWdHRTFoZDVqYlYwTGxjZTl5YUgzTnlFZGdn?oc=5",
       "source": "iefimerida.gr",
@@ -163,14 +179,6 @@
       "published": "2026-12-20T16:54:42+00:00"
     },
     {
-      "title": "Μπορεί μια κυβερνοεπίθεση να φέρει το χάος; Τα 5 γεγονότα «μαύρου κύκνου» που άλλαξαν ριζικά τις ζωές μας",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPZDR0R0hIb2hSTmhOYWdDVzlmc2xyYmwwa0EwUXVVSTNVeGN3VG5BbEYwY0RZUmR1VXNJc0l5Wl9tX3NidnBYRW93ZmdSWGtUWU03ckRFS0lzQmR5eVR5VE1YaHNkY2VfLXRYclM2TDlneU13c3lETTJ5R01sSDIwSld4R1ZhUTJSY0EzSG5vRTgzckN3Ty1qbWVEWThBYnlfLVBPaG51dnptRVpaR0tSNUI2NER2bk5ZTUU0M0VFanUyQlMwVTA2WHozVm03aFc3REHSAdcBQVVfeXFMUENRNU1hQXZ5ZGJCdE8tQmZzNld2VlhfUVgzMGcxaVo2RV9pX1ZLLUtBQ3Qzd0VRc2lXc1A2WkJiUWkxdGZHb2tUMWpndkNvTEJtbmxXSk1VZlVZZ05ka3NobTlGaHZvc3Q5NXRsYkFsWENUMi1GenYwaE9xek9nbHZOemxENi1sT19udE12V1M2aGxmd2NCbHh6dnVIZjJyWXZtRUpuSkotSWFhTHZUdWRWSi01VHJhRjdxblZlRXVXNUJ6azNIY1BwRTBxTldsV0tCNFZSb28?oc=5",
-      "source": "Reader.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T16:30:02+00:00"
-    },
-    {
       "title": "Hacker sentenced for Russian-backed attacks on U.S. energy sector",
       "link": "https://www.bleepingcomputer.com/news/security/hacker-sentenced-for-russian-backed-attacks-on-us-energy-sector/",
       "source": "BleepingComputer",
@@ -187,20 +195,20 @@
       "published": "2026-12-20T15:03:52+00:00"
     },
     {
-      "title": "Νέα κυβερνοεπίθεση – Υποκλάπηκαν στοιχεία χιλιάδων δημοσίων υπαλλήλων σε ελβετικό καντόνι",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNSW1KNEZGY1dlX3pnYXQ4SXhPQ25pZzlIZWlGdG1uMDZIaDNqZWhHSnlFQ3AxTDdjNVV3b3JySjlod2Z2ZFJoLUJPbHdwVHJKMjNoNzRQYmx4azBqcnV2cVh4Tlk3elVkdmg4RUExREJvQWdQd0hlTlBkS2xuenM4Q2xjN2djRzhOZ18yN2EzVXB3dlpOMThjbUZkOXh4Z21zaHhDczN5c01RWXBuNkVqSlBCdzBZaFctVXhweEphYTAzQdIBxwFBVV95cUxPemMwWUZZZ0hpSllzYmhoUVZ6RVVneWgzSC1ZVEpCeE1jNk81ODdScEhQcVZqYjV3QzdpSmMxY1RUdU4wVVQwMWJRdVJiU0dPUTJzYi1iQmRVMXhEUVJLeVRUSjA4SU5kNHJsRW5wXzVQT01WWGVrMVFJdlRia3oxRmRMUjVLMUx2d0FHdndBN1VWTmszYjVvUERUQjVwMXF6aG9FMVlmWndSUFVVRHJxOG43bzJySXpNSk84NlVTU2xGempTSHpZ?oc=5",
-      "source": "in.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-20T14:09:19+00:00"
-    },
-    {
       "title": "Κυβερνοεπίθεση στην Ελβετία: Διέρρευσαν δεδομένα χιλιάδων δημοσίων υπαλλήλων",
       "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxObkFYOWl6VjZGenpKbXZZN0l1Ulg1UnM2cGZ1VlhNNi1DQmxPQlpVZG1CdU5CYkxmb1FfamllOE5LckRoblcwVDFmeDkzaUFZS216ZWlhZFpPQnRCSWdUd09uTjk2TFdNT2RwY3NpSFpsaHJkRm9SMUhvck43a3pXMXhjZHdZUmxZeEVicFlsbXpKajlVOEFEZlRHZ2htc3RqbUxXYmkxLUhZMjJWLVE?oc=5",
       "source": "Cyprus Times",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-20T14:02:52+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Ελβετία: Υποκλάπηκαν στοιχεία χιλιάδων δημοσίων υπαλλήλων σε καντόνι",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxQQ1E5RDc5Q3U2ay1tSlVQX3JPX1VVLWZCQ0RJd0NJY0lZUE16QjkzaU9NRzBOMlZhX3pFUXQzbTBNbHctamlLcnFqZW9CX0E4U1Q3aFBSZURiZWFvT1ViV2ZVWmI1bDRvcm1tejd4aktWUFFOMzJXd3lHR241ME5sRGExYTBSak1ZM01xc2JIZko1RXZBRU1xOFgyUGlYTktWeUo5TTFrYWdfTmVVcXlxUVA4Z0JHOWEwX2c?oc=5",
+      "source": "LiFO",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-20T14:00:03+00:00"
     },
     {
       "title": "Valais: Κλάπηκαν στοιχεία δημοσίων υπαλλήλων, αστυνομικών και δικαστών μέσω παρόχου IT",
@@ -228,7 +236,7 @@
     },
     {
       "title": "Κλοπή δεδομένων αστυνομικών, δικαστών από κυβερνοεπίθεση στο Βαλαί της Ελβετίας",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPanpKUjg1UjRPd21aU1otYlk3cVM3YTBxWnRaRmQ2LTZLV2NKX3F3bnRqV0htR3ExeERhV1ZaY09UWXF3U0hNTHRlLVRXM0o2UjBPOFUwY3A1SkdMQTdfQnEtNEc5d212LWp2SENTQnZuOXg5TkFOejdFZ3RfNTlid3hZWEtNanVFSHZrVGYyRnh5VkUxdVVvTGZnTUpxRV9aZ1FhUG03NGdOYTdEa2hlNEw2UDNUVHlrX19aLW1TSDYxMVNFdW4tRHdWamdZdw?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNV3ZJNmM1U05xZlZUQnV2a0hkTGhjYWJYMFlQSnB4ZEE3OFdIT0QwQ01XLUZvUU84d0tXVldWOFlIdFpJN0dyV1dJMWFTejkyWDJoYV9TOGdaLVBFemstcVBPOGJtczVBVmVoWkI5RFhSRlE1WllRN3lrcXZhVzlRUjg1cXlSWXVjWjZJSjE2UFZqX3UzMXZUZnhZX1AwdExFemZ0Y0ZJZTlkV2pMRGlKa2VkMno0eUJuN25z?oc=5",
       "source": "ΚΥΠΕ",
       "tag": "news",
       "lang": "el",
@@ -681,14 +689,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-15T02:00:03+00:00"
-    },
-    {
-      "title": "Multiple Stages Phishing with Lure Stored in an HTML <div>, (Mon, Dec 14th)",
-      "link": "https://isc.sans.edu/diary/rss/33622",
-      "source": "SANS ISC",
-      "tag": "threat-intel",
-      "lang": "en",
-      "published": "2026-12-14T06:30:32+00:00"
     },
     {
       "title": "Sanctioned Exchange Cryptomus Rebrands, Embraces Botnet Model",
