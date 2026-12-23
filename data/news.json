@@ -1,7 +1,39 @@
 {
-  "updated": "2026-12-22T22:01:57+00:00",
+  "updated": "2026-12-23T02:27:15+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
+      "link": "https://isc.sans.edu/diary/rss/33652",
+      "source": "SANS ISC",
+      "tag": "threat-intel",
+      "lang": "en",
+      "published": "2026-12-23T02:00:02+00:00"
+    },
+    {
+      "title": "Sompo Japan: Διαρροή έως 27,57 εκατ. εγγραφών μέσω προμηθευτή – Τι να προσέξετε",
+      "link": "https://www.secnews.gr/761448/sompo-japan-diarroi-27-ekat-eggrafwn/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-22T22:54:55+00:00"
+    },
+    {
+      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
+      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-22T22:32:06+00:00"
+    },
+    {
+      "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/alleged-shinyhunters-hackers-breachforums-founders-indicted",
+      "source": "Dark Reading",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-22T22:27:55+00:00"
+    },
     {
       "title": "Dicker Data: Χάκερς μπήκαν σε 57 περιβάλλοντα Microsoft πελατών – Τι να ελέγξετε",
       "link": "https://www.secnews.gr/761446/dicker-data-microsoft-csp-paraviasi/",
@@ -17,6 +49,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-22T21:25:12+00:00"
+    },
+    {
+      "title": "Apple: Εντόπισε κενό ασφαλείας που ενδέχεται να αξιοποιήθηκε σε 'εξαιρετικά εξελιγμένη' κυβερνοεπίθεση",
+      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU0JVU0dSMko1NmhmSEE0MFYzWGM5T3BLTEc2T1FtUm1RRlE4SVhta19YSzRWMV9ZX1hCTXZJUDRjTWpaSGZRUWFlcEp4S2pZVlRrcmZCZzFoMFhqU2dIeS1Rc1Rjb0x3YnV0Nld0aHhKNUZRcTVaS1VEOTBXUV9vbjd5QlVSOTAyYkRzQ2xPQmFiTklaT3FpZndRcGoxczJXU2dseEZYR2ZOYUg2cGJyNjAzU0hvaEs1RHNvdmV6V1ZoUnkzNzh5ME9ucHozZzRGR194REhyWnA?oc=5",
+      "source": "Capital.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-22T20:42:00+00:00"
     },
     {
       "title": "Πανεπιστήμιο Πειραιώς – NITRO: Eρευνητική καινοτομία στην κυβερνοασφάλεια των δικτύων 5G • Κανάλι Ένα 90.4",
@@ -179,30 +219,6 @@
       "published": "2026-12-22T13:00:33+00:00"
     },
     {
-      "title": "AdvancedMD: Κυβερνοεπίθεση αφήνει 65.000 επαγγελματίες υγείας χωρίς φακέλους",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTFB4UGttdkNWa21odnVlT1BCTTRzSERaeVpsRXkweFBIbmd3Ulgtano4dWNzaTVKSXFWc1l3ZFRKbDFIYU1JRlpseXFGRFllUzV0YWVzNWtvbEppaC1kQ3VnVkJvN1VkMWJTb29RSS0yenE?oc=5",
-      "source": "SecNews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T13:00:33+00:00"
-    },
-    {
-      "title": "Podcast αποκλειστικά στο ERT εcho | «Safe Click!» με τον Βασίλη Βασιλόπουλο - Κυβερνοασφάλεια: Ο άνθρωπος είναι ο αδύναμος κρίκος ή η πρώτη γραμμή άμυνας; | Από σήμερα, 22.12.2026",
-      "link": "https://news.google.com/rss/articles/CBMipAJBVV95cUxPWUlhcTJBZHB4S21CRVEzLS0tR3kyNi10ODU3amNELU8tb29JUlAzS282SVE3dzBXYktTQjIzcTVON1M0YUoxTzkzeG1CNHR4M2hOOEQ0aVpjWTloZVFZbUIzTmlkR1dmS3E5V0hnS0w4eWVUUVRGYV9IbEVOWm9YWEN2SXpqRmx4MFB5dklMdHJqOFYySFN2TlQ2WTZYVWcyYWpKM2Y0emNINDhUTGVWTWdkeC1PSFJYMUhMNDdBcGZ5YnByVVlZazBvd3l3ZGhQaFNLb3NkZC1nM0tFSXlKVzZuVUl1a1dBTC0xT2JpWlpnVjlnaXFDRWJKNkpVRWFja0xnYVZxSGZ5QTRYUG1sZTN6bzl5MGxOb0dVWFRNX0g5aDhV?oc=5",
-      "source": "ert.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T12:40:07+00:00"
-    },
-    {
-      "title": "ClickDimensions: Offline η πλατφόρμα μετά από κατάχρηση app secrets",
-      "link": "https://www.secnews.gr/761122/clickdimensions-offline-application-secrets/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T12:37:00+00:00"
-    },
-    {
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
       "link": "https://www.bleepingcomputer.com/news/security/archetyp-dark-web-marketplace-admin-gets-nine-years-in-prison/",
       "source": "BleepingComputer",
@@ -347,14 +363,6 @@
       "published": "2026-12-22T05:47:34+00:00"
     },
     {
-      "title": "Ισπανία: Κυβερνοεπίθεση στη Γενική Διεύθυνση Κυκλοφορίας",
-      "link": "https://news.google.com/rss/articles/CBMifkFVX3lxTE0zQ2x4SUJwUk8yQWlfTWVGdjVVR0JIQlFOdGpqb3NxX1hzRWh4c2tOU1Y4b09nVTlUT1d1ZmN0QkxpSnNFZWtGdUdVT1hJU00wMFZHVXYtUXJDV0JiVTZxZi1rV2ROZjY2RHpMaVJQUDdwTEF0N0M4dmkzbDdHZw?oc=5",
-      "source": "thepresident.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T02:40:00+00:00"
-    },
-    {
       "title": "Apple Patches iPhone Zero-Day Vulnerability Suspected of Exploitation in Targeted Attacks",
       "link": "https://thehackernews.com/2026/12/apple-patches-iphone-zero-day.html",
       "source": "The Hacker News",
@@ -419,14 +427,6 @@
       "published": "2026-12-21T21:48:37+00:00"
     },
     {
-      "title": "OpenAI pauses experimental AI model after agents plan wedding, go off-task",
-      "link": "https://www.bleepingcomputer.com/news/security/openai-pauses-eim1-model-after-ai-agents-go-off-task-plan-wedding/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-21T21:02:55+00:00"
-    },
-    {
       "title": "Πορτογαλία: Κυβερνοεπίθεση στην μεγαλύτερη κρατική τράπεζα - Ανησυχία για τα προσωπικά δεδομένα",
       "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORUtNRHVCSGM0Wng2Q3ZJMmNDaTN0WXJLNkZpYkZObktSWk1EaUVWdWVHUkoySHlmdC1HeExOaWpfREFOVG5iMkJQNnB0ZTVBUlR5Wm9nT20wVHY2cmMwQTVOUFRBVHZXWFhRR1pBdHI0LV9zemZvcXdESTZYb2dSWm1MMVkxZVo2YXVNVTFNR2JkazNYOHJmZ29NZUtUNWxhTU9qV0NOTEtCY2l1VHhSQXpjRdIBuAFBVV95cUxPX08zdWZaRjd0b1hiMzlOTl84ZVRFM3c5Z1NwRXZMcGpJdHZEckxPQzV1Y2UwVjNZQzd2RTZDSVFiWDloQjhfSkZvQjJKYy1LdWN3UU4tUXpOWjJSQlFjUl9XckFlUkhJQjF1S3VkX0g1RDBFNG1xa21Ga0I1WGFKaXVqMHJJSFQ3VWQ2YmdieER6cGJyU0RnWjNFamVBblNaZmZpb1Y3d3NUcU5hU0lDYjJKS2FHTjZi?oc=5",
       "source": "Liberal.gr",
@@ -441,6 +441,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-21T19:31:58+00:00"
+    },
+    {
+      "title": "Συναγερμός στην Ισπανία: Κυβερνοεπίθεση στην αρχή οδικής κυκλοφορίας - Documento",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxQRTlaSFVpLWoycXZnRmJQVVJlYWRTM1ZGUUlXRThjeUtJWFJReklQSUltU0sweDV1OTM3eFBqQmZuUllGbFBHQmg5SzVPSkNzOTB3MkRQdTFOZEdjczhWTG03N19uWExZZUJrQW1mWEhzZWdYZEhjdFE3a3hObU5Sc2JPUHJxTG1Mcm1HMkN4MmRHQVd5bGZyYkozVEhyeXVEZGg2REpkazBBbDTSAbABQVVfeXFMUGpWN0hJMG03OGFQZFNrSGY5cnQtUUh3SV9LWnZMZjhqMDR5Y0ZNcmxXZ2ZNQ2wwZWhaZmMwLWFHNG11Z3hfSWtkX2NiQjc1UlBSSFNSeXpjWGd1bmk3SXJEeHFNbjIxMXFJZ0dCSDdpc0lwcVVNSjlNbnZTN3NsbXN4Rl9ubXh1Y1duZGxTNVd2a2hCdThNTTlsUFdZS2MyQVNjNUk5TTlJazZNUVg5eWY?oc=5",
+      "source": "Documento",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-21T18:02:30+00:00"
     },
     {
       "title": "Συναγερμός στην Ισπανία: Κυβερνοεπίθεση στη Γενική Διεύθυνση Οδικής Κυκλοφορίας - Στον «αέρα» οι μετακινήσεις των γιορτών",
@@ -473,6 +481,14 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-21T16:56:17+00:00"
+    },
+    {
+      "title": "Η Παρί Σεν Ζερμέν δέχθηκε κυβερνοεπίθεση – «Συναγερμός» για τα προσωπικά δεδομένα των φιλάθλων της",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPbzNyVTUtZE1xTkU3NnM1azUydXF5MDk4eVgtVGdEbHRXLWxBdWNnUEJCNW1BcktyU3h2anA4ZV9zX2NOeHVYTmpsUERGdUJqd0wyWExzZTBVZzM1SGNIb19rQm05d1BYVENuSC0xdlZLbnNUNU56ODdCUUhleVp0Y3JHckJBXzFUWnlHMmR6ZGd5M3lkTmRvSGNRa3RvekhMZzBNRW9YQUd0N1R2ZWNDUXQ3QzhySW41STFpMVdPZVJ3TmJqLW92RmhLTVM4SElmWi1xcdIB2gFBVV95cUxNZVc1Y1VFSWNCbEI4REdUZk5ualJaLXN1Z0ZkYnhiVnMxSDVHS3RQRDhMeWM4MFJCYjlGelBzWVNtRkdTdnMxNC01RUJ0eEkwb3M3WEEtX0FwcDZHYTZhMXFzMEN2d2dKQUw3WGRvcWNaSUNmcVdueHozWTdXTk1KbDRXQ0FFUG5MUXdPV1VtZFJDWXpqTjRKY3RvU3BKN0JRMUZzM1A4b1ZQNUlLMG8zNDNwUFBqWndhXzdzNXFydDI2MlJpSTEzcTBzTGo4WFRJRDh1LWhRQzFGUQ?oc=5",
+      "source": "NewsIT",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-21T16:52:35+00:00"
     },
     {
       "title": "Η ισπανική αρχή κυκλοφορίας και οδικής ασφάλειας αναφέρει ότι δέχθηκε κυβερνοεπίθεση",
@@ -561,14 +577,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-21T02:05:17+00:00"
-    },
-    {
-      "title": "Hackers Hit 2 Polish Energy Companies, Cause Disruption",
-      "link": "https://www.darkreading.com/cyberattacks-data-breaches/hackers-hit-2-polish-energy-companies-disruption",
-      "source": "Dark Reading",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-18T21:36:22+00:00"
     },
     {
       "title": "CISA Adds 10 Known Exploited Vulnerabilities to Catalog",
@@ -681,14 +689,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-16T15:38:20+00:00"
-    },
-    {
-      "title": "ISC Stormcast For Wednesday, December 16th, 2026 https://isc.sans.edu/podcastdetail/10220, (Wed, Dec 16th)",
-      "link": "https://isc.sans.edu/diary/rss/33630",
-      "source": "SANS ISC",
-      "tag": "threat-intel",
-      "lang": "en",
-      "published": "2026-12-16T04:25:11+00:00"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
