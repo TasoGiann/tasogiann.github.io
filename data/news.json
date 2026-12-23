@@ -1,7 +1,127 @@
 {
-  "updated": "2026-12-23T02:27:15+00:00",
+  "updated": "2026-12-23T10:12:41+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "APISIX Ingress Controller: δύο ευπάθειες εκθέτουν Secrets και κλειδί διαχείρισης",
+      "link": "https://www.secnews.gr/761596/apisix-ingress-controller-eupatheies-secrets/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T09:58:41+00:00"
+    },
+    {
+      "title": "WhatsApp: Hybrid Post-Quantum κρυπτογράφηση για συνομιλίες",
+      "link": "https://www.secnews.gr/761551/whatsapp-hybrid-post-quantum-kryptografisi/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T09:50:00+00:00"
+    },
+    {
+      "title": "W3C: Κυβερνοεπίθεση στον οργανισμό που καθορίζει τα πρότυπα του Web",
+      "link": "https://www.secnews.gr/761473/hacker-paraviazei-w3c/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T09:22:00+00:00"
+    },
+    {
+      "title": "Taxisnet: Κωδικοί 11.775 χρηστών σε αρχεία υποκλοπής – Ο κίνδυνος από τα λογιστήρια",
+      "link": "https://www.secnews.gr/761572/flare-taxisnet-kodikoi-logistes/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T08:57:32+00:00"
+    },
+    {
+      "title": "PyMilvus και Open Interpreter στο στόχαστρο επιθέσεων",
+      "link": "https://www.secnews.gr/761470/epithesi-pymilvus-diapisteftiria/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T08:55:00+00:00"
+    },
+    {
+      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
+      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T08:30:49+00:00"
+    },
+    {
+      "title": "Credit Mutuel Arkea: Η πρόσφατη κυβερνοεπίθεση στοίχισε στη γαλλική τράπεζα περίπου 235 εκατ. δολάρια",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT0JUTmFUZkZfcmpzeTlFZUJXdGQwd2NTMGtUdW4tUl8xWDRBbFY4RU5JVEMyU0cxMXFUUkhsMEg3djI2RnM5NHRUbU9ZMWJXVWh5aWFKRUNuV290TEFIbVNJTUtGU1Vwc1MwX2U5RmdrRk54QVp1ZFJIcGUzeEJYUVZPcXFzMlFBczB2MUFaZGRaTllMLWJwdnJtbG5XZEJGUUNYOHVuMUVHQWhsTW82N2R5RGlmbHpsWGM0dUVhYW91Unp2NEpxWW1B?oc=5",
+      "source": "Flash.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T08:30:00+00:00"
+    },
+    {
+      "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
+      "link": "https://isc.sans.edu/diary/rss/33650",
+      "source": "SANS ISC",
+      "tag": "threat-intel",
+      "lang": "en",
+      "published": "2026-12-23T08:24:03+00:00"
+    },
+    {
+      "title": "WhatsApp Begins Rolling Out Hybrid Post-Quantum Encryption for One-on-One Chats",
+      "link": "https://thehackernews.com/2026/12/whatsapp-begins-rolling-out-hybrid-post.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T08:21:46+00:00"
+    },
+    {
+      "title": "Apple: Συναγερμός για κενό ασφαλείας στο iPhone – Εντοπίστηκε «εξαιρετικά εξελιγμένη κυβερνοεπίθεση",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2JrcEN6V2FmU1BJTzhPWDV2NHlxN3FlNDViYWcyNjFoWlZTUlJobFFsTm1jTWc5LUlqd2d3aFhrRnljNWZHSkFrTXhSMTZsUU9teWgzTklrN1ZjTDhVRjd4aHBhcDMwVm44ZFpxaWdpNldtQmRzUVBXdmVSYUNQVXlwS3lfN3lBRDRXZFFwNVZKcVRsSVFyamhoZ3BIcjF6aXE3WWlvdGFnTzMwbllaMktJS1FKczBUaDlVNHdVNHkzWHhxRE4wVFhqanA?oc=5",
+      "source": "Ελεύθερος Τύπος",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T08:07:02+00:00"
+    },
+    {
+      "title": "Hackers Behind Ivanti Breach Signed In to Microsoft Tenants Using App Secrets They Created",
+      "link": "https://thehackernews.com/2026/12/hackers-behind-ivanti-breach-signed-in.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T08:06:55+00:00"
+    },
+    {
+      "title": "Η ΕΑΚ συστήνει απομόνωση ευάλωτων συστημάτων στις γιορτές – Τι να ελέγξετε",
+      "link": "https://www.secnews.gr/761526/nis2-eak-apomonosi-systimaton-giortes/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T07:57:57+00:00"
+    },
+    {
+      "title": "Trellix HX: zero-day υπό εκμετάλλευση – Τι να κάνουν οι διαχειριστές",
+      "link": "https://www.secnews.gr/761485/trellix-hx-zero-day-eupatheia/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T06:53:59+00:00"
+    },
+    {
+      "title": "Εξαιρετικά εξελιγμένη» κυβερνοεπίθεση στην Apple - Ποιοι βρέθηκαν στο στόχαστρο",
+      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjYtb0FGZUllSG1fZEFKMENWR1RQV1NUREtDUzBUNklYNEhVNVd6LS1SUk1GanAxT1gycTlNLUlPbzVpVTd6UEpLNWhmanMxRFFBQ0NMR25MMmZoUWdvcjl5dFpUVXJYakZnQVY4V2RQak14SGNXaHJTLUJ5ZVI4cktwQUxJNEZ3RHR1YmI4YkJvY0xlVGJ5OVBRc1hrcUlmV25JNG1CeDZFMWtkYTZEZmtsTWNMNWdU?oc=5",
+      "source": "ΤΟ ΒΗΜΑ",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T06:23:00+00:00"
+    },
+    {
+      "title": "Connecticut: Επίθεση με AI κρατά κλειστή την πύλη ανεργίας – 66.399 εκτεθειμένα δεδομένα",
+      "link": "https://www.secnews.gr/761461/connecticut-anergia-kyvernoepithesi-ai/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-23T04:57:59+00:00"
+    },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "link": "https://isc.sans.edu/diary/rss/33652",
@@ -75,28 +195,12 @@
       "published": "2026-12-22T19:22:06+00:00"
     },
     {
-      "title": "Σε «κατάσταση καταστροφής» το Κάνσας μετά από σαρωτική κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxNMEZhZ2F0akFSVTZsU2UxUjJXc1lsNHJqVllwdTJCczdZQlYyWWFjanliQU8tVENyTUJXQ3docTJEWXU2TTZWNEUwWml3ajR2SjFLSS1JSF9UY3hqSl81clpwR1BxQmxoX0EtWE9peGtZbkk2eDRFRmtNZkxjX3FPWDlrTTZMNUx2b0FCVHc3MzAtYkpHaklQakdNTmhvTWpra0xJYndQbUhiNjY0bi1ITHVOTTQ0TTZhalRDTnJXQ1lYcGPSAcgBQVVfeXFMTk9ZT0V6Y2toU3NrS1J1UlNxYWRyQlpUbjJTWU5BMGJmYXpIN18xU3Y3ZE43Vzdfdk5pUzFfQUU0ZE8wNGxFS1R4eS0yUFJ6OE0wQkJRbEg0TmpvOVB1RkxFME5KT2hLWElMQUdKaHh4d21aNHBIX3VuVkF3bXQ4MkY3Qm8xd2thTkRWX1pwTzVRS29hTWtfQ1pjbUNiUS1GN0FHb3ZWNzhjeTYyWVMyc0Z0OFNyX1hsd1RoOTF3alJweHhrUG5yQ1o?oc=5",
-      "source": "Athens Voice",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T18:53:56+00:00"
-    },
-    {
       "title": "German police investigate teen behind AI-built Prime Market drug platform",
       "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-22T18:50:58+00:00"
-    },
-    {
-      "title": "Microsoft Perception: 12.551 hosts σε 71 χώρες – Η άμυνα απέναντι στο ARTEX",
-      "link": "https://www.secnews.gr/761421/microsoft-perception-12551-hosts-artex/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T18:00:57+00:00"
     },
     {
       "title": "Hacker Breaches W3C via Critical HTML Validator Flaw, Steals Account Password Hashes",
@@ -115,22 +219,6 @@
       "published": "2026-12-22T17:31:20+00:00"
     },
     {
-      "title": "USPS: Επιβεβαίωσε κυβερνοεπίθεση – Η Cabal λέει ότι πήρε 5.700 κωδικούς",
-      "link": "https://www.secnews.gr/761415/usps-kyvernoepithesi-cabal/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T17:00:39+00:00"
-    },
-    {
-      "title": "USPS: Επιβεβαίωσε κυβερνοεπίθεση – Ισχυρισμός για 5.700 κωδικούς",
-      "link": "https://news.google.com/rss/articles/CBMiaEFVX3lxTE5LMnA4MUQySGlNenBnT01mTEJLbXltaHc4WTQ2YTJwLXB0Uk9EWF9ud05RWGVaRWVWZS1Vdy14NHBmLU1aQ241NERQMFpMVmJ5bV84dHBfS2dzM1ZER20xTVppQk1SR1g4?oc=5",
-      "source": "SecNews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T17:00:39+00:00"
-    },
-    {
       "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
       "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
       "source": "BleepingComputer",
@@ -147,28 +235,12 @@
       "published": "2026-12-22T16:19:27+00:00"
     },
     {
-      "title": "GPT-6.2 Cyber: Το νέο cybersecurity μοντέλο της OpenAI",
-      "link": "https://www.secnews.gr/761373/openai-gpt-6-2-cyber-entopizei-adynamies/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T15:48:00+00:00"
-    },
-    {
       "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
       "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-22T15:36:47+00:00"
-    },
-    {
-      "title": "Hunt.io: Πράκτορες AI στόχευσαν 130 προμηθευτές άμυνας σε ΗΠΑ και Ευρώπη",
-      "link": "https://www.secnews.gr/761390/hunt-io-praktores-ai-amyna/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T15:00:31+00:00"
     },
     {
       "title": "Hackers Abuse PyMilvus Release Pipeline to Target Cloud and AI Developer Credentials",
@@ -179,44 +251,12 @@
       "published": "2026-12-22T14:53:38+00:00"
     },
     {
-      "title": "Apple: Τέλος οι ενημερώσεις ασφαλείας για το iOS 26;",
-      "link": "https://www.secnews.gr/761359/apple-stamata-enimeroseis-asfaleias-ios-26/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T14:48:00+00:00"
-    },
-    {
       "title": "Κυβερνοασφάλεια 2027: Η τεχνητή νοημοσύνη αλλάζει τους «κανόνες» του κυβερνοεγκλήματος",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNM01OazBIdUJoVVJzTE82a09fX3lpZ1pCNkpFM2lBdVZHNGJMeTFMRmU3WjVQakxic3prM3lLbXVFMVhLVnROQkE1dy1BeUZUeUZlMDA1RXQtZXNYR2t4V0NOR1BFZWM0eVRSTm1XaXhodXRRVjBJQUc0bktlRnBYR2VFVm1zdmJyX0l4dEo5dEpaNWtYODVfVU4wN3o2RnptbjRIb29jTk1HM2N1dXpmZkVMNk1sR3EydU5HbHlzTzZ0RVBBUlh1eF8wR292V2N1?oc=5",
       "source": "ΤΑ ΝΕΑ",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-22T14:21:29+00:00"
-    },
-    {
-      "title": "Yodeck: Εισβολέας άδειασε ψηφιακές οθόνες – Τι να αλλάξετε τώρα",
-      "link": "https://www.secnews.gr/761349/yodeck-paraviasi-othones-cryptominer/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T13:59:38+00:00"
-    },
-    {
-      "title": "Apple: Η ομάδα ransomware SafePay ισχυρίζεται ότι έκλεψε απόρρητα δεδομένα",
-      "link": "https://www.secnews.gr/761330/safepay-ekviazei-apple-me-diarroi-dedomenon/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T13:54:17+00:00"
-    },
-    {
-      "title": "AdvancedMD: Κυβερνοεπίθεση αφήνει 65.000 επαγγελματίες υγείας χωρίς φακέλους",
-      "link": "https://www.secnews.gr/761324/advancedmd-kyvernoepithesi-ygeia/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-22T13:00:33+00:00"
     },
     {
       "title": "Archetyp dark web marketplace admin gets nine years in prison",
@@ -251,36 +291,12 @@
       "published": "2026-12-22T12:00:00+00:00"
     },
     {
-      "title": "Μετρητά και powerbank: Οδηγίες προετοιμασίας πολιτών για ενδεχόμενη κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMicEFVX3lxTE13empDcjlIVEV0QmZTbG4tMnUyVU9vSVExenh4bUxoOTE3c3JKRWRVSVZTQm1oRjZRUmw0ZHNCNUZPMVpwbVcwanpOOFVhUHFYajJsOERzaFY1Sk9ZaUoySFJIMkR3bk5BVUxETWwxeHA?oc=5",
-      "source": "HuffPost Greece",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T11:24:16+00:00"
-    },
-    {
-      "title": "Μετρητά στο σπίτι και powerbank: Πώς ετοιμαζόμαστε για κυβερνοεπίθεση – Οδηγίες από την Εθνική Αρχή Ασφάλειας",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOOERvTUhZODZYU0hWNHYxOTRaLTBoWHdCSUprdjFvaXh1NW9pU3diMGNPbTFQM2g4OU11bmVUQmtDZElmcWFIaC1LanpPSEN2UzIxZGM5eTdQckVqWEIwVTNlSFhKelZ5OE1aUTVIUlZjMUFha3hlc25Hb0VhRFFXb2RxYm1TaE00Z0xvbzhibHdkRFc0MEU2cGRLbW1nUWxLMnhsNkdNVnZpaGZXSmdkTnBMYzdyeTMteWFUUUZ3cHFKeklaUERUQXNCZFc1ZWlMLXlwYw?oc=5",
-      "source": "Flash.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T11:13:00+00:00"
-    },
-    {
       "title": "Ivanti shuts down ITSM cloud services after AI-driven cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/ivanti-suspends-itsm-cloud-environments-after-ai-powered-cyberattack/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-22T11:11:31+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην τροχαία της Ισπανίας λίγο πριν τα Χριστούγεννα – «Τα προβλήματα μπορεί να διαρκέσουν μέρες»",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOdXJyUkdIT1A5X1BoMFQwZ0ZiLUd3TFJaWnhNbE9WclZXaHdzbi1QR2paR3VfUG1kZ2tzSmRvMTd5eXBUaXdkNnIxeDBnbU9YT0ZDY1FhWHl4NWVnXzc2LS1OWWVERy1Ba1BWMUlBaGJJOFhJTUZqYlk1V01DSk94MllMMVVLWHhRVTVlWUhLcEV4amxtVjVMY1VzMFhNNFptekJnMzFXYnRkN2pSUk41YURiT09WcVMxSThTay14V3kyVk5nVmU1Qk15MjdncEo3eDdYN043ajJKaTdYRWtj0gHkAUFVX3lxTE5UU0hqSENxUHlOYkRTNndoRTByRDZ4cE1hVGZwMjhEYk5UcTlrVFdQMWpZbFRyTHZ3NHM4b3I4ZzBOUlh3WFZmeEVxdkJJQXJlaERDX2NCTEFhQjJzZlZlajRhUzBsaEJGblBlYmZrZVpZMjk3Zmw4d3g4ejdCMTFaMjVydnBBVzBtLTVJemM5R0RrY1pTM1NwQ21fbE1DMkY5X24wUE1sNTk5OVo3cnJrbmdEZ0dyRFNYQjBtZ3RKZDJHeWw5UFFEYTVtbkhSWHJ1bTFHR1NScGdyYXFVektlRUkyUA?oc=5",
-      "source": "NewsIT",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T10:53:44+00:00"
     },
     {
       "title": "Apple patches MobileBackup zero-day flaw exploited in attacks",
@@ -371,22 +387,6 @@
       "published": "2026-12-22T02:39:40+00:00"
     },
     {
-      "title": "Microsoft Links Ivanti Credential Abuse to Suspected AI-Assisted Storm-3429 Campaign",
-      "link": "https://thehackernews.com/2026/12/microsoft-links-ivanti-credential-abuse.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-22T02:28:11+00:00"
-    },
-    {
-      "title": "ClickDimensions Takes Platform Offline as Hackers Abuse App Secrets Across 18 Tenants",
-      "link": "https://thehackernews.com/2026/12/clickdimensions-takes-platform-offline.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-22T02:26:28+00:00"
-    },
-    {
       "title": "ISC Stormcast For Tuesday, December 22nd, 2026 https://isc.sans.edu/podcastdetail/10228, (Tue, Dec 22nd)",
       "link": "https://isc.sans.edu/diary/rss/33646",
       "source": "SANS ISC",
@@ -409,14 +409,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-21T23:05:56+00:00"
-    },
-    {
-      "title": "Yazio data breach exposes personal data of 26.5 million users",
-      "link": "https://www.bleepingcomputer.com/news/security/yazio-data-breach-exposes-personal-data-of-265-million-users/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-21T23:00:16+00:00"
     },
     {
       "title": "1Password Breach Illustrates the Dangers of Fake Interviews",
@@ -529,6 +521,22 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-21T14:37:41+00:00"
+    },
+    {
+      "title": "Πορτογαλία: κυβερνοεπίθεση στη μεγαλύτερη τράπεζα της χώρας",
+      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxNY0xzeVAtNXpxeTByaXB2aXdrNnVySld6LTE2T205ZUlZR3JUOHVWY1lQM3NTa2lXTU1ELWxlcGlITUYyUU9uMl9qc29tdEJDbTlBYnF6SDRKZldNdkNuNEEtQXVfRUo1MGpDUDBaVW5YT3ZPSi1vLVI0UEgtb1dxdnNvakd1ZUpia2VzeUdRRUoxWm1PYnpXanJB?oc=5",
+      "source": "toManifesto.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-21T14:26:00+00:00"
+    },
+    {
+      "title": "Πορτογαλία: Κυβερνοεπίθεση στη μεγαλύτερη τράπεζα της χώρας",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxPd0QxSGdHTVd6aWRLSzBPa2ZKelBxZFQ3bGtySU9KMExwRFl3WlpiMFY0cUhQbHNjRTJGLWw4ZU1SWkN6LWxHSmlPR1c1Z3Z6bE5vVkhxUEhwNDZnMmF5RWZCWWlvdzZPdUxJNzR4czRVd3BZRnlYdlFCRWlmN25BV0Zia0Rnam0wdzZZZ05BRFFndzl20gGaAUFVX3lxTE9SMGJPbWhnUjZ0OHNhM2lhTUUyVDU1UkNDRFhnb0x2dEVQWjdvd2xYMlRBS0dnbjZDTDRTdkxqYWZGRjJIQm5LN2R3eGJtRW0xcG5WVzBLM0FSRDN2YkltMVl0TkxWVV9tMGkyZmI3SnJHN0kySmZNakJsX3lmX2p1YU9QSHMteUM5N0gtZmlqaHV4RG9VSVBSWmc?oc=5",
+      "source": "Zougla",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-21T14:09:30+00:00"
     },
     {
       "title": "America's Cybersecurity Wake-Up Call",
@@ -681,14 +689,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-17T02:55:12+00:00"
-    },
-    {
-      "title": "Thank You, Johannes: Twenty-Five Years of ISC Diaries, (Wed, Dec 16th)",
-      "link": "https://isc.sans.edu/diary/rss/33632",
-      "source": "SANS ISC",
-      "tag": "threat-intel",
-      "lang": "en",
-      "published": "2026-12-16T15:38:20+00:00"
     },
     {
       "title": "AI Attack Tools are Making Margin Calls on Tech Debt",
