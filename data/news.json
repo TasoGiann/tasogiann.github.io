@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T17:24:17+00:00",
+  "updated": "2026-12-23T23:02:39+00:00",
   "failed_sources": [],
   "items": [
     {
@@ -9,6 +9,70 @@
       "tag": "news",
       "lang": "en",
       "published": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της Δανίας – Επηρεάζονται έως και 175.000 εργαζόμενοι",
+      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQN1puNUx0bHFiMHIzMmw4MTFBaDBaQVNfN2JyOXZwbG9ZOUR3YjJxV2NMRWxsQkR6YUVFZzhHLV83aUx6b2o2cTRxbnZyYTVmb2pnQXBQYlBveVJkT1RmZU9ZOWxlR1FuV1JGRWdnUjNWSTNOYncxVmVXYjh3X09zQ0M3eEtBTUU1RUNQWjNkXzhZbTBUbkNXTnlZUExVZjFUZ1IzUzBHc2VKM0RRSHBXbjVWUmxGQ2dRMk01MmlvUzFFb2UtQ016ZUNGSVVkb3dIcHMyTGw1ZUdQTHUtUlhkREZQX1NuTXl3cXNLU0JkWlo3elgwOExDMUVzd003TmJ4WmVYV2hqY1praVFpbG16ekJDcG9WQzdmeUlVSkE3dE8taTdBc2F4RnllbHR3azlWeWNyeS1jbU9ONzNjZ3ZqMmVqSmFHeHVZaVRGa3l3YklTOEg5?oc=5",
+      "source": "Europolitis.eu",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T22:34:54+00:00"
+    },
+    {
+      "title": "Casio says Yotpo breach exposed 1.35 million customer records",
+      "link": "https://www.bleepingcomputer.com/news/security/casio-says-yotpo-breach-exposed-135-million-customer-records/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T20:56:29+00:00"
+    },
+    {
+      "title": "Australian agencies pause online services over holidays to thwart hackers",
+      "link": "https://www.bleepingcomputer.com/news/security/australian-agencies-pause-online-services-over-holidays-to-thwart-hackers/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T20:19:22+00:00"
+    },
+    {
+      "title": "Carnegie Mellon, Duke Face AI-Assisted Cyberattacks",
+      "link": "https://www.darkreading.com/cyberattacks-data-breaches/carnegie-mellon-duke-ai-assisted-cyberattacks",
+      "source": "Dark Reading",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T20:00:16+00:00"
+    },
+    {
+      "title": "Anthropic Says Open-Source Maintainers Patched 21,337 Flaws Found by Its AI Scanner",
+      "link": "https://thehackernews.com/2026/12/anthropic-says-open-source-maintainers.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T19:36:16+00:00"
+    },
+    {
+      "title": "W3C resets all account passwords after hackers breach its systems",
+      "link": "https://www.bleepingcomputer.com/news/security/w3c-resets-all-account-passwords-after-hackers-breach-its-systems/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T18:33:14+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη Fidelity International: Διέρρευσαν προσωπικά δεδομένα επενδυτών",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOF91U3pGUmJBd2FMRTRqUmx0VUswdmM2Z1FRcFNIRl82bmR3SmZxUXpTZUlMcl91V2NqX1VOTnpZTTBUWVVwODdKRlNCZ3p4cm9kdGNiSXBSd2FtXzM3Tmw2bU1Gai1qb3huNEl3VHhYemxoMmFycXRjRTg1LVpBdG5VQm5SZUY3dXJzeFdDUWZ0Ri14MUJXYVFfMW5Pa3ZKTlMwalFBUlNTOGpCTDlBRVRyTWI?oc=5",
+      "source": "Financialreport.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T18:26:58+00:00"
+    },
+    {
+      "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
+      "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T17:40:49+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση σε μεγάλο όμιλο λιανεμπορίου – Εκτέθηκαν δεδομένα 175.000 εργαζομένων",
@@ -43,6 +107,14 @@
       "published": "2026-12-23T17:07:00+00:00"
     },
     {
+      "title": "'SyncPress' Campaign Kicks Off WordPress Attackapalooza",
+      "link": "https://www.darkreading.com/application-security/syncpress-campaign-wordpress-attackapalooza",
+      "source": "Dark Reading",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-23T17:05:31+00:00"
+    },
+    {
       "title": "Δανία: Κυβερνοεπίθεση σε όμιλο λιανεμπορίου - Διέρρευσαν προσωπικά δεδομένα χιλιάδων εργαζομένων - Documento",
       "link": "https://news.google.com/rss/articles/CBMiVkFVX3lxTFAySzJRQ2JvOGZEaWxsNEZKS3dPOGhaT2E1TlU1X0JzcGFOSjc2VW1pSnp3YU5EeEwtTEZlRWd3X0d6YmxDcVV2R252eTZneFVfSE5PelJB0gFbQVVfeXFMTVRhc1lkNUt2R3FJQTRrQW1BRk5EX3NraVoyUXBSZVVKdlNDV3pTNW9Fbk5NVUpHTGpjOXNNbklxZXA0cENCcElhc3NTU2VrMno1bVBxTWs2QkVKVQ?oc=5",
       "source": "Documento",
@@ -59,20 +131,12 @@
       "published": "2026-12-23T16:50:51+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της Δανίας – Επηρεάζονται έως και 175.000 εργαζόμενοι",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxQN1puNUx0bHFiMHIzMmw4MTFBaDBaQVNfN2JyOXZwbG9ZOUR3YjJxV2NMRWxsQkR6YUVFZzhHLV83aUx6b2o2cTRxbnZyYTVmb2pnQXBQYlBveVJkT1RmZU9ZOWxlR1FuV1JGRWdnUjNWSTNOYncxVmVXYjh3X09zQ0M3eEtBTUU1RUNQWjNkXzhZbTBUbkNXTnlZUExVZjFUZ1IzUzBHc2VKM0RRSHBXbjVWUmxGQ2dRMk01MmlvUzFFb2UtQ016ZUNGSVVkb3dIcHMyTGw1ZUdQTHUtUlhkREZQX1NuTXl3cXNLU0JkWlo3elgwOExDMUVzd003TmJ4WmVYV2hqY1praVFpbG16ekJDcG9WQzdmeUlVSkE3dE8taTdBc2F4RnllbHR3azlWeWNyeS1jbU9ONzNjZ3ZqMmVqSmFHeHVZaVRGa3l3YklTOEg5?oc=5",
-      "source": "Europolitis.eu",
+      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου | Το Κουτί της Πανδώρας",
+      "link": "https://news.google.com/rss/articles/CBMimAFBVV95cUxNMnhMZVZvc2hseXFKM1lmY095bGFEZjlBOG8wRTcxQVFHZmZTQXBwN1hIa3lfTDZ6QlVDNERlcDY1VUdkMGgxQjJuR21wN3NudXViNFJvV2VOaEx1UXZ3NlVCRWtuZVlXRjFZZExrX2kxRmcyd2tXM2wzRVhSeXZPNldxdWJGYkRvSS1DUkVwaEN1SU9nUU9qNtIBngFBVV95cUxOWXVCVDBGT3NKbklINEgyN2E5bEpETjFRNDZkQ0lBcWl6STFieFU1Q0xoRXIwbU9BMmF0UnRKQnNTN2RzUTlxOEJtMlhpbTd4RFFwNUNWZm00dTRmSVA1d1oxLW1rblpsVmIyZmJ6RWNhMGlzM3RZd3ZscGlJWWVBbEFybXNsTUpGTDliWFd6VU14Qm9JaHZ4dVBBQkpnQQ?oc=5",
+      "source": "Το Κουτί της Πανδώρας",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-23T16:41:51+00:00"
-    },
-    {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο σούπερ μάρκετ - Εκτεθειμένα στοιχεία 175.000 εργαζομένων",
-      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYzN5ZkxIWk9Idld0ZEp4WDZnSF9zX2NQeTIxdnZ2YkdDdW5ESkVFWDJrMXdnVzQ4OWxtVm9xa2IyQV9hMHprQy1SN3gzV083bkNDV0Mya0Q0WmZxVElZeC1IdTExS3ZLN01OVERrNHMxSjFEc0ZuZ3cyTHNSMm1PNWRZYnEtNnRlanlqWGhzRzM0N25hNTZQVzRSd2wtRmZ3V2V1V2xnem0zcUtYdHF3dVVxZVNHRTIzX21NNEx6aUpRUFlvZV9MNG9kY2VLdlA2c0E?oc=5",
-      "source": "Η Εφημερίδα των Συντακτών",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T16:26:15+00:00"
+      "published": "2026-12-23T16:30:36+00:00"
     },
     {
       "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Εκτέθηκαν δεδομένα 175.000 εργαζομένων",
@@ -99,12 +163,28 @@
       "published": "2026-12-23T16:09:00+00:00"
     },
     {
+      "title": "Δανία: Μαζική κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου",
+      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaU51SWJRNzNOZlNCYTIydXJ5cjl4TGJtMlkycmRYNUZYZ3FKUUJyLUhWNU96WnFubTBxb0I3M2JHOVRHcTVTeGJKVFhLT2FIMTJCUjdPaGl3SzNjeGZNQVc1NU1lOVMzaDZIZEdOSjc0bjVOeTRHQmJiX2R0OEhCQlJYR1VOamlsWHJEWlNYZ0hveEJWQWln0gGcAUFVX3lxTE9qYm82Unc3bWxaa3h6c3dpWFJFTkpWcW1FZkMzTU44MHlkdGVzS3J5TlRaT0R1UzdWdG0tVmRsSnBKWDZ6aC1HN2NxRVNTUmJ1cHpGMXVDTTQxUzY2UG4tenV2RnhKUWxzX1FfcDZsQ2paYWZHSnMyMnA2VDlQck0yendWb09KaGwzWS1fS0pjNUQ5SHdSSU00ZG5RMg?oc=5",
+      "source": "Zougla",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T16:03:00+00:00"
+    },
+    {
       "title": "Νέα κυβερνοεπίθεση στη Δανία: Διέρρευσαν προσωπικά δεδομένα τουλάχιστον 175.000 εργαζομένων στον μεγαλύτερο όμιλο λιανεμπορίου",
       "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTVCVXVoSmRBZ3FzbVZOVm9ueXhQa3VkUEtTM1ZWWnhNVUwtWFRRSjJyUEpuNjNxTHNqZGExS1REakxzWjBnTkRpcnVRZHZ6YnNrV2RqWFVBMGJiNXQ0YUdTdG14ZngwVmpvYjJlaEVFcHhhV2FwV1dQc0REeE1yWkRn?oc=5",
       "source": "iefimerida.gr",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-23T15:57:00+00:00"
+    },
+    {
+      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Διέρρευσαν δεδομένα 175.000 υπαλλήλων",
+      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjlDZ25UdUJSMmk4ek1iNUFxNlJnaE05VnVqaXc3dUJ1WDZ3Tkt0emFBcjFGQjlwamJ5LXNmUVFON0RsYmp4Z0c2WFJmQ1I3dWQ3TWMwYzFUdXlxdWxPeVVQeHZfVHNYRk1hOE1WaEhnYWhWMVhhb2lCV2t6dXlCVlh6SlFHN3ZRS21aeUFuVkNhYWtQM28xV1pzUjV1eGQxbW9pSFRENFYxb1REOXFxRjZjR3Z3VjlaVnh1UFEtRENYS1JTUUNTVWs5SnnSAdIBQVVfeXFMTWNFY3ZQdEtfOWxPZkFralM5SUFCMVBhc0VaakVpTTVXOVZKakdpZHJLNXQ2RWhTbUphMTVtTWxTX3l0TjByRmZzdXRhbnY4SkdPUkw5c1p2VWxUM2g1Q0Rxd25NZXBWd1FZV0JnOU0wdTltbm8yc3Q4R0psNy1zM08yRmFjQzR1RGFkbE5tTmdfbXlzd3VTOHlRdWpWOUNWYkxWaW5nT2JVZEJWUzB2WklUNkFQTmFfaU1scHBPeHk5YnlZUUN0YTNCcHlfWEo5eG93?oc=5",
+      "source": "NewsIT",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T15:49:38+00:00"
     },
     {
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -145,14 +225,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-23T15:29:06+00:00"
-    },
-    {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της χώρας",
-      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxQOFVVejJZTFlQUlA0Z3lxbmhfNm9mVDBsMklDT1RJT1FXUDlIZXRsZ1dFbVBSa1R4b3pCaEhZM2NKZlhnMHFQcHlUbjRfaWp4VHJONHNYLVNmVWFaQ3J5b2k2OGJJdXhVSW5LNzhINUNkem9IQkVLeUtRSU5OemRDMHNsWXlFUnE2TFNNdlRBOUdORlY1eEhTaXN6V2l3YVZMMEh3d1dJUEh5WWZQbThNUXNzOA?oc=5",
-      "source": "BusinessNews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:22:54+00:00"
     },
     {
       "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο σούπερ μάρκετ - Έως και 175.000 εργαζόμενοι επηρεάζονται",
@@ -275,6 +347,14 @@
       "published": "2026-12-23T12:00:34+00:00"
     },
     {
+      "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
+      "link": "https://www.cisa.gov/news-events/alerts/2026/12/23/cisa-adds-four-known-exploited-vulnerabilities-catalog",
+      "source": "CISA Advisories",
+      "tag": "advisory",
+      "lang": "en",
+      "published": "2026-12-23T12:00:00+00:00"
+    },
+    {
       "title": "Κυβερνοασφάλεια: Πώς οι απατεώνες εκμεταλλεύονται τις αγοραστικές συνήθειες των καταναλωτών",
       "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbE9vNXBzRXBrakRVZktHXy1tVnIyWXVDZTVOdG5FZzVmS2NPbGw0OUQ5SlJUNXRodVVIZVBfWFpsLXNhUHlqVENjbDJLeGpHYWVJeUtfYkJyeG1WR0NlMHI4UDJkWE5ZRE94a3lac05ua05QSHBPcUwwWVhfVzQ0dXFCZGVZX24zVWlKUnRkME1mcUxXME5PMGVyalVXR2NITUprRFBXYm1Pbk1iYnpqeEE2MUxlc0RjX2xrV1Fn?oc=5",
       "source": "ΤΑ ΝΕΑ",
@@ -321,14 +401,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-23T10:40:05+00:00"
-    },
-    {
-      "title": "Scylla Attacker Got Back In Using Stolen Credentials ScyllaDB Had Already Deleted From Jenkins",
-      "link": "https://thehackernews.com/2026/12/scylla-attacker-got-back-in-using.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-23T10:00:46+00:00"
     },
     {
       "title": "APISIX Ingress Controller: δύο ευπάθειες εκθέτουν Secrets και κλειδί διαχείρισης",
@@ -435,60 +507,12 @@
       "published": "2026-12-22T21:30:16+00:00"
     },
     {
-      "title": "Hackers breach Microsoft Cloud Partner environments at Dicker Data",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-breach-microsoft-cloud-partner-environments-at-dicker-data/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-22T21:25:12+00:00"
-    },
-    {
-      "title": "Apple: Εντόπισε κενό ασφαλείας που ενδέχεται να αξιοποιήθηκε σε 'εξαιρετικά εξελιγμένη' κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxPU0JVU0dSMko1NmhmSEE0MFYzWGM5T3BLTEc2T1FtUm1RRlE4SVhta19YSzRWMV9ZX1hCTXZJUDRjTWpaSGZRUWFlcEp4S2pZVlRrcmZCZzFoMFhqU2dIeS1Rc1Rjb0x3YnV0Nld0aHhKNUZRcTVaS1VEOTBXUV9vbjd5QlVSOTAyYkRzQ2xPQmFiTklaT3FpZndRcGoxczJXU2dseEZYR2ZOYUg2cGJyNjAzU0hvaEs1RHNvdmV6V1ZoUnkzNzh5ME9ucHozZzRGR194REhyWnA?oc=5",
-      "source": "Capital.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T20:42:00+00:00"
-    },
-    {
       "title": "Zero-Click RCE Chain Opens Devices to Takeover via Google Messages",
       "link": "https://www.darkreading.com/mobile-security/zero-click-rce-chain-devices-takeover-google-messages",
       "source": "Dark Reading",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-22T19:22:06+00:00"
-    },
-    {
-      "title": "German police investigate teen behind AI-built Prime Market drug platform",
-      "link": "https://www.bleepingcomputer.com/news/legal/german-police-investigate-teen-behind-ai-built-prime-market-drug-platform/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-22T18:50:58+00:00"
-    },
-    {
-      "title": "Vercel removes 9,100 malicious AI skills stealing Windows credentials",
-      "link": "https://www.bleepingcomputer.com/news/security/vercel-removes-9-100-malicious-ai-skills-stealing-windows-credentials/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-22T16:32:08+00:00"
-    },
-    {
-      "title": "Ισπανία: Κυβερνοεπίθεση στη Γενική Διεύθυνση Κυκλοφορίας- Αναστέλλονται υπηρεσίες για τις επόμενες ημέρες",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPSGlBRHNXa0V4MjlUMk9VS2gycVpyTnUweHVlblZXdjAtMzRTQ1VwbHdCVXlISXNwR1dNUTZQRElKOHNaSXJxQVNsSWEyeXpnM0ZYb1hrRmJDUTdhTThTTC1PejBwS254cy00VmZNLUhxNUp6Nk12bWltcm9lZjgyLWVXWTBKaGZuOFJiSndSak5naVdQX0Fsc1pWOVgxeEY2aDN3a3UzWXRhTVJ3NkNrMHAxdzVROGZBTERGRkJuNGtCdnh0dzBHenZ0N3JsWjIzTHAwZdIB2gFBVV95cUxOTUI1elQ4Um50b2JSSEliR1dmZHFQX1hxdk42QzNnNFVtU0o2c2VXaFBIX3d6eVMyRkR5aDhmYXdxRDUxNk1DVzJVSWRiUE1vVng2QzNfMVljYlE1aWJoTTNDbjJKWmlqWWNDUGtjek9qMktmRjRJd0MyWlhUVmRuSUlqbFhkcjJlOVVaeDI1ODJ3R2JHTlBaRVR4eVhwQXRiWXhlX3FsbUg0eWdCbWJVZVlFNXBvYzdfeG56eXppeFNyOTJLWDJpa0d1aWZ6NUJIaDE3QXRCVVVpZw?oc=5",
-      "source": "ertnews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-22T16:19:27+00:00"
-    },
-    {
-      "title": "USPS confirms cyberattack after 'The Cabal' claims data theft",
-      "link": "https://www.bleepingcomputer.com/news/security/usps-confirms-cyberattack-after-the-cabal-claims-data-theft/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-22T15:36:47+00:00"
     },
     {
       "title": "CISA Adds Two Known Exploited Vulnerabilities to Catalog",
@@ -555,28 +579,12 @@
       "published": "2026-12-21T15:27:39+00:00"
     },
     {
-      "title": "America's Cybersecurity Wake-Up Call",
-      "link": "https://www.darkreading.com/cyber-risk/america-cybersecurity-wake-up-call",
-      "source": "Dark Reading",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-21T14:00:24+00:00"
-    },
-    {
       "title": "How One Script Turned Thousands of Honeypot Events Into Attack Observations &#x5b;Guest Diary&#x5d;, (Mon, Dec 21st)",
       "link": "https://isc.sans.edu/diary/rss/33644",
       "source": "SANS ISC",
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-21T12:07:47+00:00"
-    },
-    {
-      "title": "Hollie Hennessy: OT has no air gap. Here's what leaders must fix",
-      "link": "https://www.darkreading.com/ics-ot-security/hollie-hennessy-ot-has-no-air-gap-here-s-what-leaders-must-fix",
-      "source": "Dark Reading",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-21T11:30:35+00:00"
     },
     {
       "title": "ISC Stormcast For Monday, December 21st, 2026 https://isc.sans.edu/podcastdetail/10226, (Mon, Dec 21st)",
@@ -661,14 +669,6 @@
     {
       "title": "Tozed Kangwei ZLT X300 5G CPE Router",
       "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-08",
-      "source": "CISA Advisories",
-      "tag": "advisory",
-      "lang": "en",
-      "published": "2026-12-17T12:00:00+00:00"
-    },
-    {
-      "title": "Tycon Systems TPDIN-SC48-20",
-      "link": "https://www.cisa.gov/news-events/ics-advisories/icsa-26-351-09",
       "source": "CISA Advisories",
       "tag": "advisory",
       "lang": "en",
