@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-24T18:49:17+00:00",
-  "failed_sources": [],
+  "updated": "2026-12-24T23:30:06+00:00",
+  "failed_sources": [
+    "Google News GR"
+  ],
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -11,20 +13,36 @@
       "published": "2027-02-09T16:00:00+00:00"
     },
     {
-      "title": "Έκθετη η ΔΙΑΣ μετά την κυβερνοεπίθεση – Προσπάθεια συγκάλυψης",
-      "link": "https://news.google.com/rss/articles/CBMihAFBVV95cUxNV2R3NDBQTWR0VHN3bUNQakoweUhFSDVCT0R0MnJEQnhIekhVbnVzNnZFZURZV0J5dkNpY2ZtUGtOaWhMcHZMTlh5NmNTcGF3ZWFGU3NwdWtqR2lmVjUzVGdpc3l3amJ4X3dsbWJ6bGE3WmFVOFVSU3BrWFZmbXpEeDF1VEo?oc=5",
-      "source": "Crisis Monitor",
-      "tag": "news",
+      "title": "Anacron: Πίσω πόρτα root στο Debian 2.3-46 έως 2.3-53 – Τι να ελέγξουν",
+      "link": "https://www.secnews.gr/761958/anacron-piso-porta-root-debian/",
+      "source": "SecNews",
+      "tag": "security",
       "lang": "el",
-      "published": "2026-12-24T17:36:37+00:00"
+      "published": "2026-12-24T22:59:20+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στη ΔΙΑΣ με διαρροή προσωπικών δεδομένων – Ποια στοιχεία εκτέθηκαν",
-      "link": "https://news.google.com/rss/articles/CBMic0FVX3lxTE1xUFJlNEdEd3hpcFFTLVRROTJoeWhfQlBleUV3MUFGQ0Y0VGsxbm5wWm1YX0dFVWl4c2YwSk1UYzhlckJTWVlXQk9ITmpwWmFLbDJsaWJoNmNKMkpNYXV0by1aWjduN1JKYXFrQnpwVHl3WHM?oc=5",
-      "source": "EpirusPost",
+      "title": "Singapore healthcare data breach impacts 1.1 million people",
+      "link": "https://www.bleepingcomputer.com/news/security/singapore-healthcare-data-breach-impacts-11-million-people/",
+      "source": "BleepingComputer",
       "tag": "news",
+      "lang": "en",
+      "published": "2026-12-24T20:35:45+00:00"
+    },
+    {
+      "title": "CCIJP: Διαρροή δεδομένων 157.000 δημοσιογράφων – Σύλληψη 19χρονου στη Γαλλία",
+      "link": "https://www.secnews.gr/761946/ccijp-diarroi-dedomenon-dimosiografon/",
+      "source": "SecNews",
+      "tag": "security",
       "lang": "el",
-      "published": "2026-12-24T17:01:46+00:00"
+      "published": "2026-12-24T20:01:40+00:00"
+    },
+    {
+      "title": "NHG Health: Παραβίαση CRM εξέθεσε στοιχεία 1,1 εκατ. ανθρώπων",
+      "link": "https://www.secnews.gr/761940/nhg-health-paraviasi-crm-singapouri/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-24T19:00:59+00:00"
     },
     {
       "title": "ScyllaDB: Παραβίαση στο Scylla Cloud εξέθεσε δεδομένα 11 πελατών",
@@ -35,23 +53,7 @@
       "published": "2026-12-24T16:59:18+00:00"
     },
     {
-      "title": "Ελλάδα: Κυβερνοεπίθεση με εργαλεία AI στο σύστημα ΔΙΑΣ - Παραδέχονται διαρροή προσωπικών δεδομένων",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNRDFHYU8wU3dxc2pXMmdtRDR5VEZyYkdCT01ReGpFYldtUEZhNklRZFZ1b0xQS2k3ZURiSmhPcnRBSEFfQUtqRml2a3dqcGxUejZLczlpUk5GUVVnczV6RUlfbDVQUWkwREx3aWRtSnVQZ0tCVHduam9VcEh5YTRhRE9TNTk1b3g3clFnN3dNSUMtMGdFcGRRVk5EZGdzV2ZZQUFmLXhOSWlsdEo5RDFLYW50T3FSR2V2VkE?oc=5",
-      "source": "Pieria24",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T16:16:03+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη ΔΙΑΣ: Δεν κινδύνεψαν τα χρήματα των καταθετών - Μικρής έκτασης διαρροή προσωπικών δεδομένων",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxPWWFlLUE2V0xUaDN1V2g1ZVdMOEVNNTZmdkxOOG9vMnZJV3l5UmlmMnRIZWdDVmNRUXpyaHVxallJWGFGaUlodThfazJpOExqRGV1NGFYZHFVTmdfUHhkOVZQYndualFIR2loYnZ1S0djdFh2cTdaNWVVTUpEX0lSdFc3VHp0TkJPNkxXdkhyaWFkWUs3cllSTUVtVG5yZDZQVm1zQ3plbXUwNEowblN3YXlWZXZaQWZNR29tNGp3bE5BbzJQVWJ5X9IB0AFBVV95cUxQdlU0S0VHUFV3dVRWaGNjNFFTaHpIZnp5NUx3T2lzTy1yRG9iNTlaczhsV1RmM3lGd3E4a2Nick1iOURpSXg4Y3NlQnNGOE9NUFFXVTRGdG1yM2tVaDJUYThfOVNmaDZjUDY5TFc5TXd5ZDE2dHlsdjJ3V0t0Um9XeXVZY3lDb1pxVVBQZFV2RmZacWpZMkJSb0U5emNDNkNiQThWV0t2SmhUV1Z1SHEtUHZwUG5Oc0JMUGlNLWFGNGlDSHlKVGtKQXNCU3lQUGNa?oc=5",
-      "source": "pelop.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T16:09:16+00:00"
-    },
-    {
-      "title": "PaperCut Warns of AI-Generated Attacks Targeting Internet-Facing NG/MF Servers",
+      "title": "PaperCut Warns of Active Exploitation of Multiple Unpatched Flaws in Internet-Facing NG/MF Servers",
       "link": "https://thehackernews.com/2026/12/papercut-warns-of-ai-generated-attacks.html",
       "source": "The Hacker News",
       "tag": "news",
@@ -65,30 +67,6 @@
       "tag": "security",
       "lang": "el",
       "published": "2026-12-24T15:57:32+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη ΔΙΑΣ: Διέρρευσαν ΑΦΜ, IBAN και προσωπικά στοιχεία πολιτών. Τρεις ημέρες μετά η ενημέρωση",
-      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPWGFSR0RURG5jd09OeU85NXowNTFGWEZhZVREQllCWmRhUDZLX2lFYXpPMXctMmZ0YjdtZFRLaU40dmlMWE50WFFiRkdhYi1sYklkMzRiRy14RnRSdUJ1ck92M1FGLVVjeUVlZV9mTnlPOU9QQVlCb0RRZGFqSVcwdTFlOWZYNXB0amZqQjJReDY4dmJBU2RXdEZkb0dUZnhKb3ltdkJzUDBZTHhHOUh6d0xraHhQUFQxMjNqSXM5b0UwVkluT095Z3FiV1ctak4ybkQtRA?oc=5",
-      "source": "Financialreport.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T15:44:36+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση με χρήση τεχνητής νοημοσύνης - Μικρής έκτασης διαρροή προσωπικών δεδομένων • Κανάλι Ένα 90.4",
-      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPWXkxUVA3THc3R2lCM3kxa19ja3pzYWFVU2dmbUdGdDhaQ1VaWGNsSm5JV1BSM0paRXQwcGVZXzhxSlNVVHNwdl9HRl80Y1NGcVM5UEpWY1ZoRUdPUThDUnhrU3hQNXoxX2l2cklKODlwOFh1UUQ5MGxXRUM0bHk3Zk1CQWQ3TGNkOXNhdERINmdhcHlOXzR5ZWFFbEdVaVBCZDJFRlhLd2RvUU5YaVVIbXpsODd4aEk?oc=5",
-      "source": "Κανάλι Ένα 90,4 FM",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T15:42:01+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση με ΑΙ στη ΔΙΑΣ: Διέρρευσαν προσωπικά δεδομένα, τι συνέβη με τις πληρωμές",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxNTi14ZlkzN1F3MkVfU2xSN3BnYVdRMjhoYVR4UFVtMEJUa0U3VEU2ZHZ6Q20ya1NuNkp2LUEtSmVSSE5CWGVERHVoY0VIMmpPNk1XWHJ3S3pNeVR4V21KWGd4WGRYNHNZT0FrV2htNm1hMzZhVEpIY1phZExJX3lZQWZ1aGo3ekhxZGVwX1pxd1RpclE5WV9CblNEcDZhTU90UU1FVXlPTDhtWU5FY3p2ZHNGQXBWR0dqMG85clFEWVh6TlprRjdqam1La0FMemkt?oc=5",
-      "source": "popaganda",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T15:40:09+00:00"
     },
     {
       "title": "PartyLine: Card-Skimming loaders μολύνoυν 300 σελίδες πληρωμών σε οκτώ χώρες",
@@ -107,68 +85,12 @@
       "published": "2026-12-24T15:20:13+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στη Γαλλία: Έκλεψαν προσωπικά δεδομένα από 156.839 λογαριασμούς δημοσιογράφων",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR2dVaHhTdzlGdzFiLVhBRU54X3FWYnA3cktGU2Z4d0IyRk5NWjRsZVMzS2NJRlpCSHZHaG5xX3pYYXFETTJNb3BnN0xrVzBrYUN1czhTQ2huZHo5RmRRRVFGejl5TFdkZnFONjR4NjBkblR4WWRnNW5WbFRsWFhFYkJVMllQTzBrZFp5SjhleG5hdmt3Yzc2b0hjem5kLXBUVmRtWnB3RE5iRUxnNXFBZGx5MWdhaDl2bkhQdU1xQ1IwTEJGdndRbWp0S2c4ZDdtazFsS3Bfaw?oc=5",
-      "source": "Newsbeast",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T15:17:00+00:00"
-    },
-    {
-      "title": "Δημήτρης Παπαστεργίου: Χριστουγεννιάτικες ευχές με... «κυβερνοεπίθεση» από καλικάντζαρους σε ταξί",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxNRmlXRU9tUkFSbkVlTXBtamN5SWNMaUpvS1Mzc2MxSXQ0ejJpWTZjY29BdUZGZ0dBV1Jrd2Z1RzNDTFczb2dUM0VlWHQ4R0o1QnpnOE1JTEpSQ2RFZnE2N09tWjl4dlJ6SjZrNXJYZHZHd0Z3dVJsZ19Gd29rZFljdkoxYVlnRWlNa05YNDVTYl9PckF1TGs2NHdxQmFyMFZFNHRzQkw4dFdBMk1rS3gwOXdDb1gyMTQyN2JMZ3FqTF9vaUduSXIyNHp4M05zd1nSAdQBQVVfeXFMUFRRcjlrM3dVU1kxN01qczRONi1CUDBHTUFpOTVhVklVRnFsWDVJYUFZU3lTV3hhWEc2M1ZEakEtV1pkanVVNXpLWm9tbTVCMm1HUHU1WnIzc2g1cXE5QzdFRUtvU0E3cktnWUFwVHlHS2NyVGpxLWpGZUhCOGwxTEpYTGlIMGZPYW9ZU0loV1RFLXdGN0xpXzhMTEdIUmVwNVVuNVEtT0NRbzQ1SFNnaEVIWDBodExwUElKblpvODBuaHNEYWEyUGM1ajBMUUppX1ZlOTE?oc=5",
-      "source": "ENIKOS",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T15:15:06+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο διατραπεζικό σύστημα ΔΙΑΣ με χρήση ΑΙ – Δεν επηρεάστηκαν οι πληρωμές",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxOa1ZaRjZCZlJnSHVBSkRFYWZncU16VW04Q2JvOFItc2Z6LXFlSWdtdjR2SmlVWUdHaTNjbTJWbklBRkhqNGhsNW5POTVNWU1TLTc5am9KTFA4LVFWMTNDZzFtR3hESDZZSUdLbWhSWUFkQ180SHMxMWNJZ2JhMWplMTFhQmh5UWtiTFp2NjA1cDh1ejZwZEdIZmY0ZlJEZDdCanYycjZLclRWdzBqYXlYNHlJYzBPb0t5Y3U2bW13?oc=5",
-      "source": "MEGA TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T15:11:52+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο διατραπεζικό σύστημα ΔΙΑΣ: Στο στόχαστρο ΑΦΜ, IBAN και τηλέφωνα – Η ανακοίνωση της",
-      "link": "https://news.google.com/rss/articles/CBMiiAFBVV95cUxNVUZsVDBhV05HNnJKRFJna2J4UjBLVlR0MkZZWW1UejlLeFl4S2hDT20zbnFJbm9fcmRxbWZkQjctQkkzU2JRMUtfaFRxQS1pNE45ZHNZZDlPTmRpUTk1SDFFUG04QmE2VHU4TVgzVWxYQk5lMkU0WlFvSWUtR2ZnY2ZTSDZZUVFq0gGOAUFVX3lxTE5BNDFSdTVjZno5UzdObXpDc2dUS1JzREFPc1kyQ2lQci00LVU3bXNXd1BsRlFoc2M0S0FWUVo4cndPcUd3MXBXRTQ2TGk0TTYxNGpjOGFVQkhlX1Y3NHdKRmcyR2FxYmkzeWFTOHhGUF9YTkJOb2JhQjJqQjUtTW1ZSXZac2VCdkRpZ0pVNmc?oc=5",
-      "source": "enikonomia.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T15:00:24+00:00"
-    },
-    {
       "title": "KFC Ιαπωνίας: Κυβερνοεπίθεση εκθέτει προσωπικά δεδομένα πελατών",
       "link": "https://www.secnews.gr/761886/kfc-japan-data-breach-17-million-customers/",
       "source": "SecNews",
       "tag": "security",
       "lang": "el",
       "published": "2026-12-24T14:55:00+00:00"
-    },
-    {
-      "title": "Ελλάδα: Κυβερνοεπίθεση με AI στο διατραπεζικό σύστημα ΔΙΑΣ - Μικρής έκτασης διαρροή προσωπικών δεδομένων",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOV0xiN2JjTTlocmhiS0tLeVlMMzNmVXQtMHI4NkZNN2dVelRndW5fdDllUkE0SnNvcFpXa0VOMzVIZkFQRzZGR3pIbGxVSkxBRmxUYUZHWEF4ZjZVUFFLaGNTWUduVlZCcGVBcVRLWkUxTG5YTXVIVFMwZWNEQWM0UndybkNDZ0pjdmJRZTF2dzBycFhRNXQ4Q0pNUlVxOHJNVzBzbEduRjhadjIyTnpmY21lN0M4UXN3WnlxYlhMRUk?oc=5",
-      "source": "Pieria24",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:40:57+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση με χρήση τεχνητής νοημοσύνης δέχτηκε το σύστημα διατραπεζικών συναλλαγών ΔΙΑΣ – Δεν επηρεάστηκαν υπηρεσίες πληρωμών",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNWFFDQVp6aldVUDlXNmp6UU9jaS03blA4dFplQUhjQ1JrUFpBTWlnVnFBdE81VGxBSGZwQkxVQ1Rrd3gwZzlGdTAxeGY5NFBWNXItR0wxb2xrRmJmeTEtLWRaenBVUjBBRlRQWU5KaVZwdXk4R0FTcjMtdVp2T1kzWjhiOTExRjgyNjBMb3NZVF9YYWx6OFlXdzNBTHIxWXU0S0hvc2hSTllLbVNQRWg1LTdNTldKSFkzenNTS1hQZHFUUC1GSUl3V1VZZmpBM2sxVzVLQjUyRFlONW9qZUgyOE5rdnpNalpjbnZxZ3g2dDg4dGlxa1NzMW9SbmxUUdIBgwJBVV95cUxOS05KejJQelRhdHVCVWVSQVhQTE93b2pZQmxTYlBHZ0lmeDhMUlRSNUxTd2IyZnNITnBrMWtzQlNlRkZLQ2Z6X3NGUUxKNWpwLWVHM0poa0daeEYtdkVNU3UyRU4xMWhHQnZ4Q3VncU1CamxSRGdWTnBDV3hhUDJMUWI0aVZaYTVnZlp4d2dWazZzQ3VZWUhCLTFWdmxYTFpYWnhJYnViSnAza3NySjhxaDhDbDJvajZJU2Zoc2NpRVBsSlZneURHTmI4VDI5Yk5iUWRPekZINkdEZUhoZjZ2SndqV1ZWR2ZaMWJNSDBrVmY0UmFscjg3dXNBYUdVc1FWeUQw?oc=5",
-      "source": "ertnews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:38:44+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην ΔΙΑΣ: Σε συναγερμό οι τραπεζίτες, κανονικά οι συναλλαγές",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNb1VPMWcwMTZVaGo4alIxR21HNVdPRDBTMzBnNHE0OXhMeU5EdmctSGhCQ3huTUxpYjA0VTVuWjRLdEF3YnhmWlkzVndQUlhSdGZqTUl0WlNSUWdEcnVkakJIdWZrb0J4M0JURmVQakhiS1pGWm1DYWE2TlFBVFdiNjVVcFk0czZ0N2RDRGNFSUpYNGxrVzBaa01zMnBfY2ZkRFN6b0R1eEQ0Zw?oc=5",
-      "source": "mononews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:37:56+00:00"
     },
     {
       "title": "CheckerCCV: Διαρροή 7,7 εκατ. καρτών πληρωμών από εγκληματική πλατφόρμα",
@@ -187,38 +109,6 @@
       "published": "2026-12-24T14:30:00+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στο σύστημα ΔΙΑΣ: Τι φέρονται να αναζητούσαν οι χάκερ",
-      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQRmozMF8tZjdlZEZPNEF3RmkwaGtrWjR0Vkl4eV9ycnNvRXo3S0kybDVuazZDYUxta2lpLWZDdW9IMlRQdURYRklVMTYtallieEJqVTNKRWIza2lud2EzUDRJYWZObFNrd0ZFcXdFb2xhU3lSVkk3N0pYN2lndExRNnJpQWlBU3JkbjNDeWMzdzJnOUk?oc=5",
-      "source": "CRETA24",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:26:15+00:00"
-    },
-    {
-      "title": "Σουηδία: Κυβερνοεπίθεση DDoS «πάγωσε» ψηφιακές υπηρεσίες και συναλλαγές - Στο στόχαστρο η BankID | Το Κουτί",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxQMmhTT0VqUXVOeG5aSUxkZnFidThsOU5jNkpheWV0M0xIOHJRWVFGTllyM05NcGVjT1BzeXpFT0hEVDlUT1VHeERsTEx4d2w5amdSZllCSTJ5LU1RQndLWENsUW9tNUhNU3dLZDRIT2UtbFRydkxLajFfemhqQjJmVF9lWERJVkRPUkJBa05FV0lDR0ZIUVltRFhVSGlqTXl4Qy0yS0RQWVNDRTBCLUIycFBSOVZ3MktwT0ROb3pDVlFHOEVaNmx6WXZDLWHSAdIBQVVfeXFMTnlQdmZRd2UtbWxvR0VqcFFPNjdSdkthS2duQnN4SnhVRUVjQ2QyUXFadjl6VHZCS1VYY2R1RXU0bmdJb0ZLd2F1d3lQNEhiRVZMbThDOUdUanZaWk5LdXhkZndOX2xsNl9WcUI1N1dHT1VIRFV6cDFnckc1Y3NVZnJxWlFZQzE2UjhpU2NwdU5IdmdCV1poMEdNTEN6Y2VsdmxfYzU2Z29IOUx3ZnZHR0szbTRLdnJVNXBjZmh6eUs2a0drODgtVWo4TFh2MzJ5VHln?oc=5",
-      "source": "Το Κουτί της Πανδώρας",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:23:19+00:00"
-    },
-    {
-      "title": "Ελλάδα: Κυβερνοεπίθεση με χρήση τεχνητής νοημοσύνης στο σύστημα ΔΙΑΣ",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxNbDV4ZXVsSnN2NDRlWk81cm9XaFlERUZydW82TDVTb3FzMVA2ZXlucUJTY1RENVdTTHZ6SzZoeWdzaThDR3J5TUZJbWxOOTd2R2oyb1BhemdrVVFOVERTRTE1SG5pTXJKM1dOSWxKb1Y2WkVkMEViamdPdkVpOFFSdjVIUTBQd1NXWGZ2LWJ3MDhkUEx1a0ZyM0dHMjcxbEtHRnJzMmJR?oc=5",
-      "source": "Euronews.com",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:22:21+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση με AI στη ΔΙΑΣ από 123 χώρες: Μικρής έκτασης διαρροή σε ονόματα, τηλέφωνα, ΑΦΜ και IBAN – Τι απαντά για τα χρήματα των πολιτών",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxORG93TE5rcjhlbFd2bi0tWl96QUNFa1hxelJObk9LSGM2Z2J5WTJpNzg4QlN4M3pWR0xfR1JUVzQ0eFllNEpnd2RtVk9JbzZhMEQyUC10YWtMVVN6bWdPNVk2cTNObEpVWGFhSF9SNVh3cmFTNGZEdF9lSTdLNkpIVWhkd19ZT1F6UDJGMDlXLW95Sl9xdDlvRXQ5SjhUelZBdFBLb3d6TGJwSnhVNlN4OVA3X3Z4eGMwNEx6dFJBOUItUQ?oc=5",
-      "source": "Thriassio.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:10:27+00:00"
-    },
-    {
       "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
       "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
       "source": "The Hacker News",
@@ -227,36 +117,12 @@
       "published": "2026-12-24T14:09:37+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στο σύστημα ΔΙΑΣ – Διέρρευσαν προσωπικά δεδομένα",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQMXhsUm9lMDFlSzd5TXJOTTYxck9HcmluWGVXVXFRSU1MVDM4WTg3TUgxZ1lpQXVSWWhUeEpLbGI5RTlnYmdWdm5EakxkYXQzNFg0by1hLUtCal96UjBvOXV0cWlnRFp1b291Z2g1NEhPZ2dYazBJMlM0djkwMUFFNjJpOUdqeEx1azRfWmEtWEZtVnBXdFFtaWc3dGtDZm1mV1HSAacBQVVfeXFMTkVrcnBHc1Bta0dkM3FoNHdyMUxyVmZ0dERCU2d3cVJ3RjNyNnVNbHI1RzNEaTMta3RpRlpwX08wT3RSR3g5Vm9HOGdPb1FyV09fc0xJM00xbW90WjlIZEF3ckxCdDF0S0dtVDBOX0N0WUZ3eC1SeTdJRUh0eGxtVy1ncDFpQ1FxU0ZSeW9GQnQtYlFKUFNkN0tfbEs2dzBrNno2NjZ5b3M?oc=5",
-      "source": "In.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:08:02+00:00"
-    },
-    {
       "title": "ThreatsDay: Signal Tip Line Hijack, Malicious AI Model Repo, 83-Country Botnet and 17 More Stories",
       "link": "https://thehackernews.com/2026/12/threatsday-signal-tip-line-hijack.html",
       "source": "The Hacker News",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-24T14:06:20+00:00"
-    },
-    {
-      "title": "Διαρροή από IBAN μέχρι ΑΦΜ: Στο στόχαστρο τα προσωπικά δεδομένα μετά την κυβερνοεπίθεση στη ΔΙΑΣ – Πώς μπορεί να αξιοποιηθούν, τι να προσέξουν οι καταθέτες",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPTmpPR2FOR2NVRWUtdFdibkEzcHp6M3dmbzFjdWUycGVIcE9XVTF1UTEzWmoyaXpnNzJFeFNHY1hhdTJyVldYLS05Z0ZmdGtxWFRjSzBfcTRMdU1NSklIbnkwU1c4N1FscDY4MG1pRDg0aUVPb044YUJQVWxPRFFfMXcxcl9DTVZ3UnBqTEVqU0VHSFNZLVlBdXFJMEZUdHhneVlkYzJCODNTNE5CNzA0ZFY0ZVVycHNVcFptdnRYWnU0cmFyMkhfMF9RSXVrZlFMc2ZfbVlQbUZ0Q2VzQnRKdHRPWXlJRmJ3dDNYUVp4QllYV1ktZmNzMUdmZGJuRXFCYTd4YU9BcFlCdmtLcDcxR1AtMHMwRkV3?oc=5",
-      "source": "topontiki.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:05:37+00:00"
-    },
-    {
-      "title": "Γαλλία: Κυβερνοεπίθεση σε 157.000 λογαριασμούς δημοσιογράφων - Σοβαρή διαρροή ευαίσθητων πληροφοριών - Παρέμβαση των Δημοσιογράφων Χωρίς Σύνορα - HuffPost - Ειδήσεις και Απόψεις από την Ελλάδα και τον Κόσμο",
-      "link": "https://news.google.com/rss/articles/CBMijgJBVV95cUxPS2VFTWRKZzFvOHNuNG5uSkVvX3JGemVIajlJbkZZSGotd1RGX1VuT1B6dDVhZ2RzdGRiUXVud2xla2wzQjFQa1JuQVNUUHJJOVp2NDZBWmltWk5IWnVDTHo0M0xLNFo2RHY1NXlfdzZoZkt0RzREUVV1ZVViOFMzUmotSGk2a3lHWmtUbGdWb001eUdQV1dsS1BQaXN4MVNQT192YlJEMGJyNm01dlc0Y0RWR3BmQTVaUnRRaDFLWDJmLTljLWcxY2ZFSlJNT20wQUM2VDJZOW1nTW9SM0N5d3BZX1hxQjdpczJtLVNWTU9mSFRVRUZJVHhGcjRGa3Q0ek1Fb3ozMU9Kb1Q0dFE?oc=5",
-      "source": "HuffPost Greece",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T14:02:47+00:00"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
@@ -275,38 +141,6 @@
       "published": "2026-12-24T14:00:33+00:00"
     },
     {
-      "title": "Συστήματα ΔΙΑΣ – Αντιμετωπίστηκε η κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMiigFBVV95cUxQOEl4cDJIOFZDSExvdUNuNmMydXU3RWlNTDBaR1QteGNGYWpVcFdWaDQ3aEY1MjRZT0hSYk5YQkc2ZGdtb0pmbmYxRUQ3NWlxc2dDNEJVdkNuakd2bWdvYUVyVFR1enZRMkNQTEE4YUxzMjJBRTlob0w5Yzc2REhmV283U0syN3ZOR1E?oc=5",
-      "source": "Alpha TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T13:52:00+00:00"
-    },
-    {
-      "title": "ΔΙΑΣ: Κυβερνοεπίθεση με εργαλεία τεχνητής νοημοσύνης - Τα δεδομένα που διέρρευσαν",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQYWh5ZXNDaWFoTlpyUHZ3SjE0eS1pZ0tlcGNfVC1nV25MRzdPcXJFSVU4NXJqdF96Zng0bjgzS0VpNHNSNnVqaGI0aGFTaDNycVVzcEp3MWpGYWJacGgyVXl0dzJoM2ZQWmJkT2dmRW5HOEROZnRtNWEwXzItMG5nNXdfWFp6am12dWhwaWlWSjB5VVpiZDN4bkNuUjVJLUw1YTRHd2FROGRQekxwTTBEYUtmWU1jV3hDQV80?oc=5",
-      "source": "Reporter.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T13:41:48+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο σύστημα ΔΙΑΣ: Εντοπίστηκε διαρροή προσωπικών δεδομένων – Δεν επηρεάστηκαν οι πληρωμές",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxOSk5MQVkweHA4dG5hb0hONC1SbWVSOTZnNzFlMTUzWTRDY01ZQ2lEV1l1bDA1MXppRFJzNkhBcGlTSjhQcjhiX3hYQ01IanZLRnpCSE5JRWY3SG5CMFh3TG1vVXdLVy10MHlNcm9aNm1JNjdMOVZVaWNnX3RsYTRxYVZ5MmRHZjMwNG9ULXVzQldkeW9mRjZvRHNYMlY4NlRXY2VjUWZ3TVliSV9XQ0FsT0Qtd2xnYUQzc1lfN2N6a0prdXpiOVFZWFd3?oc=5",
-      "source": "Ημεροδρόμος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T13:38:52+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη ΔΙΑΣ με μικρής έκτασης διαρροή προσωπικών δεδομένων",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxNVzdOTnVEWlhveUNmNDdndEVnRjhDbFFEanZkdGxPVHhDWUVMaUdmLTRTQlBlRmVfd2F2b2NZNlFCaDVQSVBkTEpwOUN1QmtZT1Jvc3VVOThwZFlyZzJWYjVROXpReUdZb1JZbnNyOWVKOXFkeWllT1RoVFM4VHJkWFRVQlozd3YyUkZOTGxYbTI3TzkxX0FKQmk3aWM0Q05kTk5PNjVjLVRhNkk1TjhOM2YzYTFTZFlTWnRoczdMdWFGSjQtYXVXbkhfSHg1NW5WZ3AyX1FPLUFTM2lNaXp3MWMxT3NGbkY1QlVsN3lzTXBhVnZjVFBkeFJLVHI4UHlCbGdQc1JPNjl3VUJCNWxDLWNVV29kOVNsRWtrdjVZa0IyMThaSGg0RDgxVTBFbUxkU0d6Ukp5enZzOWU3Q2ZXWGsyVnhDU1Q5NGt5ZldNU1lKRzdt?oc=5",
-      "source": "Europolitis.eu",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-24T13:36:14+00:00"
-    },
-    {
       "title": "PaperCut NG, MF servers targeted in AI-assisted zero-day attacks",
       "link": "https://www.bleepingcomputer.com/news/security/papercut-ng-mf-servers-targeted-in-ai-assisted-zero-day-attacks/",
       "source": "BleepingComputer",
@@ -323,14 +157,6 @@
       "published": "2026-12-24T12:23:00+00:00"
     },
     {
-      "title": "Hugging Face: 40+ repos για επιθέσεις σε AI υποδομές",
-      "link": "https://www.secnews.gr/761776/hugging-face-kakovoula-repositories-ai/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-24T11:49:00+00:00"
-    },
-    {
       "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
       "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
       "source": "BleepingComputer",
@@ -339,28 +165,12 @@
       "published": "2026-12-24T10:50:25+00:00"
     },
     {
-      "title": "CVE-2026-126983: Κρίσιμη ευπάθεια SMB signing στα Windows",
-      "link": "https://www.secnews.gr/761726/cve-2026-126983-smb-signing-windows/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-24T10:04:10+00:00"
-    },
-    {
       "title": "MongoDB warns of critical flaw enabling admin password resets",
       "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-24T09:49:51+00:00"
-    },
-    {
-      "title": "Quantum CatDV – Six Apart Movable Type: Ευπάθειες στον CISA KEV",
-      "link": "https://www.secnews.gr/761714/quantum-catdv-zero-day-admin-logariasmos/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-24T09:34:31+00:00"
     },
     {
       "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
@@ -489,14 +299,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-23T15:00:10+00:00"
-    },
-    {
-      "title": "Game marketplace itch.io discloses data breach affecting early users",
-      "link": "https://www.bleepingcomputer.com/news/security/game-marketplace-itchio-discloses-data-breach-affecting-early-users/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-23T13:54:39+00:00"
     },
     {
       "title": "CISA Adds Four Known Exploited Vulnerabilities to Catalog",
