@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T03:20:47+00:00",
+  "updated": "2026-12-24T11:34:27+00:00",
   "failed_sources": [],
   "items": [
     {
@@ -9,6 +9,230 @@
       "tag": "news",
       "lang": "en",
       "published": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη Γαλλία: Έκλεψαν προσωπικά δεδομένα από 156.839 λογαριασμούς δημοσιογράφων",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQR2dVaHhTdzlGdzFiLVhBRU54X3FWYnA3cktGU2Z4d0IyRk5NWjRsZVMzS2NJRlpCSHZHaG5xX3pYYXFETTJNb3BnN0xrVzBrYUN1czhTQ2huZHo5RmRRRVFGejl5TFdkZnFONjR4NjBkblR4WWRnNW5WbFRsWFhFYkJVMllQTzBrZFp5SjhleG5hdmt3Yzc2b0hjem5kLXBUVmRtWnB3RE5iRUxnNXFBZGx5MWdhaDl2bkhQdU1xQ1IwTEJGdndRbWp0S2c4ZDdtazFsS3Bfaw?oc=5",
+      "source": "Newsbeast",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T11:25:00+00:00"
+    },
+    {
+      "title": "Σιγκαπούρη: Κυβερνοεπίθεση σε όμιλο δημόσιας υγείας - Ενδέχεται να έχουν εκτεθεί προσωπικά δεδομένα 1,1 εκατ. πολιτών",
+      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxNSjJ1Zm8tMUs1UzNaTENzMFNnRXVTZmtGZnFpTDc2c2Yxamc4RWplSG85X2Z4eDE0cHNEMHQ4NzdxOVlyRWxjZVFTbXhDTnc5SHRVQ0VtZXZDZmxEanRhX1IwekhldjlKSmRzYVpXQ3hhMl93VEItNUduNEQ3Qms1eERweW41ZjhnaDlxZ1FveVhTUWtTVlZ3Tmhielloc1FvbHpmc29xajZlVzhTMENWaUJIWWR0MnZlT29HMDBETzFGamZTNUVFTFBQY215WDJ0WDhoNUd6cTFSOFJ5T0JWSXdhSF9wUHl5d2NyVk5WOEc?oc=5",
+      "source": "Dnews",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T11:09:42+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στα πληροφοριακά συστήματα της ΔΙΑΣ - Ενεργοποιήθηκαν άμεσα μέτρα προστασίας",
+      "link": "https://news.google.com/rss/articles/CBMi5wFBVV95cUxPc09BMWFIOXB2cWtDckpYa2NLZGJkWEx2aXdSaXJCSlRqX01oMkVtNUozazUzcmdLbXhKck9HZ1IyaTNFWW44R05sNVRpbHlXOHctM2ZJaGw5ME9saTVSSHl1YmQ2WGtVREwzeWxLU2ZsOTBKU3ptNW0ycUMxV2V3aWdEY2F3U01oV2RwYWliSU9ySjE1bUF5VmJtNEI0R05IQXU4a3RyLWMwaFFiZ01CdGRZd2tGamZRVUpzN0kzaWVJcDNBeW53clJ5djh0bHJsZzVNNEFfRDNOcWcwZWM0amlmbVFtTk0?oc=5",
+      "source": "worldenergynews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T11:05:22+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στα συστήματα της ΔΙΑΣ – Τι ισχύει για τις διατραπεζικές συναλλαγές",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNU21uWkNqSzVLRms5bmd2UGpXMEhDRlA0cFRLME9WN2pfdlN5cDR1RlJCRGNvN1JFc2dtTEh2TjFFU0kxc3c2UDRXZU93R1VzQXE1LVZzZjNXdW0yckpTQnV4VloyVXprNWtkTWx1Vkx4eENFT29kVldyMVRUWG1RWXl3YlFaRE1GRFE0dklhVmNmUGpQb1ZzYVBteWN4VXFWX1BKU3JHeFg2SWJ2eDFxR3RwQU5YX2FoaldEaQ?oc=5",
+      "source": "Fortunegreece.com",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T11:00:30+00:00"
+    },
+    {
+      "title": "Αποκλειστικό: Κυβερνοεπίθεση στο διατραπεζικό σύστημα ΔΙΑΣ – Δήλωση της CEO Σταυρούλας Καμπουρίδου στο mononews.gr",
+      "link": "https://news.google.com/rss/articles/CBMikwFBVV95cUxQUldVblhHSk9pUTNtNDRBR0Nfcmk4S1B2TW13YkZXYTZqbG5JNmlZcnNKUDNEVDlMTUl3SS1ES3diUDRiMlFiZEo0MFRrM1M3TGRKZVR1bDdKZjVLSjRQeUhuZUczNTdic1J3VFBRVWxZelV3ZGw2TS1RWlYydUZ3RDlwaU54Ym1mcHVDR2p3MF9zN2s?oc=5",
+      "source": "mononews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:59:30+00:00"
+    },
+    {
+      "title": "Γαλλία: Κυβερνοεπίθεση διέρρευσε προσωπικά δεδομένα σχεδόν 157.000 δημοσιογράφων",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxNcVdueHdhRnlRS1FaSWE4a1NRbjNnRjJwNFg5dF9IVDRVWmw1YV83Ui04UHo0RVB0cUR5MzNoYXUydlFWbEtSc2FvTjZSQXRlOWxDc1pIZjNpbnI2c1VucVZPekU4MWI0Y3pzc1VBOHdfXzhVcmhKUmZ4QU5nS09rR1lxS2pUX1pPa0hWMUEyaENaQnNlQ1c5d21mOXA4dXlzcUVweQ?oc=5",
+      "source": "Pieria24",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:56:06+00:00"
+    },
+    {
+      "title": "«Κυβερνοεπίθεση» στον «Σκλαβενίτη»: Διαρροή προσωπικών δεδομένων 700 εργαζομένων - Παρέμβαση της ΔΑΣ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxNcmhlTGU1Yl9ZWjFPYVFGUTl3ZGxMNXh4Yk5SNkx6bU9EbVhFa3ljWW9BeGFhUHpiWC1BSk9RWEtoLTR2Um91OFZYWkNqVnJXcE5tRVMxcDhZcU44SnJZR19YZW1DZmVCTVNndFpKYzZEYzJFZ2xvQzhqd2J1ME9DbE02MGY0VmdrSVFaTFJJSG93d3ZGb2t3OGhYNmZUamsyU1VPaGNLd0xpNnBNazk1WA?oc=5",
+      "source": "902",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:54:07+00:00"
+    },
+    {
+      "title": "Microsoft shares mitigations for unpatched Windows SMB flaw",
+      "link": "https://www.bleepingcomputer.com/news/security/microsoft-shares-mitigations-for-unpatched-windows-smb-flaw/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-24T10:50:25+00:00"
+    },
+    {
+      "title": "Έκτακτο: Κυβερνοεπίθεση στη ΔΙΑΣ – Τι συνέβη στα συστήματα",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxPazZzQ1JZSEI5Y1V3UERleF94NHdGWWpxMmNSMm9sRGhOaXlpcEh6dnBxcUk4TnhwOE9zY2xzMHRSS3RBN2pxVmtldXRSY1A4X09aVVllY0RaZktrZW16d2N3Mmx4SV9KSk1fb3RTTFRMX0tnWlBvZ0ZEaVBtT0Z2T1J3ZFFVWF9DWVdlMlg2UldlQQ?oc=5",
+      "source": "mononews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:44:31+00:00"
+    },
+    {
+      "title": "«Αδερφέ έχω δεχθεί κυβερνοεπίθεση στο ταξί»: Το χιουμοριστικό βίντεο του Παπαστεργίου για τα Χριστούγεννα",
+      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxQZFhta3JIcXFRQnRfRzFWcjlwTHpvWTNSN3oyQmowN1duRk9pNlBBdmdiNWNfaDRDajlPRTA2a0JQV3lKRk5GTGxZcm9INlR6VnJfcDM5WG5FUEJCaUNlckUzeUN6QTF5d3c1NFJITE5Bd2F2b1ZFU0tPRnVHZzhMUUZYOWJYWmhkZFBQTk1yZzY4anZiRldncXBJOERBZTd6ek1RajBFWTlTX1JlRndramQzdUl2SmxnMTIwU2JYSWx5WkFINjJCTDVjZ1k5Qi00R3Bv?oc=5",
+      "source": "Flash.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:37:28+00:00"
+    },
+    {
+      "title": "Γαλλία: Σύλληψη 19χρονου για κυβερνοεπίθεση στην Ένωση Δημοσιογράφων και διαρροή δεδομένων",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPZlV3UnJXazdONFVLaXRPTnZUVTlZTkhDb0Uyb3dLc3pDbzFuVExkZEpRakhLb1VwQ041Q3lHekVKbWJJUDM0eXE4ZTduYnc4dUVZTzlpX0ROYTFfWDQ3dGdwRnJLd2NtYXl1WmZKMEExdXplNU9PRVBWNm9iNTI2d1JkdklQRF9wWEpjbnRsYWNvZ3Azem52OGxfcWpXR09PbUFuaW1IOXNXWFcwb0JuSHFBRVRLUFVIV2JLaU9NbERBLVU?oc=5",
+      "source": "Euronews.com",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:31:12+00:00"
+    },
+    {
+      "title": "Αποκλειστικό: Κυβερνοεπίθεση στη ΔΙΑΣ – Τι συνέβη στα συστήματα",
+      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxOZzRDSTFPaHpJXzJrMmRxN3h4SEd2S3ozR2pmRzJHSW1YNDRUR1o2d0pHd2laRDBzM2VFdXl1MENGWHIwcXpmdEd3akR1V1VTV3NRUUZKS1VnVGJLVTdIdlc1Q1BDS0JTV3A2T2RfZngxUEctbkJvX3dFXzBrakxMYmJTbGw0T3pUQ29hWE9DTHI5bHZCR2R4RjVXcw?oc=5",
+      "source": "Alpha TV",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:28:00+00:00"
+    },
+    {
+      "title": "Γαλλία: Κυβερνοεπίθεση στο υπουργείο Εσωτερικών – Χάκερ απέκτησαν πρόσβαση σε υπηρεσιακά emails",
+      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxPN3M4cUZwdWlYdnNoTWt4S3RaOXdwLWw2cWxTUVRYRURFZ1BWZE5TaExRclpIYXY3SlYwOEZzcmw0bDk5ZWk0dG5weWF2YklFY29ob3VRVnNFbkFTcTJGTHdRbUFIbGFOdmJzYk5vaHFkWXhfR0ltbXRsNlJocWhwMElhZ2p1N04tQWFVRlg4aHdhR1BRblB6N0ZSbWRfbWR2TWwyZVVvbWRvUk9Hb2dBS0Q1RVJNcUotQ19meTZOSTdvRGVx?oc=5",
+      "source": "mononews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:19:42+00:00"
+    },
+    {
+      "title": "ΔΙΑΣ: Αντιμετωπίστηκε κυβερνοεπίθεση",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxPS01Wc2NRaHljMy1sVEl5WlByQUFlMDdYTU1DTFJtRE81STB0VDBoX3JueWJrZEdSdDFlUjhJV3pDQmx5UHNXY0pxbFkxQnZYc3NSVW40WkJkUFZnRkhQRENVVjVYY1ZiZXVOTXBpb0tGOVp3RmFWdFJ1QWkzcUJaRnRB?oc=5",
+      "source": "HuffPost Greece",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:16:58+00:00"
+    },
+    {
+      "title": "Ο Δημήτρης Παπαστεργίου, το χριστουγεννιάτικο ταξί και η «κυβερνοεπίθεση» των καλικάντζαρων",
+      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNV2phN0NDOHk3QmpxdWVqQVlFVGtjTmljZVBwbnJTSTFqMzM5d2lrUHZuMEJTR0pSQ2VuX3V4R2FfbXBTbTlIcEg1TlNvLTZBclN3eXRDQkZPWmZjMEJ5UXBKQWhsaTNhUzYtVHJ4VjNhS19DYzRoQ2J5NDNlRkIxNFlFYnlfOWRYQ01ab3phNXpLZXBXbDhFVTNEV1NvQ3hCVHcwMmc0ZkZ0MXZvQ1hjcDEyZDJoYUVYb1czWU5sNG1yNU5GY3NR0gHMAUFVX3lxTE1BSmFBMU1MamY3SGpUVVlkakxwREtTMHNpX2lMT284eVZtUjV3RWxNTDJFR0kzanJSQVFxRC1BVDREdlV1QnhyNjVDYnJFSTNRVjQ2dk1oYlRMRG1GNDdBRjNzVGhtNzMyVnkyVjN6SENxT3VrdlBIYnBVYm5aa0xheGdjRkQ3YVFmNGRBT2piMF9uanVtUnFOMGo0d2NnNGlocDFsN2ZHZ2pZZU9MaWdvOWtyX0I4dWpDLUhBWTJBSTJTenFUQjdyTV9Rcg?oc=5",
+      "source": "NewsIT",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T10:06:34+00:00"
+    },
+    {
+      "title": "CVE-2026-126983: Κρίσιμη ευπάθεια SMB signing στα Windows",
+      "link": "https://www.secnews.gr/761726/cve-2026-126983-smb-signing-windows/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-24T10:04:10+00:00"
+    },
+    {
+      "title": "MongoDB warns of critical flaw enabling admin password resets",
+      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-24T09:49:51+00:00"
+    },
+    {
+      "title": "ΕΑΣ: Σχέδιο €3 εκατ. για νέο data center και κυβερνοασφάλεια",
+      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPZXNlWVlsXzR2cGtZeldMSUFyeXFlN2l1OFMtUWkxcVVmNTh0RENlZGZhUGNqT0w1Y3U5YjdncV9pQmh1VTZTN1J4d25waWtOZmp6dHZLUzNQd1h3WUFYckoxdVdnUWtGRzJ5TG5wRkRtekxzczIwd0xzNk5vN2ROZkhYS0Y2UnFFQ21HbFUxbVI?oc=5",
+      "source": "Crisis Monitor",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T09:34:44+00:00"
+    },
+    {
+      "title": "Quantum CatDV – Six Apart Movable Type: Ευπάθειες στον CISA KEV",
+      "link": "https://www.secnews.gr/761714/quantum-catdv-zero-day-admin-logariasmos/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-24T09:34:31+00:00"
+    },
+    {
+      "title": "Researchers Uncover 40+ Hugging Face Repositories Used to Test Attacks on AI Infrastructure",
+      "link": "https://thehackernews.com/2026/12/researchers-uncover-40-hugging-face.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-24T09:24:19+00:00"
+    },
+    {
+      "title": "Attackers Exploit 3 Critical Trellix HX Flaws, Including a CVSS 10.0 Command Execution Flaw",
+      "link": "https://thehackernews.com/2026/12/attackers-exploit-3-critical-trellix-hx.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-24T09:24:16+00:00"
+    },
+    {
+      "title": "Grafana: Κρίσιμη ευπάθεια επιτρέπει επιθέσεις μέσω λογαριασμών Viewer",
+      "link": "https://www.secnews.gr/761723/grafana-diorthonei-sql-expressions/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-24T08:59:04+00:00"
+    },
+    {
+      "title": "Anthropic OSS Scanner: 21.000 διορθώσεις σε open source έργα",
+      "link": "https://www.secnews.gr/761717/anthropic-oss-scanner-open-source-fixes/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-24T08:27:38+00:00"
+    },
+    {
+      "title": "Η Microsoft αποκαλύπτει το κόστος των επιθέσεων με πράκτορες και τις επιχειρησιακές αστοχίες",
+      "link": "https://news.google.com/rss/articles/CBMikgFBVV95cUxQcENRazhqaWRnX2d1cXRhTUtQdjFDZWJSZHRZOFYwTFBsQ0huSE02SE5wc0NmbWZ1OTlyNFVBY2VVMHFZSGdTVzRpdWdBVnBSeEF5NS02WDlLUmp2N1hzVmF6ZGhaRTJzR0hVNm1rVUc3MGVzaE95WXdpVEdHUjFSUGJ5RS02QTVDeFFrZklFbDl6QQ?oc=5",
+      "source": "Unite.AI",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T07:43:04+00:00"
+    },
+    {
+      "title": "Microsoft Warns of Unpatched SMB Flaw That Defeats Signing in Windows 11 and Windows Server",
+      "link": "https://thehackernews.com/2026/12/microsoft-warns-of-unpatched-smb-flaw.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-24T06:32:03+00:00"
+    },
+    {
+      "title": "Hackers Exploit Two Quantum CatDV Zero-Days to Create Admin Accounts and Write Files",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-two-quantum-catdv-zero.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-24T05:48:28+00:00"
+    },
+    {
+      "title": "Marks & Spencer: Η κυβερνοεπίθεση «πλήγωσε» και την Ελλάδα- Η επιστροφή στις ζημιές και η αναζήτηση συνεργάτη για την επόμενη ημέρα",
+      "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxONkpHaEtpQlpWc2x1WUhyTWUxWWczVkV2WTljMTBVZkN0Vm54WWdfNVJZUk5xUEFwYVBWTTNfM1ZyNVNZSUZKeVN3YWg3eGU4TXhDSDBiQUk5ZGRieFRVSkMwbTZpUTBzZElTSDRYaGduUEhjWTloY21aWWRTTmpZdktzUmNyOWI5OFhJRXNzMi1TdzhnY0Z6aDVFYkVQcFFCWkFzenloQkd2OGVJS0RrRzJjOTFQTDJsN3A3NzFhc2pmSHg0dXlmZWVOVjBnN29aN1J6b1RfWFYxU0g4RWI5b1Yza1VtNl9lRmdPT2hWX2VNSFJzUnZnY05JVDBjRDROdW5kUTE4d28tR1E?oc=5",
+      "source": "BusinessNews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T05:07:21+00:00"
+    },
+    {
+      "title": "Μέγιστη ανησυχία για ενέργεια και κυβερνοασφάλεια το 2027",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxQbXYtZ3RmbWpMR0F6VDdzM2pra1pxTkYyRFNCXy1ROXVDdWZvZ3UxLU83M0IxTGtIV3dWaXZOSm1nb1JpWkdtVzhBVjNhZUpBQk9UckFsb1FmLUpSM3l6TGozYlM5UVhOdW8yN3o1YXBNd3VhdkZhNHZON3liWHhUUC1aWkNEQjBSeTdIbkw3Tlc1LVRmS0tUNGJDSDc4N1JHOTJvNg?oc=5",
+      "source": "Dnews",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T04:17:49+00:00"
     },
     {
       "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Εκτέθηκαν δεδομένα έως 175.000 εργαζομένων",
@@ -67,14 +291,6 @@
       "published": "2026-12-23T18:33:14+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στη Fidelity International: Διέρρευσαν προσωπικά δεδομένα επενδυτών",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQOF91U3pGUmJBd2FMRTRqUmx0VUswdmM2Z1FRcFNIRl82bmR3SmZxUXpTZUlMcl91V2NqX1VOTnpZTTBUWVVwODdKRlNCZ3p4cm9kdGNiSXBSd2FtXzM3Tmw2bU1Gai1qb3huNEl3VHhYemxoMmFycXRjRTg1LVpBdG5VQm5SZUY3dXJzeFdDUWZ0Ri14MUJXYVFfMW5Pa3ZKTlMwalFBUlNTOGpCTDlBRVRyTWI?oc=5",
-      "source": "Financialreport.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T18:26:17+00:00"
-    },
-    {
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
       "link": "https://www.bleepingcomputer.com/news/security/digicert-barnes-and-noble-sites-compromised-to-steal-credit-cards/",
       "source": "BleepingComputer",
@@ -89,14 +305,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-23T17:11:50+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στον μεγαλύτερο όμιλο σούπερ μάρκετ της Δανίας",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNN3Zic050MWVNdjRIczE5LXFDN0xDdVNPZl9xcjNDdDNVN0RKa3l6UnpRT3U0dUIxczlQdjJrS29JcUQwTGtpNjhEZG54YTVGNVpoX3BRenpJZXI5T3B5bFJYSUQ1dk8yNEZwaTVEMnlRd2xfVGVIWUlzY3JkdGN6LWMtRlJ4dDQ1VGtPVE50NHJwd3BJ?oc=5",
-      "source": "Ημεροδρόμος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T17:08:55+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση σε κολοσσό του λιανεμπορίου στη Δανία",
@@ -139,20 +347,12 @@
       "published": "2026-12-23T16:30:36+00:00"
     },
     {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Εκτέθηκαν δεδομένα 175.000 εργαζομένων",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxOZXJtclFzZ3J5Q1p3QUNFMWpERU16RzB5R0NnUV81elV0SUpoVklDWTNGQjBVTFVjY1hzVk8wZFJ2WWtuX3hMTEVOTzhXWWJ1Y0s2TURPZ19jT3Z2WFhIQ1NsaFZabnBEYnE3dlFyb0Yzc3JPRXRYc2xPQnJhUlhqc3JKUGZmOVduT0h1UVBtTTBwZjYyY2ZHWHhld0dXaEZMWXRmOEpQRW5nWDNaRlptRWRyeEJaRlBCZGxwckx2R1BWSm1WLXfSAcsBQVVfeXFMTWp5WnZmc0dGMlFMZXVxcGJYLTVuZUpuUVZaYnJMQzMtclVYZTlja2VUY0dNYzBYNnBQWWFmdmFXSUVNdGVLbENZSnlOWUVYTnRhN1htangzY1pwMGdBSndpMUVCRjBjOHU5VXpGNkw1alF3VzhodEhLTjZYVmlGQTFVWlYzMFJyUXZGTEtnVzhDZ0FFc2xHTkFJZGhOczB1ZS1NeUUtUmR3cEhESFZsQmFSTks3SFlqN0pnTGdhcGlIcnFhbTB6ZFNONTQ?oc=5",
-      "source": "News 24/7",
+      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο σούπερ μάρκετ - Εκτεθειμένα στοιχεία 175.000 εργαζομένων",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPYzN5ZkxIWk9Idld0ZEp4WDZnSF9zX2NQeTIxdnZ2YkdDdW5ESkVFWDJrMXdnVzQ4OWxtVm9xa2IyQV9hMHprQy1SN3gzV083bkNDV0Mya0Q0WmZxVElZeC1IdTExS3ZLN01OVERrNHMxSjFEc0ZuZ3cyTHNSMm1PNWRZYnEtNnRlanlqWGhzRzM0N25hNTZQVzRSd2wtRmZ3V2V1V2xnem0zcUtYdHF3dVVxZVNHRTIzX21NNEx6aUpRUFlvZV9MNG9kY2VLdlA2c0E?oc=5",
+      "source": "Η Εφημερίδα των Συντακτών",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-23T16:26:00+00:00"
-    },
-    {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της χώρας – Παραβιάστηκαν τα δεδομένα έως και 175.000 εργαζομένων",
-      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxPMzZ5OUNWU1ZGbHJqWDUwbTdJZ2swVmdLSmtMZ1ljMF9lUlZkbDJRVlgybmFDd0VkSXhwRjgtSWVTQkV6Zm1RYVd2YTRGQzdKNi02RTF2X3hXYlZSWHVKUF9aZnNLVTNiZnlZbjI1T2pXV3hJYndLUUJaaFJoNDdCVzkwVko1UTBiT05HMjFsRnB3RGZkaVNRMkJaSjZTd1ZjYWhvR2t2bFhwZFUyNWt0SGpudEdodklQd2h3TjV2NVRaLXl2OHFWcHAtR3otVXdkR0t6SVk3MzE4TFd3TXdMQ2p4MA?oc=5",
-      "source": "Flash.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T16:24:03+00:00"
+      "published": "2026-12-23T16:26:15+00:00"
     },
     {
       "title": "Critical MongoDB Ops Manager Flaw Lets Unauthenticated Attackers Reset Admin Passwords",
@@ -163,38 +363,6 @@
       "published": "2026-12-23T16:09:00+00:00"
     },
     {
-      "title": "Δανία: Μαζική κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxPaU51SWJRNzNOZlNCYTIydXJ5cjl4TGJtMlkycmRYNUZYZ3FKUUJyLUhWNU96WnFubTBxb0I3M2JHOVRHcTVTeGJKVFhLT2FIMTJCUjdPaGl3SzNjeGZNQVc1NU1lOVMzaDZIZEdOSjc0bjVOeTRHQmJiX2R0OEhCQlJYR1VOamlsWHJEWlNYZ0hveEJWQWln0gGcAUFVX3lxTE9qYm82Unc3bWxaa3h6c3dpWFJFTkpWcW1FZkMzTU44MHlkdGVzS3J5TlRaT0R1UzdWdG0tVmRsSnBKWDZ6aC1HN2NxRVNTUmJ1cHpGMXVDTTQxUzY2UG4tenV2RnhKUWxzX1FfcDZsQ2paYWZHSnMyMnA2VDlQck0yendWb09KaGwzWS1fS0pjNUQ5SHdSSU00ZG5RMg?oc=5",
-      "source": "Zougla",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T16:03:00+00:00"
-    },
-    {
-      "title": "Νέα κυβερνοεπίθεση στη Δανία: Διέρρευσαν προσωπικά δεδομένα τουλάχιστον 175.000 εργαζομένων στον μεγαλύτερο όμιλο λιανεμπορίου",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQeTVCVXVoSmRBZ3FzbVZOVm9ueXhQa3VkUEtTM1ZWWnhNVUwtWFRRSjJyUEpuNjNxTHNqZGExS1REakxzWjBnTkRpcnVRZHZ6YnNrV2RqWFVBMGJiNXQ0YUdTdG14ZngwVmpvYjJlaEVFcHhhV2FwV1dQc0REeE1yWkRn?oc=5",
-      "source": "iefimerida.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:57:00+00:00"
-    },
-    {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Διέρρευσαν δεδομένα 175.000 υπαλλήλων",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxORjlDZ25UdUJSMmk4ek1iNUFxNlJnaE05VnVqaXc3dUJ1WDZ3Tkt0emFBcjFGQjlwamJ5LXNmUVFON0RsYmp4Z0c2WFJmQ1I3dWQ3TWMwYzFUdXlxdWxPeVVQeHZfVHNYRk1hOE1WaEhnYWhWMVhhb2lCV2t6dXlCVlh6SlFHN3ZRS21aeUFuVkNhYWtQM28xV1pzUjV1eGQxbW9pSFRENFYxb1REOXFxRjZjR3Z3VjlaVnh1UFEtRENYS1JTUUNTVWs5SnnSAdIBQVVfeXFMTWNFY3ZQdEtfOWxPZkFralM5SUFCMVBhc0VaakVpTTVXOVZKakdpZHJLNXQ2RWhTbUphMTVtTWxTX3l0TjByRmZzdXRhbnY4SkdPUkw5c1p2VWxUM2g1Q0Rxd25NZXBWd1FZV0JnOU0wdTltbm8yc3Q4R0psNy1zM08yRmFjQzR1RGFkbE5tTmdfbXlzd3VTOHlRdWpWOUNWYkxWaW5nT2JVZEJWUzB2WklUNkFQTmFfaU1scHBPeHk5YnlZUUN0YTNCcHlfWEo5eG93?oc=5",
-      "source": "NewsIT",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:49:38+00:00"
-    },
-    {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της χώρας",
-      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHFEQ3JjZ0k4QnNKWHFNaHk2S0o2VnVaWU54YTJjTEQ5QXpfUkhXV1E0QzJqZVh0X2kzMS01WWJLS2VQcy1wbHZsYTRUYjBwVTNsblB2S1ZKc1VaQTZzZnZ3a1o1UlI3RndaSTV0elFBZ0t3SWRKaWZFd2VEVlB2YXVUNlJFQVFIc0l2Tm53Q01mV2l6TkoybFF6aW1VWjRuNmFJTNIBqgFBVV95cUxPaU10T1pUX3Jta1B2ak85alVpSHpEb2xEU2JmeXRndGRMdTVLdl9Eb081TnBacmkzXzBrY3NzWXN3T3RZM1FGQmtBVGxXdHpHeU4wdDl2bXBLQnlYNm5ObUJfZ045dzF1Nl9fUnhOZDBRMjQxRnpFSFZwcnBGN3NLaFlidDc5ZUI5RFV1UVZiTHQ5V3F0ZFFtcFZsZTRiQVk5dDlIanMwUDg4UQ?oc=5",
-      "source": "In.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:48:18+00:00"
-    },
-    {
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
       "link": "https://thehackernews.com/2026/12/grafana-patches-critical-sql.html",
       "source": "The Hacker News",
@@ -203,60 +371,12 @@
       "published": "2026-12-23T15:43:25+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της Δανίας: Διαρροή προσωπικών δεδομένων έως και 175.000 εργαζομένων",
-      "link": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxOQ0RpU2EwUC12b1NkdmtqUzFYcjhQMVo3RjF2dmxCMG5yeTgyVnVSS1FCRjF0MDl0eUgwcDJWNkJqbVhPamtyNEYwWTROME1SRFloM1pJcURrcVA5bzh1MzBZTlRFck1uRHpPVzBSZUZxSUp5VmlZNnR2T055d0I4MG9MeS12WXJkTXhjMHR0N1pWTWwyRkdTVjZETS04cEhydWlaQ0VpdFlQLS1UNTd3a3REOW9mYWh6Uk1VRHNGMWxLM3BvVFlJUk1Nd3FPVklxSlo2dkwxQmV2dEdmLUQ1eHNtSEg?oc=5",
-      "source": "mononews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:39:23+00:00"
-    },
-    {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Έως 175.000 εργαζόμενοι ενδέχεται να επηρεάζονται",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNNDdURjdJU204bDlYd3IwWFYzaWFra2VVT0g0N3Z1M0xWQUttdGVJb0huVmFHbUFQYjY4QVZDNVo0amlzREVVV19uZnktNFpiZlB6RjM2dERuX0dDWUVrdnFCTGFXNmJwQ0dRWFl0NkRESWlQSXdOc19Yb1BvZWZQM0d1UW0xaTFfcE5uSHR4a2tUcEdOSGxtSWktNndWeTM3cG9COXRBNXJPX2pCQXZVNl91N3hPRWJ3VXfSAb8BQVVfeXFMT3BVUHdfSnFlNjNsUV9WaXAwT015TWpud0VLTWdpZkpiVkRRVXlvQThlQ05aOWpqaVhPcHAtZHhzRXpNcTYyTHZxQnJnQ2tyM1Zwa3RjLVFsUm9pRXZ3YWxiTTVKUHE5NkMtTGJtcWtxZXR1MS1JMk93M2RTdm5GaDdUVWdFMms1aDJNd3RJRUlvcWY2NWhwelJ4cU5YVkU5dG1INzdpdTZSVDNobXlYUGpqYVZ6YVNCRzl0NjN0aVE?oc=5",
-      "source": "Skai.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:32:38+00:00"
-    },
-    {
-      "title": "Δανία: κυβερνοεπίθεση στον μεγαλύτερο όμιλο σούπερ μάρκετ - Επηρεάζονται χιλιάδες εργαζόμενοι",
-      "link": "https://news.google.com/rss/articles/CBMixAFBVV95cUxNYXBHWjJXX0ZtU2VMaHJxVmNCQVk2Q19oRGpCSzBKUkZ0ak94TFdXbW4xc1hpcWE1VGhGaTV0bGhoMVQ1MkhNc2llX0VwMzZEdnBYaU1YaW9mejd1VUxKVG5mMTVPRkw0M3BfUlU5d1cxUGd6bzJzTUljc25QbGQ3RjYxUHdpRXEwV3d1WlZhUEJCMlJMY3VLOFJHTGl3WGdUNUJUcXJCMURucEpnSThEOHlBM0VhZnFJMXgxSlVPYUZQdHMz?oc=5",
-      "source": "toManifesto.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:32:00+00:00"
-    },
-    {
       "title": "Attacker Uses AI to Hijack Five Gaming and Software Download Sites to Spread Windows Malware",
       "link": "https://thehackernews.com/2026/12/attacker-uses-ai-to-hijack-five-gaming.html",
       "source": "The Hacker News",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-23T15:29:06+00:00"
-    },
-    {
-      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο σούπερ μάρκετ - Έως και 175.000 εργαζόμενοι επηρεάζονται",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxPd0NFbkhwbWh0czV4VVhYQ1lUdEN0NmZsaHhLeFpjblp2WGQwVm9DbGV5OFNQeXhUeGI2UV9RYUFSRzBrZk82S2ZSY0phLV9KZUl1eUdzMzRMZ0VDa19UQ2x3U016cWtTckNhRFFzdTFGdmRfdk83MXZaM0VNWDdDX1A2N19CYTg1ajQyMGhfQ1FhTGhybXc0TGRXb255bWtGU0VsX3k1Uzk2Rm8zbFFyaDhwM00tSzJPZlQ1UtIBwgFBVV95cUxQOUdfY0phcFNTQllNb19Rb1lOS0dVMkJGVVMxOXFGQUdhd2U3aW1EN2hGNjNpVU1NLXBfTjk0RGI5NUVxaVhyVzF3M1o5YWRvRWlVTkVWWTVBZFZVdktkdzJ0T2xKR1NYVWJfRThwTTdIOHFWLUNUbmU1RWlqT24wSW1qT2hzb3B6b2xhRG03dmFlbjB3WUttQTVaMXRLM2N6WTFQUUxMaXhWLW53LTBFdU9kcVI3Qm9sLUZWS2M4RUtZdw?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:20:14+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Κυβερνοεπίθεση μεγάλης κλίμακας θέτει το Κάνσας σε κατάσταση έκτακτης ανάγκης",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxObVhPRm5zSm83aTRWMW5WS2FXWnd2OGItWmxQYVplZDY1QmVoYUo5cDhYVjZRcXpqVTZDYjZMNGZLMUVuVUpsVGZ6NC1RTEQ1WTljZjdOUTY3M19pVVJnbUdQNmw0a0U0NFV3MFBZVW50UWhRWHZWMml2QlZkR091d1ZUb1VENzlqa1lHcTlEWTJjbmZGVmYwMTJlN05wcVJidDJEd3ZpRkdqb2F0a2xVX0I5b0tHMWRl?oc=5",
-      "source": "Μακεδονικά Νέα",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:15:25+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της Δανίας",
-      "link": "https://news.google.com/rss/articles/CBMimAJBVV95cUxPajVmdURBMnNlRU1yQXYyWXJHYjZTd1VIRjlqd0hlVlNfUXRtQWRRV3RLdG9BbkV6b2RrbXdjQUREZlJrc2Z0UFFZRER6QzNXa2EyRzNJWDZpeWV6QTNjX3BEZ25ITGxOOEdSc3Z2dFZ2eWxHamJ1VE1RMHQ0eFRpSk5RSzdmRjBtemVPOXMzcTRlZl9ab2R6dnFKXzgxRUlZUlRvOHV2SjV6VG93VHplVDFsXzFNbjVtajZfRkZnT3Y0eEc1dnJ5UmRXc1RUcjEzaThjSXNnNVYzbmRfRlBmLXFibGZlcG5LNzZObnBNd19ncG1PQV8zQWg4OXVPUXJVT0ZUZ0luWFh0WWkwTUZXdC0wTDVDaVRn?oc=5",
-      "source": "BusinessDaily",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T15:14:41+00:00"
     },
     {
       "title": "itch.io: Παραβίαση δεδομένων με κλοπή λογαριασμών και πηγαίου κώδικα",
@@ -291,14 +411,6 @@
       "published": "2026-12-23T14:30:36+00:00"
     },
     {
-      "title": "Σε κατάσταση έκτακτης ανάγκης το Κάνσας μετά από μεγάλη κυβερνοεπίθεση -Στο στόχαστρο προσωπικά δεδομένα σε 31 πολιτείες των ΗΠΑ",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPR2d1a2JvVW1rTktVSXIzZC1YV3QwNlJQQjN1ck9xSGJQdy10dHJGdjdvbzJRYm02MkVwbWlMRkJqN2VCWjFYeTFEMGhjUmY4aHFMRVFKWGx4YUxqY1pLM05NSUVkX2dubG1aWFE5cmNDLXFXSkg4V1ktaEE2T3JkT0ItT1ZCdFNtd0dramtxSUl6eTVxbGs2SS01RHFjTF9naHA0?oc=5",
-      "source": "iefimerida.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T14:23:00+00:00"
-    },
-    {
       "title": "Demon Cookies: Νέο phishing kit στοχεύει λογαριασμούς Microsoft 365",
       "link": "https://www.secnews.gr/761479/neo-phishing-kit-demon-cookies/",
       "source": "SecNews",
@@ -331,22 +443,6 @@
       "published": "2026-12-23T12:56:04+00:00"
     },
     {
-      "title": "548 Linux Kernel CVEs Land in One Day, Led by 14-Year-Old Local Kernel Memory Read Vulnerability",
-      "link": "https://thehackernews.com/2026/12/548-linux-kernel-cves-land-in-one-day.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-23T12:16:48+00:00"
-    },
-    {
-      "title": "Redis Confirms Stolen Credentials Were Used to Gain Unauthorized Access After Breach",
-      "link": "https://thehackernews.com/2026/12/redis-confirms-stolen-credentials-were.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-23T12:09:21+00:00"
-    },
-    {
       "title": "Η ισπανική Occident και η JYSK θύματα κυβερνοεπίθεσης",
       "link": "https://www.secnews.gr/761605/occident-jysk-paraviaseis-dedomenon-ispania/",
       "source": "SecNews",
@@ -363,68 +459,12 @@
       "published": "2026-12-23T12:00:00+00:00"
     },
     {
-      "title": "Κυβερνοασφάλεια: Πώς οι απατεώνες εκμεταλλεύονται τις αγοραστικές συνήθειες των καταναλωτών",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPbE9vNXBzRXBrakRVZktHXy1tVnIyWXVDZTVOdG5FZzVmS2NPbGw0OUQ5SlJUNXRodVVIZVBfWFpsLXNhUHlqVENjbDJLeGpHYWVJeUtfYkJyeG1WR0NlMHI4UDJkWE5ZRE94a3lac05ua05QSHBPcUwwWVhfVzQ0dXFCZGVZX24zVWlKUnRkME1mcUxXME5PMGVyalVXR2NITUprRFBXYm1Pbk1iYnpqeEE2MUxlc0RjX2xrV1Fn?oc=5",
-      "source": "ΤΑ ΝΕΑ",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T11:57:01+00:00"
-    },
-    {
-      "title": "Why Helpdesk Verification Has to Work Both Ways",
-      "link": "https://thehackernews.com/2026/12/why-helpdesk-verification-has-to-work.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-23T11:43:04+00:00"
-    },
-    {
-      "title": "Hackers Deploy DarkSword on News Sites to Steal iPhone Passwords, Messages and Crypto Wallets",
-      "link": "https://thehackernews.com/2026/12/hackers-deploy-darksword-on-news-sites.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-23T11:41:17+00:00"
-    },
-    {
-      "title": "ΗΠΑ: Η Allstate απέλυσε εκατοντάδες εργαζομένους πριν από την κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxQNEV3Z3MtbFRVUDIxcE5ucEtZem95NnlMS3lwVHJ5UTZxSkF2MFN1SEU0b25Fak93akh6djVkRFhlZEhic0VERmttcEE1QkRYeVV4TC1pX0pPS3lRdmZxQW41eTVfem90eDJ3X0NSRlB4LTllVDBySkRzNWVrUWt4eTBvOXNjcnh6aFNQRkNMRDRrWVVQdUpaUWh1X25hRFdMZ0JkSmFvNXo4ODVEZkE4bTJKVmV5X1RBWWZHV1BpTDdaRDJaR2JJWExSRnZDNkNq?oc=5",
-      "source": "SBC TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T11:32:28+00:00"
-    },
-    {
-      "title": "Storm-3429: Hackers πίσω από την παραβίαση Ivanti μπήκαν σε Microsoft tenants",
-      "link": "https://www.secnews.gr/761556/storm-3429-ivanti-microsoft-tenants/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-23T10:53:00+00:00"
-    },
-    {
       "title": "Financial services giant Voya discloses data breach affecting advisors",
       "link": "https://www.bleepingcomputer.com/news/security/voya-financial-discloses-data-breach-exposing-financial-advisors-info/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-23T10:40:05+00:00"
-    },
-    {
-      "title": "APISIX Ingress Controller: δύο ευπάθειες εκθέτουν Secrets και κλειδί διαχείρισης",
-      "link": "https://www.secnews.gr/761596/apisix-ingress-controller-eupatheies-secrets/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-23T09:58:41+00:00"
-    },
-    {
-      "title": "WhatsApp: Hybrid Post-Quantum κρυπτογράφηση για συνομιλίες",
-      "link": "https://www.secnews.gr/761551/whatsapp-hybrid-post-quantum-kryptografisi/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-23T09:50:00+00:00"
     },
     {
       "title": "ServiceNow warns of AI Platform zero-day exploited in attacks",
@@ -435,30 +475,6 @@
       "published": "2026-12-23T09:34:17+00:00"
     },
     {
-      "title": "W3C: Κυβερνοεπίθεση στον οργανισμό που καθορίζει τα πρότυπα του Web",
-      "link": "https://www.secnews.gr/761473/hacker-paraviazei-w3c/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-23T09:22:00+00:00"
-    },
-    {
-      "title": "Man pleads guilty to laundering crypto stolen in $190 million heist",
-      "link": "https://www.bleepingcomputer.com/news/security/man-pleads-guilty-to-laundering-crypto-stolen-in-190-million-heist/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-23T08:30:49+00:00"
-    },
-    {
-      "title": "Credit Mutuel Arkea: Η πρόσφατη κυβερνοεπίθεση στοίχισε στη γαλλική τράπεζα περίπου 235 εκατ. δολάρια",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQT0JUTmFUZkZfcmpzeTlFZUJXdGQwd2NTMGtUdW4tUl8xWDRBbFY4RU5JVEMyU0cxMXFUUkhsMEg3djI2RnM5NHRUbU9ZMWJXVWh5aWFKRUNuV290TEFIbVNJTUtGU1Vwc1MwX2U5RmdrRk54QVp1ZFJIcGUzeEJYUVZPcXFzMlFBczB2MUFaZGRaTllMLWJwdnJtbG5XZEJGUUNYOHVuMUVHQWhsTW82N2R5RGlmbHpsWGM0dUVhYW91Unp2NEpxWW1B?oc=5",
-      "source": "Flash.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T08:30:00+00:00"
-    },
-    {
       "title": "Wireshark's Process Metadata Capture, (Wed, Dec 23rd)",
       "link": "https://isc.sans.edu/diary/rss/33650",
       "source": "SANS ISC",
@@ -467,28 +483,12 @@
       "published": "2026-12-23T08:24:03+00:00"
     },
     {
-      "title": "Apple: Συναγερμός για κενό ασφαλείας στο iPhone – Εντοπίστηκε «εξαιρετικά εξελιγμένη κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOa2JrcEN6V2FmU1BJTzhPWDV2NHlxN3FlNDViYWcyNjFoWlZTUlJobFFsTm1jTWc5LUlqd2d3aFhrRnljNWZHSkFrTXhSMTZsUU9teWgzTklrN1ZjTDhVRjd4aHBhcDMwVm44ZFpxaWdpNldtQmRzUVBXdmVSYUNQVXlwS3lfN3lBRDRXZFFwNVZKcVRsSVFyamhoZ3BIcjF6aXE3WWlvdGFnTzMwbllaMktJS1FKczBUaDlVNHdVNHkzWHhxRE4wVFhqanA?oc=5",
-      "source": "Ελεύθερος Τύπος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T08:07:02+00:00"
-    },
-    {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
       "link": "https://isc.sans.edu/diary/rss/33652",
       "source": "SANS ISC",
       "tag": "threat-intel",
       "lang": "en",
       "published": "2026-12-23T02:00:02+00:00"
-    },
-    {
-      "title": "Insurance giant Sompo warns of breach exposing 27.6 million records",
-      "link": "https://www.bleepingcomputer.com/news/security/insurance-giant-sompo-warns-of-breach-exposing-276-million-records/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-22T22:32:06+00:00"
     },
     {
       "title": "Alleged ShinyHunters Members, BreachForums Founders Indicted",
