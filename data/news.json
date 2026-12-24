@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-23T23:02:39+00:00",
+  "updated": "2026-12-24T03:20:47+00:00",
   "failed_sources": [],
   "items": [
     {
@@ -9,6 +9,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Εκτέθηκαν δεδομένα έως 175.000 εργαζομένων",
+      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxNQU5LdmgxbGVMalFMbWcwU0VjUWk5UnFaODFubFV0Y1dUSEJSQWJFV1RjbFYyOFFhUm10TzRzOFJuUHRDVWVEMEx4dUYyNzZNaXB0bmlsN25yZWtubzQ0aklvNWpRMDFNZktjZ0FhNFV0Z0lHbWp5TkwzcUg2eEtmTjd3?oc=5",
+      "source": "ThePresident",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-24T01:20:00+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της Δανίας – Επηρεάζονται έως και 175.000 εργαζόμενοι",
@@ -64,7 +72,7 @@
       "source": "Financialreport.gr",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-23T18:26:58+00:00"
+      "published": "2026-12-23T18:26:17+00:00"
     },
     {
       "title": "DigiCert, Barnes & Noble sites compromised to steal credit cards",
@@ -73,14 +81,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-23T17:40:49+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση σε μεγάλο όμιλο λιανεμπορίου – Εκτέθηκαν δεδομένα 175.000 εργαζομένων",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxPYzhVLV8yUnJkbldUWDJJdndZeDJUTTQtd2NFcWhvTndUazNaeXdja0h0M0ZuNkV5TjVOeHE4Ni1Ta0owdm5tUFhHNms5Rjk1Vmo0UFRoWkIwUVh2MVZlZmVBMGxvVHExWFdraUJqRVBzUGpoVnJ1QW5BM2t4MEhwQ2JDTXhDbEVTRGRWLUJHd1JZUHdjTWZpZDBMbEpzUGlQblFob3RwNmpZYjk5N2x2V1F0NTBuVUtyb2F5bzFR?oc=5",
-      "source": "Aftodioikisi.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T17:16:56+00:00"
     },
     {
       "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου – Έως 175.000 εργαζόμενοι επηρεάστηκαν",
@@ -185,6 +185,14 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-23T15:49:38+00:00"
+    },
+    {
+      "title": "Δανία: Κυβερνοεπίθεση στον μεγαλύτερο όμιλο λιανεμπορίου της χώρας",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxOSHFEQ3JjZ0k4QnNKWHFNaHk2S0o2VnVaWU54YTJjTEQ5QXpfUkhXV1E0QzJqZVh0X2kzMS01WWJLS2VQcy1wbHZsYTRUYjBwVTNsblB2S1ZKc1VaQTZzZnZ3a1o1UlI3RndaSTV0elFBZ0t3SWRKaWZFd2VEVlB2YXVUNlJFQVFIc0l2Tm53Q01mV2l6TkoybFF6aW1VWjRuNmFJTNIBqgFBVV95cUxPaU10T1pUX3Jta1B2ak85alVpSHpEb2xEU2JmeXRndGRMdTVLdl9Eb081TnBacmkzXzBrY3NzWXN3T3RZM1FGQmtBVGxXdHpHeU4wdDl2bXBLQnlYNm5ObUJfZ045dzF1Nl9fUnhOZDBRMjQxRnpFSFZwcnBGN3NLaFlidDc5ZUI5RFV1UVZiTHQ5V3F0ZFFtcFZsZTRiQVk5dDlIanMwUDg4UQ?oc=5",
+      "source": "In.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-23T15:48:18+00:00"
     },
     {
       "title": "Grafana Patches Critical SQL Expressions Flaw That Could Let Viewers Execute Arbitrary Code",
@@ -465,14 +473,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-23T08:07:02+00:00"
-    },
-    {
-      "title": "Εξαιρετικά εξελιγμένη» κυβερνοεπίθεση στην Apple - Ποιοι βρέθηκαν στο στόχαστρο",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxNdjYtb0FGZUllSG1fZEFKMENWR1RQV1NUREtDUzBUNklYNEhVNVd6LS1SUk1GanAxT1gycTlNLUlPbzVpVTd6UEpLNWhmanMxRFFBQ0NMR25MMmZoUWdvcjl5dFpUVXJYakZnQVY4V2RQak14SGNXaHJTLUJ5ZVI4cktwQUxJNEZ3RHR1YmI4YkJvY0xlVGJ5OVBRc1hrcUlmV25JNG1CeDZFMWtkYTZEZmtsTWNMNWdU?oc=5",
-      "source": "ΤΟ ΒΗΜΑ",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-23T06:23:00+00:00"
     },
     {
       "title": "ISC Stormcast For Wednesday, December 23rd, 2026 https://isc.sans.edu/podcastdetail/10230, (Wed, Dec 23rd)",
