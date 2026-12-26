@@ -1,6 +1,8 @@
 {
-  "updated": "2026-12-25T19:53:59+00:00",
-  "failed_sources": [],
+  "updated": "2026-12-26T00:05:57+00:00",
+  "failed_sources": [
+    "Google News GR"
+  ],
   "items": [
     {
       "title": "[VIRTUAL EVENT] Know Your Attack Surface: Getting Ahead of Cyber Threats",
@@ -9,6 +11,14 @@
       "tag": "news",
       "lang": "en",
       "published": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "INTERPOL-Led Cyber Fraud Operation Seizes $142 Million, Identifies 5,760 Suspects",
+      "link": "https://thehackernews.com/2026/12/interpol-led-cyber-fraud-operation.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-25T22:10:54+00:00"
     },
     {
       "title": "Iberia: Διαρροή δεδομένων επιβατών με χαμένες αποσκευές – Τι να προσέξετε",
@@ -35,30 +45,6 @@
       "published": "2026-12-25T17:52:30+00:00"
     },
     {
-      "title": "Snappi: H ανακοίνωση για την κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxNSWpwQzNSX21VcUVyR2pYa0drQkc1TGxYc011dDY4TVlpQkxFamtPZ2tldDdLLXhaOEQtRnRoNlZybGN0bE0xb3B1NmtDQk9pQUtxd1lwUTVkT2JINFBHSDVwVUxWUWlNakdBQmpNZjQwTmY2a3JFV0JlTWJSdDRRMzlrYw?oc=5",
-      "source": "toManifesto.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T17:38:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην ιταλική Nexi: Χάκερ υπέκλεψαν στοιχεία συναλλαγών και τραπεζικών καρτών πελατών",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNSW9VWHRqNkRoN0RHOEZvcVhublRXeURBU1VVWTg2Z0hqbWwxb0dVRXc4QVBrV1otcWcyUEtSN1FITDBSbS16Znllc2VpWVpMUmdFYWhFT0JQNjJtRmpaSFpnbXhWWmlsNWFTMHNDamdDc0w0ZzF2QlY0eDRqTzA3WXptN0JoaTg0clpnSVhWdmlvUmw3Y0FtTTNkbXhUTk1TRFlXMktFUXM5RGNMblF1elpOaVhudUVvbXI1LTRWVGc1WmpsekwtSzdVWTYwUGZCUmsySVBQaw?oc=5",
-      "source": "Capital.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T17:36:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην αεροπορική εταιρεία Iberia – Διέρρευσαν προσωπικά δεδομένα επιβατών",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxOendjaFVfUkFyc2NzenVodWdfb3h3OGdDT2I5STJyY092YVUxYk5GQWZsaXVNR3lUMm9ON3NrcHVONWFNblZRTEg0SjNCMDg3X2w2LUtOdWlpUFRMWXktcjhTMUNSMkpxeHVrbDh0Ym5ZNmoyOTM5bm5Ga3BldlN5QWFwWndBOGJHZkJnblEzR2lzZlBpZ0lhX0NkWHMwYlI4bGZka1VOQ2JtLXh1TGRYNTVZMEpINnhyempZOV9LY9IBxAFBVV95cUxNVXlveTBNSWRVVTRqLVVCT2VIMnZLeHdKbTB3T2VndmMyOTdpWGktYzNWNkxMR2RsMkZVSEo5WUZzV1J4RWQ3UFBzVnZ0ak5QSUxreTdxQTFGVVpoWEZBSnJJX2JXS2todXJqMFVUTUIwMFBsa0NpMFRWLUp1bVZZcGFoQ2hVeVZxaHRWUzlLeVRHRDlxY1BqQmViaTVpaVMxb3piUTBVNWxTZ0xFQkViZXFWVTJWcXpSaGZEOHFpdjVLWFdp?oc=5",
-      "source": "In.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T17:35:10+00:00"
-    },
-    {
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
       "link": "https://thehackernews.com/2026/12/hackers-exploit-coinbase-deposit.html",
       "source": "The Hacker News",
@@ -73,30 +59,6 @@
       "tag": "security",
       "lang": "el",
       "published": "2026-12-25T16:55:58+00:00"
-    },
-    {
-      "title": "Snappi: Κυβερνοεπίθεση με πιθανή διαρροή προσωπικών δεδομένων πελατών – Δεν επηρεάστηκαν κωδικοί, ελήφθησαν αμέσως μέτρα",
-      "link": "https://news.google.com/rss/articles/CBMihAJBVV95cUxQV3lEdWRsaVRBSTlhNDlwS3VUeTh4b0V4ZXgxTlQtdW5lMTRmM28wWERmQkNfNHZqUEh4N3dXdjFhR0pVQUJ0QUNZV1JITHRPaFdzb0QtLWltYmg5WUgtWXFmQkh2M08yWHUyVkhzbU5lc0V0Tl9WZE56ZWhIOF93NV9aUUVkNi11andNYjQ0SGFKQ2hCQ1l0SGJBYnVIUTVIUUltNDU4d0lCYVFLX09XUi1uS3U5RnRLZ19wWG5KUkNzVk1mTWRkc2FhdnVXcUlmaVJzNWZ5RlVrOUF3SzRDaTQ2OGFQcTMyWFJaTGozYU9LQ1JQNjNHdTByeWRoaFdPYXpKd9IBigJBVV95cUxONV8yaTM1UEZhRHFkOWwtSjlsemJoYk4tM1M2aVJtalVYUjdfX284M0JsaGxXRHRTZ3RsTE56VnBFeVd4ekpVaE05aGhsb0w0MEVSbC1Sa0xaSlBkYmRCY0VYTTc1M2hQcFV4N2dEY1VXVFpZTjVKTk5GWC03U0ZMYWUxdnZrRklUY1ZHOEtTX1lVZzE1TW54SDdPZjRDLTFJMmRJRm51LWQzM2dfSl84djBXb3BPQjU3VFhOQVdVX2g2ZXF0YXY1UXQ3cXRRRXJFOUd6dTRSZWlEc3ZpaU8xVlJmeHRHNjV5dHVyYVAwcHYxdVIzQ01CREhMSU1EZG5FcEg4Ty0xeTJidw?oc=5",
-      "source": "newmoney",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T16:47:07+00:00"
-    },
-    {
-      "title": "Ιβηρία: Κυβερνοεπίθεση στο σύστημα αποσκευών εκθέτει δεδομένα, φόβοι για απάτες",
-      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPalFkMk9oVjkyYjRrN0dmRUhzdld1cEpscWJSdjlOSWZyekhNeWhJRjlyNEtuTGRTeC1HVU5wemRpd0dHV1dzMUFuWEdyWHlfN29vMTNVMVNNdmNOQngxa2pjYUhwSkJWdDlyQ2IzVmtYczU5OXhDcTk4ZWJxeFRicTF3OENwZWNBb3A2WW5BTnBQU3ZiRC1VRVBKZWMwTXBqUTdwdkxZa2VFbGpxQlJ0bXljWUIzTU9ySWZR?oc=5",
-      "source": "Euronews.com",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T16:27:05+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην ψηφιακή τράπεζα Snappi – Ποια προσωπικά δεδομένα μπορεί να έχουν εκτεθεί - enikonomia.gr",
-      "link": "https://news.google.com/rss/articles/CBMijAFBVV95cUxQMzRYclV2Zlc2V1BrNUZIRnBrQTMyWGJTbHdfb1gwUTFRTHA4NlRjbmhkRFFVdF9OZjYyUDNRM3RWQWZ3OGFCSXI4TzJ1al9ENEVJMHRFY0JUYWkzNy1VN29CYlNfVUNyMGR5MXJXeVZPSjVDcFVlcWRrcDNlSlJqTVFqZXBwdEJUM2dBdNIBkgFBVV95cUxQMzZ6Vmx3cEU1N0FQX3dDWll4OEY1Y2J1eG1zalBtaGRaYzJUVGpCQ3NyUE9LTWNXVm9iaUlkdzY5aEZlTVp1WGlWLXlLMHdzbk9FcUNhQzU3ZUZnMlJuemdmRjJxWDVBLTJnVE1sLVF4bU9pSXJSbm5sQjdFUkNqVGdhSnNKNHNQSUZqVHpCTVYzdw?oc=5",
-      "source": "enikonomia.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T16:20:58+00:00"
     },
     {
       "title": "Bank of India: Πάγωσαν οι μεταφορές χρημάτων μετά από κυβερνοπεριστατικό",
@@ -115,30 +77,6 @@
       "published": "2026-12-25T15:53:47+00:00"
     },
     {
-      "title": "Snappi: Κυβερνοεπίθεση με πιθανή διαρροή δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPVVZvc3p3RXItTzg2M1dJRGc4NHlxdXZsT29vMUZlR0p0Z1hwb0E5dmxXTDBDdEZxd0VmZldXSWFCS2JXbVFwcnVEbkdMZ29EX0ZNQm9FemtQeUhqaXdiX0JsbG5ad0d6UURoME5fM0JQTWtQTlFsZ1g0RXBqUEF2MWJYSmdKR0tMRXU2VTMwc0dlYmlONXY1S2NITEJSSVNtNlVROVg5UmJDNVR1VDNUZXl3V3I1MF9kdlZtR2VWYw?oc=5",
-      "source": "Moneyreview.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T15:39:20+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Snappi που εδρεύει στα Ιωάννινα – Πιθανή διαρροή δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMie0FVX3lxTE9qT2ZsYzNJTTBZS19zSzB6T0pGWGpsWjdpbmFlX3BRNkpZZk1LamJoT3FGZ0hFM1prM1hiTFRXcXI4M0dQR1JLZTRMd3RUSkdIb0dIX0tHV0c4S3pXbmx0YkQtT3NQUnNoa0N4WTY5NV9tVFZ0bW9NNWdScw?oc=5",
-      "source": "EpirusPost",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T15:34:58+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην ψηφιακή τράπεζα Snappi – Πιθανή έκθεση προσωπικών δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPcXphVXVTOGVtWmFUYjZYeGs0eGVJVW5xV1I3bUd5TGl0VVVSbHNGVlJmRjV4UWRsNkZ6R1ZyRDk5ZDNBcC1BMERPT2N3TTVibXZGajlDdW9uczJmMGU0T2JORWFLV1V6akROSHo2M3ZzbE9IUS1mUncyc250bF9zVHZ0Z1BFeTU4TGZfMVc0OWxrOXIxUlpkaDFzU0xZM3VDQ2hISTBDUll2Z2NuUFg1V3EwRzV3djFYQVFONzhxYXJIeDNUYlNLWUJPYnBOSjdr0gHWAUFVX3lxTE1PS1VrdDFBdXdKbE80VnlJSnFtUnZpUGpRTTFJc2JNM3Nvd1RMUzdiUF9qZmdPc2FXQ09xSFo3SnhqbzN5M2xYZVhaWDVMUy1MbE9ncGt5RzlLd3FFWnhFQWx5TEJkTkdQLS1FRzN1U1BfSGRoYV90c1RZQ1ZMdllEcU9RUEpzck43WnpkdnVBXzAtYUVHbXY2MHdGYm5qbzRoSFQ1WjkwNmoxQkl1WjFycHdySmJwMFRaNjRXZlhZb2JRQ0NrWUpJMi1WTzZMTFJoM0dGRHc?oc=5",
-      "source": "ENIKOS",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T15:32:24+00:00"
-    },
-    {
       "title": "Google finds year-old Anacron backdoor affecting Debian, Ubuntu, Kali Linux",
       "link": "https://www.bleepingcomputer.com/news/security/google-finds-year-old-anacron-backdoor-affecting-debian-ubuntu-kali-linux/",
       "source": "BleepingComputer",
@@ -147,140 +85,12 @@
       "published": "2026-12-25T15:21:32+00:00"
     },
     {
-      "title": "Snappi: Κυβερνοεπίθεση με πιθανή διαρροή δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNTkZjT0R3dXYwREZNdzEzQ2VxNmxXd1pnS3gySnNtOUtLQjhvaVhKUzdDcDNaWERxZ29nUmFzNi1sZ3BrMTUwRkhKTm5FdlVoRFpaU3ViUkhBN0RqTjliMExBdmFkR0Jmc1ZYanUzZ3ZHWlFHWGtaNEs2dTNuTTBBY2VRYkJkSDYzYUFRT2VWVHhONFNLZ3JDSzIzejFqLWdxRXNwWklUc08xUWR2NUF0UDlRYlhtZkhjQTVvdlBB?oc=5",
-      "source": "BusinessDaily",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T15:15:04+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Snappi: Πιθανή διαρροή προσωπικών δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxOSzNBUC0yZng1M2E5UUdxVnlQY2gxNGdBS2Z6RkplQVBjYlZ3MGZGNl92andoVHhmaHpVOURXWm4yTXVqX3hERXQzMHBybndXUG9QSzlKRXlNZVV3SkJiZFVVeFVWT1JLNUY3eDhqSDdKSk1NTi1fVWZpU1RGQjhiSkNJUXp1UFlUYjMtbVFnVkxTN1BzemQtXzk5YUFUZUNHNGVZSE9KWXZOVnR6WUlLR0xPYTZmN3d0TkHSAcYBQVVfeXFMTlBNY3BfVmdZOE52RndTckFXV3NXRzMwZERVWldQMExySzdmbDVBcXh2RmJuY0NzMzJ6Y2lHeFV3dVBjMVBwZllaQWhpdGYtZEJJUmxpdFhGazh3Nlc4Y19qazZYNVRMaXFHemZ4NVBLdFFreW8yZ2xQRjN0ZW13ZGw4NXJEaTNvd0VTZ0FsRHVIWjRVRDZDbjZnU3RsWjhhbkNaeld4MGhDS0lWWHFGNGw4NUE4RXlzaDFmbHQzRUhUa2FyMDRB?oc=5",
-      "source": "The TOC",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T15:06:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση και στην Snappi μετά την ΔΙΑΣ. Τι συμβάνει με 20.737 πελάτες της neobank του Ομίλου Πειραιώς",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxNRFYwbFdCR3UyVjY4V2NBSmhpdE15R3AxQ1I0WmpPZ3pfRVhlcE54cm9tak5VYVhfb1p4R1FwTTBlREU2czhiZl9HZ05qczBNM2VXaF93WHZEc000UHNZaXJ2NGk3dU93U0sxRWtpZXdjWHd1b3JrWmZpbG00NGtfamxyRjdUVUNXVGxMal96MFFhSGxtSTFlcjI3bENGNnh0YTFmQWdJTWtRZzczWVZiSWdaaEt5akFvNm50ZTB2X21RbkVPeGlkMA?oc=5",
-      "source": "Banks.com.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T15:02:26+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Snappi: Κίνδυνος διαρροής προσωπικών δεδομένων περισσότερων από 20.000 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxNX080eXlyYVhWaHl5T2ozdFhKblRWVWFQLTU2MkxQbXJXeXgtZkExWnJUSThpNGRuVzE4LTc2ZTc0cXgyMTMxZkJyMWcyaTI2Sk9ycllpd3Q1N29pNGxHd1JMa1RmOW1tbDU4QlRKNC05eVpzRHNyckFIeHM0eUFUUkZqQ0xsdHhwNk9kUmN1ZXEzMUxOOUVMbzgxZGlKX0tfRkk3MEtqSHhLN2xESkdYMll3MnFpa09JQ0FkUUtZRW1nWnNPSWVTb2dB?oc=5",
-      "source": "Αθήνα 9,84",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T15:01:58+00:00"
-    },
-    {
       "title": "CNRS: Κλείνει περίπου 20 εφαρμογές στις γιορτές από φόβο επιθέσεων με AI",
       "link": "https://www.secnews.gr/762027/cnrs-efarmoges-offline-epitheseis-ai/",
       "source": "SecNews",
       "tag": "security",
       "lang": "el",
       "published": "2026-12-25T14:54:48+00:00"
-    },
-    {
-      "title": "Snappi: Κυβερνοεπίθεση στην ψηφιακή τράπεζα - Πιθανή διαρροή δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPemdLbERseWVxS2hzbWFjdW5kVmkzVHVaWWQ1Q3VMVExBZ1h2WlRpVzhjMmYyYndTWVU1RTRZYnk2M19BZk5kSlZtaDR2b214QTBYZnNiNzRNZFVBNUQ2eVF4TUxyYS1mUmJzN1NQQkY3NV80ZHZjNm9rTFBmWURmNFRrY183dlMzZlFoR0dRNkVOamhtb1BnZ0R3Nzg4WXpUMDh6Wmh2dGx1VWhVc28yYWJxY1V4MGNGUGtYaE9jaDbSAbsBQVVfeXFMTWFLNkU1QnRLUUhBa1JiV1Fld2gzZ1JLNFdMUF9qZ0NKZ1EtamxkNk1mTzRGM0YtOHBRbFVick1Wd0F5NVljS2NmeUxPNTBEVGhhWHhkRU1WdlRRXzZUdTYtQXIzU2syQ3g5SUg2MVBBZTdCSWw3cTFZY00zNjVPYkVGMDlrSVppeC1ZVmNyUm9wS2Z6aXc4MnZkb3NaZkEyaWE3djBmYmhWcDRudzhPdGVqd0JGYWgxZzZJaw?oc=5",
-      "source": "Ethnos",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:50:00+00:00"
-    },
-    {
-      "title": "Ποια προσωπικά δεδομένα ενδέχεται να έχουν εκτεθεί",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZVpJLUh5QUgtUF9NbTRjTVpfSmNVUE9sanhMOU94VGlqQ0ptRk5wWWVTU1pnU1V2M1ZVUXVSSW9SOVRFRWlIUlR5WFo4bk5qTklVNmp0aVRrYXVOdXhwcmhreWZYUm0zNDdQQkNveV9zbk0yTVlWZnkyRDVKSTc1N004YXBaYlJIbkZaTFZ6bmpsVEZ5b1BlanpNTURqQjhYVE84dERpTVJFMENSOHljalNOd25oVE1k?oc=5",
-      "source": "Voria",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:46:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Snappi: Πιθανή διαρροή δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiogFBVV95cUxQLWFBVm11ZVA1TzV5UlJIaUoxRG4tbkdOUzExWWg2NU5zSkJKQ2ZMQUFJamJTNktGbWMtaDVhaXNCTURuRFVGSllNamRlYnl1OWxRMjZ5b0Q3UDV6N3hUYzI4Z3FYOGhxSDVtdUtNRWZkaDNiWWZsQVdSemtWSG9haHJEVDlhNndxX2M4YjZwc0JmVnVSSGsxSkF2Q3Y2cnM5QVHSAacBQVVfeXFMT0RUdWJiY09jYV9hd1Iyd0U5UUJYSk9DX3ZkX1FTV21OQUJOYVVYYjh3WlltbHVJVnZNblVxc0pDWUJEcWw1V1FYS1JLcFZOT1BTZmJjTFpFemxZVldyR1BjUU9PdHdBMEExVndlYk02LWF0REtNXzZicFhTNGVTQmhWcm9vWjR4amxnNTBKekRNWnkwdWNMeEdjcXozak1hdU4tNktUdTQ?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:35:05+00:00"
-    },
-    {
-      "title": "Snappi: Κυβερνοεπίθεση στην ψηφιακή τράπεζα- Φόβοι για τα δεδομένα χιλιάδων πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiggFBVV95cUxQOHFmSHNKX3ViS29zbXdIWGN2Qi12YTlZYjdzNmE3ZmgzamRQZGl6cTVraFdGdW1XMWhXNjV1SjhPWW15cEJaVUtuVGtRZzlhU2M4enFqZmUxcHNDNEhUTEtaNW9vMmJPX0ZpT2lpVzk1b3JhMThxZklTU01jVTFqRXNn?oc=5",
-      "source": "Libre.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:34:54+00:00"
-    },
-    {
-      "title": "Ιαπωνία: Κυβερνοεπίθεση σε κρατική πλατφόρμα – Σε κίνδυνο τα προσωπικά δεδομένα 300.000 ατόμων",
-      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxQRzF6WnJxb3FzalF4LS1zQzM5RGlZWnhsSXdLZC1jZTJOOFJ6WU94a3NrdFVMZGYzSFY4MGV1VWVPQnFTcS1DVTNudUtVaEpyMG5UMGlNeE15NENVQXVqd2VRY3RZZ0NZbHlpYS1ENldRNTRQWnV4cXFSSUw3X1M3ejJab3AxY1Qwb2VoQjlHUFhZMUxEc2tZU1RLYzBhYnduMmFYWUZ5REtfYXdjcnR0WVY5a2x6UEd5Nk42TG01VWM0OFI3eHJTdlZpdw?oc=5",
-      "source": "Fortunegreece.com",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:33:45+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Snappi: Κίνδυνος διαρροής προσωπικών δεδομένων για πάνω από 20.000 πελάτες",
-      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQVVNRNnZvRW1fdUFvenlFTDAtc0F1TEVRNVFXcE9KeE9tQnQxcVNWRWhscDVra1lkMlEyM3BZZ09wVGlNZnVwc1ZRVV9oY1RTQkU0XzZVaUpKZkJTeWZEUlBjS3B1cnl1UUNjUnp5dTh1djlXNWMxSUg2T211Q082WmNzb2gzX0FOaXFCemVzVEw4UGVFU1V1dENlQ1Bld0xmYnBPTHJPaVZleU1Ld3ZvaXh0anZHRl8yYXQwRGkyWUJ3bVpmamJONW53?oc=5",
-      "source": "topontiki.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:24:23+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Snappi: Πιθανή διαρροή προσωπικών δεδομένων για 20.737 πελάτες",
-      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxPVDJ4dk9VTmZCa2Yyd3ZyekczZW92elVKeGJRcHFvSHJ0OUdFM0V3QXd1Mkttc3JnRVgyWWJ4eWdtVWlQTzI5NWJvTExOMzAwa1RFdjN4Y2llaERINWJGc2xUclJaYUN3Ny13c1YtekhLVmk5SnJPcUVoeXA5SEFfQjRCQktKX0NOUDlTV0dTbVl2dVU4ZkpwQTkwOEFWNlJTUklSUGJVUVZHYlgxZi00STlvR3hNVExKMGtpbTNUTnZXTS1LZEdfOUt5eEhnUQ?oc=5",
-      "source": "Newsbeast",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:23:43+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Snappi: Διέρρευσαν τα δεδομένα 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQTHpKak00VWN6VHFfTnNuTXRDNlpUalhtSDRtdHF5blBKLTNJQlZ5c05MZW14VEtGQVIwYTFyTjVEQ2c0a2pFbnY1WEV1QVVYVzFoWkMtbVdSYVJwMkR2NnZNU29CSWx0c25FS2hobGxCX244NWZJSHpFOTRKMmFiblpqY2dXSlZBZHdiYUZ5RWRHcWFOUGNpdUQweHNHb0k4a0J4ZGo4RjZkQ0lzbklaZE5nZzVwUDA0Wms4RE1WLUHSAcYBQVVfeXFMTXdnanBjd1h1QjVzbmRSOUFhbllNc0xCNVhIODBka0JGc2ZYNjlEZ05TajRqWEVtUWk4dXJLd1ZhYmFaZWxNbXhZRFhaTFBHZlh2c3hWY2FhVG1td1dfQ1JIUVktRjVrN0syUUtKMWJOdkNXUXFwU1BaZlVnQlExQkhxVnNyT0Z0b3lGeVZRMVZoVUJucTNBU2xzc2d4Q0NIMUVzSFRZbGo4YzZNLWd1TTFDNXRfWkFmTlFWYUdRM2Rka3FLdHRR?oc=5",
-      "source": "In.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:14:36+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση δέχθηκε η Snappi: Πιθανή διαρροή προσωπικών δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQeFg2d3JacGxXZ20wQ2dwNDNWMmhfc2plbnRWZ1dYLVYzSkZEZ2lyNmx4WWNwRlZWVDhrYXBaUVg4cXJOQXRnclFOYXFpT09taFRySnRJMXV3U0RHSWxwc0dBSXFOOHZBU1pKQVBwc1AwcGFjaVZwd0xNb3I4SEZxX3V5a3l1a2p1R0ZidHBYTVVrb2tPX2p5WkdyU0JmdDc2UHF6REJXTjB6QkMxcl9KOGtyTTh1MEJBMWN5VTlCb3FrVU1NdTM0UQ?oc=5",
-      "source": "Capital.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:12:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση σε ψηφιακή τράπεζα - Πιθανή διαρροή προσωπικών δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNSW9VbkF3aEtTZjRhSEMyektpMHlzdzVSZ3kyMUV3Rk5sMXUzdHdvSi1DUTJscE91XzJVMWZQd0pBUmx5QjB2NW9UVmhWVnVlODdncDVONkI0MTJybUtTcWpMakE5THh1b1BkREUxZ29VUUp5a2ViVE53b2huYzB1U0ZBdVhTWkQ4d3I2SmY2WDJQLXQ0ZldjUlFiMGgyN1pFdTM5VlEzTmhYN1cwVnlTbnJBNDlkQ1MtTjZSRFVWcHpzVXNrUXc?oc=5",
-      "source": "OmegaLive",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:11:40+00:00"
-    },
-    {
-      "title": "Στόχος κυβερνοεπίθεσης η Snappi – Πιθανή διαρροή προσωπικών δεδομένων πελατών",
-      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxONEtaN1lfMzhjREc2eXppdFlpNmYyaThpMHdHXzh6XzFPOXBFRjJRRWRvYUdlRTNKRW13YldXeEVnOERGRGJVS05YSmxlNFE2TWVYcXAtajQ2TTNab2xuQ0pDblEtNmZ1S09MNUlCUUNWcUV6TGRSZDhJUU9MUktOWV9sTlg2ZFNiN0h0TTlvUEhQY3JlallPc3RYekRjZVZkVkJndmoycm0tLWNLX2RSZdIBtgFBVV95cUxPRWwzV3I0MXJwR1ZTZWJ4blItenJ4OXdtZmdlNGNld3RUNnU5Vmxtcy1QN2V0bUdxeU41QUxvQ0FiNVQ4NjB0OWd5dVdTR1JfdmpQd05PZy1SZjB2cExKMUp5UUFCMGxMWExLLWI2ZHNEUlduY1hDM0lBY2JWdmZUZFlfSUt1YVNtdUZWZTF5ZnlrdlpmYWJTY2dsU1E3akVQQjQyWlpLZS1HTGdyckJQVzA0V1lRdw?oc=5",
-      "source": "News 24/7",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:11:00+00:00"
-    },
-    {
-      "title": "Snappi: Κυβερνοεπίθεση με πιθανή διαρροή δεδομένων 20.737 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxQRnJRbmJ2ZlUxd3lSWWUtc3pEOHZiLU5ibE1tTUJ4bDNfcWp2ZXZJdHNtY2FRTkJ5Ui1feEUtV3NDTHBEa3kxeXoxMWxJYlZtOGp1RDY1aWJWelVpeHpnX0s5TzFyNXBfWVZ6NXNXMzB1Vkd4QXp2Z3JsRDVwMWdYSzJmWnl3QVpNSWQxS2s5eHM1eXJvWWJkOEVYQnlvZ1hDRFJWX05vTEQyVVUxeVVXRDNZTUMxQ1BHMnY2Zmt1MmExbkVUUy1nRQ?oc=5",
-      "source": "Reporter.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-25T14:07:32+00:00"
     },
     {
       "title": "Snappi: Πιθανή διαρροή δεδομένων 20.737 πελατών μετά από κυβερνοεπίθεση",
@@ -393,14 +203,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-24T14:30:00+00:00"
-    },
-    {
-      "title": "Hackers Plant Card-Skimming Loaders on 300+ Payment Pages, Including Tax and Social Security Portals",
-      "link": "https://thehackernews.com/2026/12/hackers-plant-card-skimming-loaders-on.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-24T14:09:37+00:00"
     },
     {
       "title": "KFC Japan warns of data breach affecting up to 17.45 million customers",
