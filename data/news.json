@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-26T18:10:58+00:00",
+  "updated": "2026-12-26T21:55:35+00:00",
   "failed_sources": [],
   "items": [
     {
@@ -9,6 +9,86 @@
       "tag": "news",
       "lang": "en",
       "published": "2027-02-09T16:00:00+00:00"
+    },
+    {
+      "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη - Χάκερς απέκτησαν στοιχεία πελατών",
+      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxNSEJoYk1ER1dpZ2pNTFFFZWhaTUxHRDRHRW9tbDJhdWtQTGNYNXREU2J4UzJZNW01WDl2eHRXbWhGNFZkYTRCRm5feGdoMTFkQVMyMWFMQ2ZLbDVBWnpNNkpCbXdNRjNMSXd2MlZ6MEUwT3dGZlFBbGVZazRjYU95S0xWcXdxRXpSWEUtemg0b1NUYmlDZWJmV0c2YV95ZGpaZFpF0gGoAUFVX3lxTE41ZlcyVzlrbXRsU1RhZjZ2dk1CaXJEakhtU0V1cTdocXZJWG5USDdBS2xPbFREVjN3cmJ4Wms0MnBkcGpJb3dOaW11MnRVMEJ0RWRkeE10N3VvU3F0ZFZuQ0E0RUN5SmoxRVNrTThRdVY5NWtNR0ZtUnVBd1JnUFdtYWlsVFN5LVdGcTJ5eENaTEtBQ0xhUGluX1BJUUo2VEhHVjNHNV85Zw?oc=5",
+      "source": "Zougla",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T21:15:32+00:00"
+    },
+    {
+      "title": "Ιταλία: Κυβερνοεπίθεση στη Nexi – Υποκλάπηκαν στοιχεία καρτών που αφορούν 42.000 συναλλαγές",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxQem9yNzhVQUhUbm1reUJBU201d0R6TjM4elhhTFlIT0g4MHZ0Z1NDRVNxd0RtcUdVSVVEV2Y1S0xEZVRvbEdMVTVQd0NNNjl4YXJoaDIwejY5aHVwYm9IUWVfOEJ5ZWNCTUJMTkhYQlozcW11RzNHd2ZlUFV0ek8tcTlIRHk1a0dZeTlrbW1pOTRRc3dId2IwaXYwV0V0SDlRWGlkZ3R2VUlpMkJ6OEFyenFGQ3l0YXPSAbwBQVVfeXFMTzRwQmlXQjBJTmgzdmxnT2s3ZWVZMW9HTXVQMktEZkFVTk05S0JHTWlFTEtTLTBodE10TzF1UTE1bFBkQl9EeDVEV1ZKLWxoX19UT2o4dU5ZTl92djFCc3JFRFNhVnVKNWdzUmxQOHI2ZzBvSGF0SS05ZW83UGJfYmw5c0IyMnUzRWp1cHIwQVVqR1RFR0NJUWV0c2ZMRGpuUU1fdkN2QlJjZEl2YWZsNzVJVGhwQXFzOGdJQ0w?oc=5",
+      "source": "Liberal.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T21:00:51+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στον Σκλαβενίτη: Εκτέθηκαν προσωπικά δεδομένα ακόμη και πελατών που είχαν να ψωνίσουν ηλεκτρονικά χρόνια",
+      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxQUl9XSFhSWU8wakhMcVZuSDZqX3MwQXA2ZjF6QVJMTkQyY19oZU1VbkF6MFFCZUgwbXI1Z2VFMXZIZGU0ZUQ4RHk2VVVQZ05Ed0hRdXhIUk1ET01hdGJSZWZyQ1VlcUlRU05zcFFXUGhLUkQxMGdpYWxxdWJndGhFVGk2SmQ2RHp0R1hrNDM0d1FxbDY1dUpxaUttZU1wTUJUOHNqYlNtQzI1T2FTZVNZOWNkS2lrS2pLSHpJSjVyX3haeVVvbnVmVmt2YUw5UDl0emQwTnM1ZzZBVUhiUE12cjBwdzV3RDBMblQ0Z0NKM3JGak84?oc=5",
+      "source": "Cibum",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T20:10:48+00:00"
+    },
+    {
+      "title": "Σκλαβενίτης: Νέα κυβερνοεπίθεση στο e-shop – Τι πρέπει να προσέχουν οι πελάτες",
+      "link": "https://news.google.com/rss/articles/CBMigAFBVV95cUxQRnZCUFVJRVFlNm1PcEYxNHlmal8zejJBNFJoUi1VU0ZjWmptc0JJWkFqcEZrTm1XOVBzaUFEV1ZBZWI4TzdhaW9FbnRCY3dIVUFvcTMwQjI0SHJpV0lCWkc2bmsyNUZFTmNJYUxWaUhXMU9ndUtKRnVnd1g2ZUktWg?oc=5",
+      "source": "VimaOnline.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T20:08:32+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση με AI σε κεντρική τράπεζα και μετακόμιση της UBS στο Μαϊάμι;",
+      "link": "https://news.google.com/rss/articles/CBMiywFBVV95cUxOMmxWTTVaMXV5R21UdTh3U2lDLVFLMTJMeU9JdEtYYlJRZmVXcnlIemgxY085MzVwWXJaRHU1akVpNkNUV1B4QmpfTEhqejBSMUYwNGgzTjJkaU5yMnZDV0duMWVvbnFtR2p2RWR3dEh0Q08xdHhGbUxOS0ZYZGZVZjFtQ3Q5WHpFT2FRSktHSTlXajlTRktacm5EZzBuazhFd1NSSWVvbUtOaFBRanFRYW42aXlWZE1felBIZEg1ckhFWFN6OEVNRkcwZw?oc=5",
+      "source": "Moneyreview.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T20:04:48+00:00"
+    },
+    {
+      "title": "Nexi: Διαρροή στοιχείων από 42.000 συναλλαγές μετά από κυβερνοεπίθεση",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPWkREVEZKeXoxY3Nvd3AyT0VtbWJxNnZCVGk3SXR6NlI0NTJzSnNJb3ZDTE9MOVJLOU5PZTNSVU5zR3BXZUtuQ2o3a1YyRklUdEl1cnE5d0RmcjBFbTVuWjhXdDFuVTNZQ0FFS2pqelZxb2N0RmNUR0lVZF8xRzFkaWVpY2JXS1Nva1lWM0Nhb3EyR0tpQW5aU2RDc25CZ2VDTEhfYnU2Y2ZpQndUVHlIS1J2UV9JSGRkYlQtT2tuMA?oc=5",
+      "source": "PowerGame",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T19:30:33+00:00"
+    },
+    {
+      "title": "TCP RCE: Δημόσιο exploit δίνει root σε παλιούς διακομιστές Linux – Τι να ελέγξετε",
+      "link": "https://www.secnews.gr/762159/tcp-rce-linux-exploit-root/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-26T18:59:26+00:00"
+    },
+    {
+      "title": "Σκλαβενίτης: Ποια στοιχεία πελατών επηρεάστηκαν από την κυβερνοεπίθεση στο e-shop",
+      "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxNdy1vQjZEaTg3eElfZlBZaUlCT2FrZDhEYWZKZWhFRlc2QW9tUkdNQlJuQkhKVGVjNVNfMFNRVmJPTXo5VDRKQ292TGVXMGFfZTlPZlBxRG9TVWZfcVRkTk00LTRwTERaRlA0enNpODJhWkxaVExsQ24taWh5eFMzNXRrZDQ5RHgtMWoxT3k4UHhDZ05Xdi1fdkJHSDQ3ZHlRV3NVRXNVeThtc1haQzBHYlFzVU9ZdFlVZHpN0gG2AUFVX3lxTE5rWlVMaXJjc3dqUHZnY1dVWTBFNjQ1Wk9Ec2dkd0o0V0JfVTlMR1dYcWt1TE1FNTJRVXcxUHY1SmU3aFVMNG91SzFYTG1nR0dCYkpsb0JXaWZQdlJxMkpfNnZRUWt3U0cyek9FYzFvTHA5M3ZtLWJ4MXhzWElLcGZ5c0wwXzd1MThpdm9BT1loZnpqRFZ4T3NjaDk2X0Q4QWV0LWk5eTAtVmdNbFZTS2g0M3MzTDZ3?oc=5",
+      "source": "Ethnos",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T18:55:00+00:00"
+    },
+    {
+      "title": "Περιορισμένης έκτασης κυβερνοεπίθεση δέχθηκε η εταιρεία ΣΚΛΑΒΕΝΙΤΗΣ",
+      "link": "https://news.google.com/rss/articles/CBMisAFBVV95cUxQYWZzZzNlVDRGQzhnZU1ESmFPS1lzdHVLRllrbWpmWE93SFZiWHRVQ09CbC1fTER4dDNDdHpwai1HY2JwR1hKMHJxUVJydmRMLU9hWHQtdXlYb2czVUtteS01X05SVUNmNHdrcHlrM1dOT2Rvcm1VLVNudzd0VG16bzh0MElxc0JqVzJhTV9UT2xjRDRpS1Nsb1htOUVZX2toYkFXelJMam5lN1JyU20xQg?oc=5",
+      "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T18:15:20+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση σε κεντρική τράπεζα και η UBS στο Μαϊάμι - Τα 10 ανατρεπτικά σενάρια της Syz για το 2027",
+      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNcUhLc3FINjVTaHJkOENlZ3JaYnU3VUtvcGpyQU9zXzhkanpaZlJadjg0aVVMbjZ5Ri1oRTUyaDRVUTFZeXBZYkxxQUhEY09ObFJTSzE1VTU0eUEtRzM2cFpIcWo5c3M5OFUyMk9WbEtFc0xlczlOdmZuNS1YdW5KNzl4cFNoeEtKa1JjUC03OHVXZllTaDdsd3l2b1l4MlpLRU9HaUE4Mjk3NEIyWW9KaGRkMS1QSnk3UHNiS9IBwgFBVV95cUxPaDRJZnByV0RvbndrWGxBMXYwVmJncnFyZWZwalRBUkxNUTNHWWxxZnlsVWkyYnFfSzlaS2gtam9DbWdDQ1lUYlFFcVRLRVc2UmU2NmhuNG9DZG9DbExITFRHVFhZN2pzM1dJdmlvd09DZVhHS3Buck5xbmFRbENPdWdoa0V2b1BiVkNwWnAtWjRaanllVHQxbjlHNzU5bHZJZ1hZN19XTC1ja1Z4N08xRVdkMk9iTkRVcnAwLUpwUXBiUQ?oc=5",
+      "source": "Liberal.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T18:06:43+00:00"
     },
     {
       "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη εξέθεσε ονόματα, τηλέφωνα και email πελατών",
@@ -35,12 +115,12 @@
       "published": "2026-12-26T17:14:26+00:00"
     },
     {
-      "title": "Δεύτερη κυβερνοεπίθεση στον Σκλαβενίτη μέσα σε έξι ημέρες – Ποια στοιχεία εκτέθηκαν",
-      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYllsNlI5SWpudTk1ZWVud0JBQ0tfYWRFM2tJZ2ExUmtETTM1dVVId0NBS1Jndk1mMmJqTEEzNlJMaUNpMVpNcWJMdjRYUDJZX0RiRk9GUFlfZDdMNGdQTmJPNXdoMDdRajVoX05kel9kcU1KdXJSdEdqb25qQ0VqSnJ4N0JsUm44NXpjNExGcDkxZHlGcWJTU1VzX1FGMUhyUWNKZ1BwQWtZczUzU0VFakNzam5xSUlnb2xCdUl4bFY?oc=5",
-      "source": "CNN.gr",
+      "title": "Νέα κυβερνοεπίθεση στην αλυσίδα σούπερ μάρκετ Σκλαβενίτης",
+      "link": "https://news.google.com/rss/articles/CBMi0gJBVV95cUxPS05FQzRrQlk5UjNyWjkwcVRRSFEzbVQ1ZXVzNHFzTXVzZmFPaEZrQS1ENFliU2FJLTlhQjhoQ244M1ZTd2gzakhZazFiT3ktX2FhOExZdmJqNm8zWDAtSThWSThGMWU0WnRQSWNMNlFYeUdnajdjRml0blFhaHM0anFQM3dGVkZyaFRsak5WR1RWVjFycFROWkNpV3NpdW1VUklfQlQxY0N1TFhSWDNlczJPd0JQOG1wakZOeGM3T3NKTXJzYTd5VDk0aGxhSDVqX0w0ZW5TeFpUUVk2Y1pzNllCSjNSckdhVkt3NW4tckp3ajNIVV85RGl4cFlWMU0ydl9ud3psVTFmd3diZVZEOUZodGdnRlQwSjdaVDYzT3RVLWVhZF9HOThJRTN3Z3d4Nk1SVVJSOTFwUU9GMjdlUzBmNmdrUlFyZlpSRmp2TWpnUQ?oc=5",
+      "source": "Sofokleous10.gr",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-26T17:13:31+00:00"
+      "published": "2026-12-26T17:13:00+00:00"
     },
     {
       "title": "Apache MINA SSHD: Έξι ευπάθειες, δύο κρίσιμες για αυθεντικοποίηση – Αναβαθμίστε σε 2.21.0",
@@ -65,14 +145,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-26T16:49:38+00:00"
-    },
-    {
-      "title": "Σκλαβενίτης: Νέα κυβερνοεπίθεση, αυτή τη φορά σε στοιχεία πελατών – Τι πρέπει να προσέξετε",
-      "link": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPcDJIUTVTT1RyNkF5SHViTzI3dUpueUxWTkhDci05QlhoVmxQWGVuRFBCaXY3M0ZfS09ObEZ3eVZ3Q1NxQS1MdTBfNjA0QlJTZUVDZnVKd05kWDJDWHhyRS1jWWV5Qk5SSm1YSlVTYWtlZ3UySzVHYVAtZWRFeFUtUEp6NUZHUVRGSXRhc093RG1Ud01YeXJRanFVcDZqOW42QVZVanRKWVZpam9HRHU3eUwzdU1tNWZOeVcxdW1ZS2tjbkFtakZnaHZxODU1MG8?oc=5",
-      "source": "η ναυτεμπορικη",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T16:45:43+00:00"
     },
     {
       "title": "Σκλαβενίτης: «Έπεσε» το e-shop, μετά από κυβερνοεπίθεση, διέρρευσαν στοιχεία πελατών - Τι λέει η εταιρεία",
@@ -101,7 +173,7 @@
     {
       "title": "Σκλαβενίτης: Δεύτερη κυβερνοεπίθεση μέσα σε λίγες ημέρες – Τι αναφέρει η εταιρεία",
       "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxOdHFRX3Fsck5vU2ZxT3NRUjNaMTJEamJVOEJfRVBzbFZmdWZrZ2duTG5WQVpmM3AtS0NNVUlTZXFqTkVpTk9jeFJpeXlYZkViZlFWQU5HVzJ0SnVkZzUwWW50RnQzeVhXNXhXVWl4X2szUFIzaVZPR0pqb1pTeGlPTG5BZ1dGZ3NWSWZycnBEdzdyUXNpTkJ6LU1lbVJ3TTdOS1FSS0tqYlF5ekhwM3RYRk53T1gxUWRKU0o2WVk1bjdfam9WRHZpR1FxNzJoRlJCU3otS9IB2gFBVV95cUxPbVpuNzlCdkNrWXc2bFlQOUVNRG1qWEh4ZTFzb25nTTc5T213UFNid1hKeUU4aXlyX3ZadnNMSHB1UzBUOW91VnYtSlFzdEdhNWhKTnlmLUxDQXNZcFJNZldoX09SbWlvWDQxWFVaUW1xVjRpVlc2ZkZCNkotdWRmY3ZkMUxOUEVVdEZwRVVBcUUwN1pMZ2Q4UFR6aUVqTnctMTBnSkJESnRneHg3YlJOYk91QklNejFVNGlIR2o4b2RrMFhRMDBJanhjaHdXcDJ3ZEpJaWYxQXpmdw?oc=5",
-      "source": "In.gr",
+      "source": "in.gr",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-26T16:26:35+00:00"
@@ -113,30 +185,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-26T16:26:02+00:00"
-    },
-    {
-      "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη – Πρόσβαση χάκερ σε προσωπικά δεδομένα πελατών",
-      "link": "https://news.google.com/rss/articles/CBMioAFBVV95cUxNUTdQcWVZbEZHSnctWF9HMTJ4TmFRTExvSENJNEs0TE1DWVpsemVyeWRqNDlybXFSRXhUVUVNUGcybmxpekNDMzNBaGJheU1zNnV1bG02cGdLN2tiS1NPYVBWQ0wxWjlSckxVcWxyX3ZYN3ZvbUhlZjZtMWh3LW9PdjdDRm9GVElWcTl4R1hkMGpsWEREeWdhTUM5TzZBUTB60gGoAUFVX3lxTE5heFg3eDFVbUQ0b0FaZFp0RXJ0NHBCQzROMHVPbThuVENlVG04ZXp5YldJTzFmNFhYWGhuakVMY2V6TXk2LWpNR25tbG42RDdwQ3F5cksyMGZKVlB4eHlYNHlRZFJVS2haeURtVHNwNlY2SFNyM3Z5THN0bWZQaXJyQ1k5cVh2Mmc2TnllRTRrV0V0RkxTbjd4SlVTWnVmYUN4NDFEdzFueg?oc=5",
-      "source": "pelop.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T16:25:01+00:00"
-    },
-    {
-      "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη: Διέρρευσαν στοιχεία πελατών του e-shop – Προειδοποίηση για απάτες σε SMS, Viber & email",
-      "link": "https://news.google.com/rss/articles/CBMi2AFBVV95cUxQd3NyMWFEVGdBenFDWkVnSkFObGh4Qnc5TE4tTW02UzNxY3A4QldiYWJFZ2lJZHI2U0N5Vk5QMm5oSU5JbEJnVVVJdExsNURzMDh3WjFDN2tWazJvM1dKV0Z4MjFWSVFfbVJHc3JQbXp6YlVpeHg5bGM1OXJVOEU3RWIyd2pyay1vZ09kY1dONFlZZEVzakZnWU0zZGl2VnQtaGx0Y0lRYUhWN21GUmduZFZzMjhxQUR4VjFrcEhCMm51Yl90YW5kb3dXTmxoUUVyMzNXcGdWcFY?oc=5",
-      "source": "Thriassio.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T16:24:17+00:00"
-    },
-    {
-      "title": "Δεύτερη κυβερνοεπίθεση μέσα σε λίγες ημέρες στον Σκλαβενίτη: Διέρρευσαν προσωπικά δεδομένα πελατών",
-      "link": "https://news.google.com/rss/articles/CBMi2gJBVV95cUxQMlFHa0FRWDctbExYVjRuN04wRFN2ZEJReTNEZWRUUmVDUHJlc2pVM2pVa1hNcXFoU3FZUlV5aGYtYXpEWGJ3YUZlNnFKbFh3R0ZUdTRWQzlwY0hjVjV3eDNZYVkyVzBZTkxhYVVBZnY3NHVTR0M3ZWVLZ2hFcFZVNUJoV0JDNGxNMU9PWERDSUJZekRXYWxPWWFMd3hTNGFRM0tjMTM1MFVrSGlXcFY5cUt3TUJTak42aUxRejRWY3ZwR0VoTC1Mb0I5dkpHRnExd0VDenpiS0F6UFdnb0pMYUkwLVhrRjRDZUNtVXg5ZDRiWTAtSy1LWjdibFZ2YzVMZVREbXZ4d18yb01DS0tNTUVTdzZlRVF2RFBUWmN1QzN5Mnk0R0U3cVVSaWhua01EbmczVnJ3N1QxWUxESGlDYjBaMU10V0sxZWt0cng0anRrUFV3REhUcU9n?oc=5",
-      "source": "ANT1 TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T16:22:50+00:00"
     },
     {
       "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη",
@@ -155,6 +203,22 @@
       "published": "2026-12-26T16:17:03+00:00"
     },
     {
+      "title": "Δεύτερη κυβερνοεπίθεση στον Σκλαβενίτη μέσα σε έξι ημέρες – Ποια στοιχεία εκτέθηκαν",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPYllsNlI5SWpudTk1ZWVud0JBQ0tfYWRFM2tJZ2ExUmtETTM1dVVId0NBS1Jndk1mMmJqTEEzNlJMaUNpMVpNcWJMdjRYUDJZX0RiRk9GUFlfZDdMNGdQTmJPNXdoMDdRajVoX05kel9kcU1KdXJSdEdqb25qQ0VqSnJ4N0JsUm44NXpjNExGcDkxZHlGcWJTU1VzX1FGMUhyUWNKZ1BwQWtZczUzU0VFakNzam5xSUlnb2xCdUl4bFY?oc=5",
+      "source": "CNN.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T16:12:00+00:00"
+    },
+    {
+      "title": "Σκλαβενίτης: Δύο κυβερνοεπιθέσεις μέσα σε λίγες ημέρες - Ποια στοιχεία πελατών εκτέθηκαν, τι να προσέξετε",
+      "link": "https://news.google.com/rss/articles/CBMi4gFBVV95cUxNNVJyZjlUdGdtUW9yUDNOaDlNTU5qVGt5LWVqSUlNbXVCRm10eFFmUlc4Vk04N0JiNzJ0RzNDWXFLb1pGUGc5Q3FZVWZqa3pOVy1JSXJPMWpWcGlTM0ctQlF4X3VLSjhCMnpUSTgwVEM5WFM5U3k3UHRKUXRId1FwWW5CbXMwa29fWnVTY2JxaUNMZGdjNzFSZFB0N2RYOFFWU0EtQVRrRWZVTkRtc2pDclFESVdsSGdpZ0RsWlI4Q0tjSGc5aU5CcEJEZVcxRTBBN1dxa1g3UW1kdzFnQmoyY1Vn?oc=5",
+      "source": "Capital.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-26T16:03:51+00:00"
+    },
+    {
       "title": "Κυβερνοεπίθεση στον Σκλαβενίτη: Χάκερ απέκτησαν προσωπικά στοιχεία πελατών – Τι ανακοίνωσε η εταιρεία",
       "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxPaHd6RC1PYzJHYXhaNmtKcTdRUUxWZWpHWUVoR2FCS2ZhVHlUSVA3Ny1zRDRuWGpCRkVXdC0wWWxHeGxrcHBoc05NMXFXNGFVTGZKbTNFVVN2clhqbnlFZ19BV2M4alkwWTdxdFI5N0R0bE5RNE8xN0RqZVhxbmE0b2l2Sjc5R0hiUk5rZ2oyamJQemdzTFV0RndrUmpHR1dDVHlmUVJWRjJQT3VUOURMZVFTTkNYbmw3OTJuWnNfZWhSS0IydEVYeThlZkVBRFhN0gHWAUFVX3lxTE5tb3pSeVVkMndZU3pwamNLR1NRaDJELVhfV1FWeEJuNnNIOVpKTkZuNy1mX3pmMGJaWUkxWDQ1elFyQ3BHOVI1WnZlOXM5bnE1bUp4Tm5YQWh3UW1reENINXg3YzJ5NVFSeTd0VlZZN1VCLVlrcjdmN1hERkJDM2lrYUdoLWx0bE41Sk9PT3RpVEo1ODNNbGRhRDZjSno5bVk4TEczS2RSX2poQ3V0MGZ4ek4za1lISEFkVkdiT0ZWNERfb2NvTWZUWFBGdEpuSHF4eHZsZEE?oc=5",
       "source": "Reader.gr",
@@ -163,68 +227,12 @@
       "published": "2026-12-26T15:57:32+00:00"
     },
     {
-      "title": "Σκλαβενίτης: Δύο κυβερνοεπιθέσεις μέσα σε λίγες ημέρες - Ποια στοιχεία πελατών εκτέθηκαν, τι να προσέξετε",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV3JESnF3MExQaXpBZ2g3S2taNDFYTTBfU0pscGNwNTFVNmtVVnNLZ1M3UEw3U05CZDRLcDJQYU02WGJ3VWc2c0tQSUEwcFVySno2d3FMRGpYeldubnFjZnhTQ09LeEVpUzJ4a2h2RGR5ejkzbVdzS2xyUXJ0ME9WcDZfVnRPeVFXRnQzX05xRWdNeWF2SVlTUDBUaXRZWGJ6OTl4Q2dxYm82N05Nd08wNi16WFZHUFY3QW13SlVncENsUnVha2xfV0hSazJwanFuaWNQdnloRkJKVWhubGfSAeoBQVVfeXFMTWhBTkFWbFBWUnlXeGdmV2pOSHBJV2Zac2c4d041UFAtN0NTMzl0OFhRSHhObHBVTkp2eURXR0xJYUVmd0daRk53eVJxOUdvaXR5ZWJVVGNsZ3FfY3g0UkNnV3lvM0NrZEJ4TW41R2JaUjk1OFNGUkJKaHJsb0p6RjVoSGFsYldrd3JjY3ZwNDVia3JobHVNZ2NUUktVdlM2enVKZEhPai1YWXZ6dlJ2aURhRWRqMnI5dDFmeFdwbENlYkpqanktU1hvVlhZWWdlTldKbGhKWEk4bVI2ZWlzR2dWNzZqemVKVzRR?oc=5",
-      "source": "The TOC",
+      "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη, οι χάκερ απέκτησαν πρόσβαση σε στοιχεία πελατών",
+      "link": "https://news.google.com/rss/articles/CBMizgFBVV95cUxQdE9QaF8wQ2lNaFZJcmhmTWt4ZFIxN3B2UmFxNTNQRHQ3QWx5T1lOSzlLcThMNURLeUdDWEMyaGhlRFluSk9pUHcxUkYtX0s4c3JnZnJDdjg0SXdTRnd1RkF1Q0N5Qy10cjNJNzBOSEVLREpNMnFld2t2QTJxbFgycUYtaDMxNWR4b2cxZHRyNWdzcXUwdC02blItWkxGRXl5eGZaNzg4ZlE1TjY0elRtSWVYUkxMa0hTY053VjNQY2p2ZDFrbVJ5bXlYWm9HUQ?oc=5",
+      "source": "Newsbeast",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-26T15:53:00+00:00"
-    },
-    {
-      "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη – Ποια στοιχεία πελατών επηρεάστηκαν | Το Κουτί της Πανδώρας",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxOYWJLUFpyV1FqQWdvRi11MlhiamZfT2R4VlI2b2VkdTRUUGpOR1dZLUV0cHVXdlJXVnlFcFZ1bkVFZXM4Unh6YlpVMVVoc2pXSEhVcW43SklSV3pEa0JQZnU0MzlEdkJGdjgyUWZJVE9JaEI1VFFjbUU3bThsVVNyVjJsZ2JFeW1IU1RPbnpGNHIycTBHajd1d1Y5cFFtRXVXYmJnWWpPYVlMdHdTN3fSAbMBQVVfeXFMUGlSSzdDM1FwQjIzeUZUNnNpNWpEMHVadUtIVTRydFlRUmQ1LWxnX01qM0NjaVNHdnYtY1paZUtGMThzSUc4ZGxIOHpfT3lEWGxXbW5helZfX0pUOEdWR1Fna1VxMFBRcjFJZEpQOHQyZUV4VzV0eHFkeVZmc2tIOGtvTTR6cXJUaXlsQXdxbnUxZkFaUXZkVmRWenducy1BQlBtdWlyZUlQWEhQbHZfSld6R2s?oc=5",
-      "source": "Το Κουτί της Πανδώρας",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T15:49:58+00:00"
-    },
-    {
-      "title": "Νέα κυβερνοεπίθεση στον Σκλαβενίτη – Στο στόχαστρο στοιχεία πελατών στο sklavenitis.gr",
-      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxPTFpuVGZFQnBldGV0QmRjNVpUNTBTdUl6a2ZWakNRQXUzaUx0V2doTTRSYzJUZW1UNms3dDFiWWgzRFlUZHBNc2Q0bFJqcXNueDB2UC1YLUNnT1BxZmNEUnNJdW9Mb1NjOVRVcjN0Q1A5YVJ1c2x4bVlEblFTMHZJQ21Ca0FnN0V4am51UHFmbU0xYkNkQmZpemVhaGpUNXFPRGJvSElrcXFoVk9JRWQ0VUltRDNydERON19PXzFpaHMyTWM?oc=5",
-      "source": "Η Εφημερίδα των Συντακτών",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T15:48:31+00:00"
-    },
-    {
-      "title": "Νέα κυβερνοεπίθεση στα σούπερ μάρκετ Σκλαβενίτης – Η ανακοίνωση της εταιρείας",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNME40Y3RlY25sdHl5MnJFcmFJUng5YnJKTlZRb05VSjhjTmRIbEk5NlNZMjhaWW1RYUdVeUlQOGhCR2lkWTBsQ21Ob1FPUzlkbDlkUkFZZTVubkxJVlo4QzM0Y0xiU241LTUwWlU2MHltVko2dThXSXViYTN6eEN1LTIzMExwUXZCanZtNEZmakJESjJVVUd3ZTVIUkFrOVBTUzZ4dUtHblpDOHJlVm9Pc0M3WnVGSUtFY0lQSFFGQ3BPZjY2bm5JY0tNY2c5T0sxOUUxcE9zYw?oc=5",
-      "source": "Αθήνα 9,84",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T15:46:35+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στο e-shop του Σκλαβενίτη: Οι χάκερς απέκτησαν πρόσβαση σε στοιχεία πελατών, τι λέει η εταιρεία",
-      "link": "https://news.google.com/rss/articles/CBMi_gFBVV95cUxNUzkzZHNzdkhKWC1UUlEzRG40YXRtd3Q2S1U0UlF2WkZDMllZQ0phdjZYRnZ4akNKMmVGVGxXbDZUR2J0WTVuc3hpU0NlbGJhcFJGLWpfZzFRWjJJR2lFYUZ1REJOdmt5RUI4b1hrX0RLelZFLUx0LURfRVViN0FpQURvUjBmTFZXZzRwcGU2b3AxMnpJZ3F3aTBhZkFNbDJnOTZlblN4NFp0eS1RQ2NNMDJ3NzlLZGlsbXRsa3JSVmp6V04zSklodGhxMEdnSUFIbDVsRGtkdkc3VUJKZlFCMVlrOVcwazNJZUM2Uno1b08tTk9HLWVZbjRlclRuQdIB_gFBVV95cUxNUzkzZHNzdkhKWC1UUlEzRG40YXRtd3Q2S1U0UlF2WkZDMllZQ0phdjZYRnZ4akNKMmVGVGxXbDZUR2J0WTVuc3hpU0NlbGJhcFJGLWpfZzFRWjJJR2lFYUZ1REJOdmt5RUI4b1hrX0RLelZFLUx0LURfRVViN0FpQURvUjBmTFZXZzRwcGU2b3AxMnpJZ3F3aTBhZkFNbDJnOTZlblN4NFp0eS1RQ2NNMDJ3NzlLZGlsbXRsa3JSVmp6V04zSklodGhxMEdnSUFIbDVsRGtkdkc3VUJKZlFCMVlrOVcwazNJZUM2Uno1b08tTk9HLWVZbjRlclRuQQ?oc=5",
-      "source": "Athens Voice",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T15:46:00+00:00"
-    },
-    {
-      "title": "Σκλαβενίτης: Νέα κυβερνοεπίθεση, αυτή τη φορά στο e-shop - Ποια δεδομένα πελατών εκτέθηκαν",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxQSFR0Q1IyQXFVYTUzeXhDRHUyc1pLbnphMWpWV2NvQllidF9fcExyejNCN09KanBBa1pqaEhIMFMtOUlTY2NqYXFzWVQxbVM4bFVCdmdfX3prMDU0UzNJSlEyQ0NzbG5EY29mVUdJNDVBSjg3WjUtSnZsb1JNZ2VzRGlIX0xweTUzckxZeDFWRVZwTjdxRUt5SXBzSV96LXA2T2FvSXZDc1RzQ0VUNzZfVUlRLVVQZktmSnBYRTRmcVpoUdIBvAFBVV95cUxOaDhIUHB2ZFBmMGxNLXp4WFNEcDZjMjNfUU4wQTBZNWpIeXRWM2pvOGduTlJzcnlHNDZUVEtlNFpNM25yMWcwNUw2eFRWV3BwQ3JhVDVZNXZydkFDNmRuRFlXLUlQbjFJdktYLTZIQmlrTVdILWtMQmswelZiNVNtcEhfRzktSFE1N2tvU3dqTzB0NHZaSmQxM25jSnlqcGF1dTAySUFEUFNxUVdPVndnTWxaRjFKaDJaNlFtRQ?oc=5",
-      "source": "Ethnos",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T15:44:08+00:00"
-    },
-    {
-      "title": "Δεύτερη κυβερνοεπίθεση μέσα σε λίγες ημέρες στον Σκλαβενίτη- Διέρρευσαν δεδομένα πελατών",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxNQXU1Q2hOc3BSeTB6S2psNHRoS0x2YXpXTXNlc1JiMGRTZktmcU1MMzhZMFZtNUxSQnpXb3dNdjF1Qjk4Mzh5RWVBOElaaXlUTGo5OC1oTm1yQzdCaGpTNFA1SHJfc2N4TVJWYWh6N3dVUVZNYzZObE4zaGNyWEFOZkVKclNDQlhjSFpTaHZaOTc5bDhVYVJvX2x0WGlhZFIxYmdWaHdOaw?oc=5",
-      "source": "Parallaxi",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T15:44:01+00:00"
-    },
-    {
-      "title": "Σκλαβενίτης: Δεύτερη κυβερνοεπίθεση μέσα σε έξι ημέρες – Ποια στοιχεία πελατών διέρρευσαν",
-      "link": "https://news.google.com/rss/articles/CBMivAFBVV95cUxNdHBSa1h3QjJGSkNhQUxvbG9pRDV5MVIzMlNncHZfM1YxdVZHUU01OGNqMzIxRTJBRkdSb2NmbWVIYzVVVVZjQWtLT1B2TjVkYl8wOVcwUzFXdDgtZDBPN2VkV0I4OWFjU2VmcWlWTl8tSjQ1LUg2d251VHFKRXhGeHdpM0l3cXBhVXJMamdoeG9VNlF4SUtBOGpLbmhjNVduQUVRU3QwSjNiemVLRS1wRE5BZ0lqRk93LWU0QQ?oc=5",
-      "source": "Ημερησία",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-26T15:42:54+00:00"
+      "published": "2026-12-26T15:55:21+00:00"
     },
     {
       "title": "Coinbase confirms Christmas Day exploit after $80 million in crypto withdrawals",
@@ -337,14 +345,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-25T18:28:52+00:00"
-    },
-    {
-      "title": "Nexi: Κλάπηκαν στοιχεία καρτών και CVV σε 42.000 συναλλαγές – Τι να ελέγξετε",
-      "link": "https://www.secnews.gr/762052/nexi-klapi-stoicheia-karton-cvv/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-25T17:52:30+00:00"
     },
     {
       "title": "Hackers Exploit Coinbase Deposit Processing Bug to Steal Corporate Funds",
