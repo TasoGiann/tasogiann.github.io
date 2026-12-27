@@ -85,7 +85,8 @@
         if (data.updated) updatedEl.textContent = `Last update: ${ago(data.updated)}.`;
         if (data.updated === lastUpdated && items.length) return; // nothing new
         lastUpdated = data.updated;
-        items = data.items || [];
+        const cutoff = Date.now() + 2 * 3600e3;
+        items = (data.items || []).filter((i) => !i.published || new Date(i.published) <= cutoff);
         setLang(lang);
       })
       .catch(() => { if (!items.length) list.innerHTML = `<li class="muted">News feed unavailable right now.</li>`; });

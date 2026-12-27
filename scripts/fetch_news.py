@@ -8,7 +8,7 @@ import json
 import sys
 import urllib.request
 import xml.etree.ElementTree as ET
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from email.utils import parsedate_to_datetime
 from pathlib import Path
 
@@ -85,6 +85,8 @@ def fetch(name, tag, url, lang):
         dt = parse_date(text(e, "pubDate", "published", "updated", "date"))
         if not title or not link:
             continue
+        if dt and dt > datetime.now(timezone.utc) + timedelta(hours=2):
+            continue  # skip future-dated items (event announcements etc.)
         title = " ".join(title.split())
         source = name
         publisher = text(e, "source")  # Google News names the real outlet here
