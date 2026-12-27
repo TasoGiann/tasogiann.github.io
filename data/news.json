@@ -1,22 +1,158 @@
 {
-  "updated": "2026-12-27T16:16:06+00:00",
+  "updated": "2026-12-27T20:47:24+00:00",
   "failed_sources": [],
   "items": [
     {
-      "title": "Vodafone: Κυβερνοεπίθεση στη Βρετανία – Εκτέθηκαν προσωπικά και τραπεζικά δεδομένα χιλιάδων πελατών",
-      "link": "https://news.google.com/rss/articles/CBMitgFBVV95cUxQeEZvWE85ZjRQODBfbGtXa0NQek1ZSEZUY2NPUHNYSGlBSjZvbm1zaGE2a3ljdE0xNzJhTGo3ekgzYjdWazZwaEkyMi11bndMRDRVTUxYSURQMXZHSlRrWGNyam96d0l1MkRZdkxWN2QtSzdmZC1MTThIT0ZHT05oUVQ3ZTg4eEpUemphaWpSN2YweXpnaWE0NFBtVzN5T0d2QXZqNWludzJGZlVtRkhJb3RIYTA2UdIBuwFBVV95cUxPSnhlcFo1T203V2htb0ZUSEYxcWtYMkcwLVY5RFBKSnVGbm1USmVGcEh5YjNOM3VqZTd0MlRPRmo2RUJLbXBzVHA1RVkwQjZqM0pqN3R2OTF4SC1zX3ZmTmQ1LVFrNWRyVThsSGdoeVRzNF9WU2NhVHM5YWQwZVZzdkwwejc0ejZZYU9rcjE4MnVLNzdMczJXcEdWTG5kZmNXUWNablExb2hLWW5NNW9FYzZhT2xOUGxwYXBB?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
+      "title": "AirDrop: Zero-click επίθεση παρέκαμπτε το «Επαφές μόνο» (CVE-2026-114015) – Ενημέρωσε τώρα",
+      "link": "https://www.secnews.gr/761974/cve-2026-114015-airdrop-zero-click-iphone/",
+      "source": "SecNews",
+      "tag": "security",
       "lang": "el",
-      "published": "2026-12-27T15:42:23+00:00"
+      "published": "2026-12-27T20:33:12+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στη Vodafone: Συναγερμός για διαρροή δεδομένων έως και 25.000 συνδρομητών στη Βρετανία",
-      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQY2UxN3NXaUdzSkpTQmQ2SUVWaXYxZ2JMeVJlSkVxTVhzaEVPcmhiNm1xdUphSkZ4d1lITGtNcnpJcTFSMUlneU9kdXJOX0k3TVB6NzJCelhKdUExd3V5WHpsbnZ6b1RTamJ1a25pdUZzN2dSLVhDcnRrR1l6ZEN3bmdhN2JDeFRqblAwVElIVTJkVWJFb3o2aVFjME9NT0RqcndjSHBZX0lkQ3Zwa1ZpVzRKamstcGJTMlFodkNRT28yNmc2aWc0cEVURC1GX1I4TWdacTRUX0lUNjNpV0E?oc=5",
-      "source": "Dnews",
+      "title": "Coinbase: Χάκερ πήραν έως $86 εκατ. εταιρικά κεφάλαια – Τι σημαίνει για Έλληνες χρήστες",
+      "link": "https://www.secnews.gr/762050/coinbase-deposit-processing-bug-klopi/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-27T20:33:07+00:00"
+    },
+    {
+      "title": "ChatGPT: Οι 6 ρυθμίσεις ασφαλείας που πρέπει να ενεργοποιήσεις σήμερα",
+      "link": "https://www.secnews.gr/762245/chatgpt-6-rythmiseis-asfaleias/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-27T19:28:47+00:00"
+    },
+    {
+      "title": "YouTube: Τα νέα μηνύματα μπορεί να αποκαλύψουν ποιος είσαι – Άλλαξε αυτή τη ρύθμιση",
+      "link": "https://www.secnews.gr/762243/youtube-minymata-kanali-aporrito/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-27T19:28:03+00:00"
+    },
+    {
+      "title": "Electrolux: Στόχος κυβερνοεπίθεσης τα διαδικτυακά καταστήματα της Αυστραλίας",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxOV2hKRlVTdEthMHpDaW1MbzIzbFRTYllnUkY4M1VzZWJ6LVpfQlFhR0tRVnpwTnJuZDI2Ulk1N3c5ekJLWTV5VVpmcE1BSTBRLXpCMWRuX3lQbGMzMTlaMVROUFJGVUxvUFJ6MGpWb05nRWNwS3ZrRnNDUVp1T2VubzRnY3d5aF9zMkdKQkFnS2lSMTFoMlprNVJUTGF6MHNxQlY2YnVldWZuOXNFUjRqWlBvVF8?oc=5",
+      "source": "Οικονομικός Ταχυδρόμος",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-27T15:41:01+00:00"
+      "published": "2026-12-27T19:01:07+00:00"
+    },
+    {
+      "title": "Electrolux: Υποκλοπή καρτών σε 5 ηλεκτρονικά καταστήματα – 18.000 πελάτες",
+      "link": "https://www.secnews.gr/762235/electrolux-skimming-kartes-18000-pelates/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-27T18:59:08+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη Vodafone -Εκτέθηκαν τραπεζικά στοιχεία χιλιάδων πελατών",
+      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxNaEI1S0NEM1JidUV2a09Vd0pVTmRzZEpweXIzb2hXX21GTFdaZHNGSHdsOWtsT2h6XzNVZy1GeEMwNFEybmdCMm5URVlYZF9hUGhNUG9pbjJJYzgxYUlzcTMweFJra0QyXzVUa3ZrR3FFTGF5S2gzNWhxaWUtb004QV9FbU80M1dOMFhCOFFZN0dpVWJQckdMeXc3elBTRzJZRVlOSkQwemRHTUVtaWRGSFdwLUI?oc=5",
+      "source": "Aftodioikisi.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T18:45:13+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη Vodafone της Βρετανίας: Στα χέρια χάκερ προσωπικά και τραπεζικά δεδομένα",
+      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNYWo2QTk1cVZzM2NBLW83QXp4WTBkeWhqdHBvRllTcV84dHg1dU1yWmN1THlmZi1IY0RqMm1FenVhSjgwTUFEX1NlQnBkbmhISlphejNWSl9aN0FXNkF2UUFhV1l2ZFdweVhMX1ViaG12OHR4QjNXMnBNekN5Z0JYWWVRWlNCTWNDQWJsdnpnY29STl8zeU1fRGlSMzFMQXRLNEhyY0JFR1FJdlZra0I5NnlBUjRtdllVWEtUUngtWHBid08tcXfSAcsBQVVfeXFMT3hLWkhYcDdjUzFCaWF3NzBLRVpBTE12RE82SHpQZFNWVHNUSmNWdGJST19ybVREaEFybWZ0cm4yRTB5ZnRyLVd6eXhaSUFWY3o4OEptUm82c0RsdEtfb2tMMkR4bWFTTnhDcHlSWld0b2ZWWkZwRDh2TUN5MmZtcUowSWZvY3NjZjZlRXIzeXN4bVd6b2JlelV4UUJ0empMdTJGZmJMMkJJbkdjYTlFTzZ4VVJDSy0xWXNjSnZzSFRkSXBTclZndENMV2M?oc=5",
+      "source": "Reader.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T18:19:00+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη Bρετανία: Πλήγμα σε 25.000 συνδρομητές της Vodafone",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxNMXBpa2k3OFVnQ21WQXJwRnpsYkRBQ3JodGlhZE11cG45ZUpkSFZpMDFvY2JQNEFBSHdOZHpieEwwV1ZhMzRxOGk3WmtjTjFJcWIxaUFIajlEbDliYWRTWXA5dkVJWUtKU2dFemU3cGY5YW9remc1cTV5RF9aM2RLX3RtRHdGYjJlSDJEZzMyT0hDYVd6cEJkdkI1d01TdVpMbEUyUWRCVlFPd9IBrwFBVV95cUxQbkhMbU5VbU9fVzlESFVEdFRFRzBiUE93ZldhSU9QRFJHY0MwdHYyRWs4MHRQc0U4RERCY0czdE1FTGtEN0FtLVdENWtqV2NzSHYwUWNiaTNLODBtbDZ1TWpuZ2IzWUtHOXNIOFBXU09Oa0FqbW1hWFZDT09ndGlfWGQ3eE1JY3pNVnI1TTA0dEpQMkhUN0hjMmJnUjJEYkM3NjdpRnJ3aThxSnFvMWIw?oc=5",
+      "source": "In.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T18:13:24+00:00"
+    },
+    {
+      "title": "Βρετανία / Κυβερνοεπίθεση στη Vodafone - Στο στόχαστρο δεδομένα έως 25.000 πελατών",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxPMTFlSklXV0NrT3NQWEVQWFNxOFY3ZzZtSF9PR19WWkFpdFE4b0Y4cjRhcm11NThfRWVnb0Q5Q0JfSlF6VHR1RGpTd0w4SlBQbUNzS3RZVjJiY1BzRE9pdGgzbGhVeHlkNjRrM3Z3QXNPQW1oMDhKek5KM1NnRTFpU1kyVUhQbHdQMG9yTWd4dzVtR2JycjJSR1djNVhMczZ5VUIzWVpISQ?oc=5",
+      "source": "Avgi",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T18:11:23+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη βρετανική VodafoneThree με πρόσβαση σε πληροφορίες πελατών",
+      "link": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxOdFdhVVVqTEtkVEFRVTIyaXNrNFlEamFyZmtxd0gxUV85LWxJemduaXlTZHJKS1RMNW44eW5RMDM4bVF5ekhhdEx4eW5LbGgtNWdCSTAxSUlrWFh3eEh6Q0hnNVNiOEVZRW90NUhCTVk4OWFZRGhHRmdLekVTTmlkQlduVDMtUlVmYWVndl9kZzBMUUJ5b0ZDdG5uY2VIem14dnpVdm5TMnVFSFpVLXNoVGNlbmFSUWFQcmFTWFJqVFdMVGc?oc=5",
+      "source": "Euronews.com",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T18:02:46+00:00"
+    },
+    {
+      "title": "FreakHosting: Χάκερ αντέγραψαν ολόκληρη τη βάση πελατών – Τι να κάνετε",
+      "link": "https://www.secnews.gr/762227/freakhosting-paraviasi-dedomenon-pelaton/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-27T18:00:47+00:00"
+    },
+    {
+      "title": "Vodafone Βρετανίας: Κυβερνοεπίθεση με διαρροή δεδομένων έως 25.000 πελατών",
+      "link": "https://news.google.com/rss/articles/CBMiswFBVV95cUxOV1JGT2ZvWTNGOXlBWEEwd1ZMel9jU3NlZlN3ejhUejF4VDkteDZRTW4zNTVMS0FoS3lWcVllZExDTDN1d0lfdWtBSlRxc1Y5RkM1UFpOXzdlQmpWc1J6SFdGVTBkYkdVSElUODJLeEo0NzRBN0dXWVk0bHluWXBsVk82QnBGOEhFcUI4dWZ3enpjOUEycWNMU3FTUXIxZl94bEtaX1ptLUlGZnJ3V0s0R0ZiWdIBrgFBVV95cUxOWnhpWWZKa2VhOHZtR1UzSDN3c2VBRGhaQWFEUmRBLWhlM0lKeGRGblRWWi1vMllhblZLQzhZR1Z5bWJGeTV2OVMxQUFBYmdIN01tLXY5M2ZfUWZCNFFJbDhidWxodzBacGdkSlZOU1FLa1dVbDdPbW9CMGtsdk1yemFQLWI2RDNHMTFwX00wNFJ1WF9GZUhrWVdYVGZRTTg1V3d5cllfb0tSNU5JZ3c?oc=5",
+      "source": "Ethnos",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T17:50:00+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στη Vodafone Βρετανίας - Εκτέθηκαν προσωπικά και τραπεζικά στοιχεία χιλιάδων πελατών",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQbEJtZXNvQXZ3RmtfZzZ6Y0ZENERpYUg5SVhpSW9CaHRqdlBYLU1fS3ROa20zRG5PbTJhZzFLS3Rtd1B1bW04X3k0U0VaMHV0SzJ3elBDNFVKMVRfNjBSQlVmc0FubTItcUVleE9OSVMxS09QUVJRWmEzcXRCZjZPYldmWWdVNWNTdkhQNHByM29GbHEtcFUtZ2JMUTFIaXVwZ1ZLMy1RTUxmbnZjbHNIdDBQTkVPa2hXUnVwbGpQemVaVzdvRVZVM0owY3JtMHU5ZUNVUTIxc9IB4wFBVV95cUxQN2VGQ1lCYWVxMkIwSDlMdXlfTldSU1pYcHRKQi05c0V0ZFlqZDlfNHZVZHJTaGdpaHFGSFlSb1FrWVFoRnNYVVpMRkZNNEZYMmNBeGRvNEZMSFgwZ2V4UjRtRWJLeXdTLVp1eHRwMWpoYTFXQWl6NDdKZ043a0dlYzdvejBER2xrRWFJQWducnNIVjgzMENJWVlaUDlQRXJKeHB0RGJuS0toZE52bHVvUE9TMkdzdkp0QVUxRHBKYUpSd3JsTzF2d2dfNmdKVFJ2VTJFMm8yVTlfcGZYQmFnZnV1Yw?oc=5",
+      "source": "The TOC",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T17:45:00+00:00"
+    },
+    {
+      "title": "Coinbase: Κυβερνοεπίθεση στην πλατφόρμα κρυπτονομισμάτων, με λεία 80 εκατ. δολάρια",
+      "link": "https://news.google.com/rss/articles/CBMiugFBVV95cUxNQjAyaFpjeFhOeGs5SGRZVHlnUnBUN1VTLTJUbUYyU29fNmRtYkxEQmN4SlloY05jeVFKWFVyZmtsUFVLQVAzcVVTV0F0cHNyZUdqOGphd3duSHAxX2R0Y1V6bkJodHdnOVp5dmZ5c2ZHTmw0V2lXMDBDdHFaNHppSzI0QVMzdXlhYnNFR1ZHXzIwSWZsODJIRlRheDQ4UUloQjlKTVBlR2lnMUI5ZHVaOURKSDhxdjBad2fSAb8BQVVfeXFMTzBqSVpxak9wbVR4VUJkNVRDS09PLXRsWHZPNWJ4Yk5PUENzdUVxa0JKVmhpWTdVaDVkQlJSd2V3ZXhqTUtwdGxFNFFvclA3VGV6TTlManU1b1NTTEdXdzNadGhETUVsUXNpM3dURUNYQUdxaTZKeFhiYmNSTnc0dGZNNy00ZHNiRnk2YkZnVVlfM2x1OUNqZHpVNThGLTlzOTVSVUwwVG9PalVRb0FZVDFzeGkyc1NSUGwwVU44NU0?oc=5",
+      "source": "In.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T16:58:52+00:00"
+    },
+    {
+      "title": "Βρετανία: Κυβερνοεπίθεση στη Vodafone – Διέρρευσαν προσωπικά και τραπεζικά δεδομένα",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPcVVVOVNuTXhqX3RCWW9VNVU4WkplcEdHQ2xad1hmOFpXWDBjaWcxZm8yN0pheW1uOFExNk1GdFlwWHA5NjFQT0F2M21FS1I1MTlFbzVWQzR6X19vZnh5TTRtRTFSbUptRk5pTnFHZjJNN19jdjd5QW1Pa2s0NnlGdGpGQXg2YVZOWHZjdmZ6UTdfbi1GU0lLb2NQZUVNRGhUQ3doTW9lT01uY1IydHVwdDhIWENiM0RkZ1EwNk9jSdIBxAFBVV95cUxOX3oyR0QyZjU5aHg4b1FYU3NOc2RUbHJ1Nm5OYXdzT2VmcWtaUTlJNmdwaHlVRDBIWTQzM2MyZFljOG1SdnBwUVBVRC1mVlhkVHdqTHhaNEY5RURIcWxzU2tUeUdvbjJ0R3p1OUpaSXVfVWx3N3Zaell3MDVtamRTb1djZGZnUGVldWJ3djRYX0FQVmhsakd0eDlFUVhySVBaWWpvNXB6ZmxkYnV0SEJHOXlUTGJHS0JWN29sOHhxeDBCVS1N?oc=5",
+      "source": "ertnews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T16:58:00+00:00"
+    },
+    {
+      "title": "Vodafone / Κυβερνοεπίθεση στη Βρετανία – Συναγερμός για διαρροή δεδομένων έως και 25.000 πελατών",
+      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxPUDBYMndOVS1TNURlNVI0RFRVMXFFdVhKOG5rOTBqVHEwS0M5STlCVWZ6dElTWWZ6YkZXbFpIUlhFTmlCQUpwQVpqaUQ2c3lrUHpWSkZwMnJPSjB6SDVIMkI5dFN4VEFHZkN2XzlfSUZpZ29Fd0ROUHlfVzd5Z2Yzcjh3a21kZGctMDc0YVV1NzdudWtpUG42S0t6UWNkdWk4SWZJWkc0T01uMHp1Vk9oZW5wYTFrSlJ6T01lcFdXOA?oc=5",
+      "source": "tvxs.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T16:45:00+00:00"
+    },
+    {
+      "title": "Vodafone data breach exposes banking details of some UK customers",
+      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-27T16:40:59+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση και στη Vodafone UK παραμονές Χριστουγέννων",
+      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxNdFhndVpOYnJLRGZXUmItZjdTWjJPYlprRE9icjF0SmhfTGt4bXNLM1J1X0Z6SVNISTlWcVVGNDUyM0xtRUpUZEF2ZFJsT2xrclRMX044dWYxTGE5SXZ0WVFBMmJQcVhNWTk5djdyNFMxWVltTXZZenlVblNQNTZJX21rQ0VWckxnSlVBOGVfX2xianRS?oc=5",
+      "source": "mononews.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T16:35:09+00:00"
     },
     {
       "title": "Vodafone Βρετανίας: Διέρρευσαν τραπεζικά στοιχεία χιλιάδων πελατών μετά από κυβερνοεπίθεση",
@@ -35,6 +171,14 @@
       "published": "2026-12-27T15:37:46+00:00"
     },
     {
+      "title": "Κυβερνοεπίθεση στη Vodafone Βρετανίας: Χάκερ υπέκλεψαν προσωπικά και τραπεζικά στοιχεία πελατών",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQakZkQVFuS2hhc1FxbGhzeDZWblctNm1rU2tybVZEZHY4eWRCT1lfWDNaZmg0OWY5bE5tdVRTM3I0Y2pfRTdPZGk5M3NuN2tMNjI3aE1tS2FYSVltNjJueGQ2bEpVZkl2b3Z6WDFKOVEwbjM2TGJ6Xzl2bWRtdkpFOE1Hb3ZqUHd2UF91bU1EamdfRFBGX2ZEUHY1eXQ5T0hzdHBqTG0wTXdvYl9xQlNNWThkU1BfVnQwNUQteVFndWktMndwZDMxT0JNNFFqWUdWanNjRmZ1aU5vd0Jma2c?oc=5",
+      "source": "Newsbeast",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-27T15:37:40+00:00"
+    },
+    {
       "title": "Κυβερνοεπίθεση στη Vodafone Βρετανίας – Χάκερς υπέκλεψαν email, τραπεζικούς λογαριασμούς και χιλιάδες προσωπικά δεδομένα",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxNVFNMZmEyWTVuZlZrZFlLMzN4aDNBX19Ia3dETlpqcUg3d2d1VkVEMXkxMTBybjMzbHdoLWdaejhaTGdVUHl1S3hSbnFoX1pNMHB2SXNPalBhNHZRWGxPUXFoM0pCbVc2YzQxVTI1MFZTOWVTdzV5V25QWGhzcHJvY2N0M01JVUxWVUZxcC01MFBOeGNnWXY0N0czMmtIeEtxaWQ3ZFRrVzFXMHF2YkxlNEI0MC1YVmRWczcwNi1wdUFVTmZhUHBVVUJ4YmRpdkhzazdkY05oZjY0cmhCM0dZNWhVUjItdk9VV0VYMERB0gHzAUFVX3lxTFBkMy1uZ3pkRThXYjFZU0hEV3VUcVpGLWhWTTNfZ3hrS09rMmxqUFk2bGg0SGl2amJ0UUJDcFMxYlI3RkpTM3FnMmNCMXFkZ2xhbm1mSFRDX3lXQThldEdDdnUzVnNGVHZZbW40VnV5eDl2cW1wb19Sc2dwS28ybEtwVUEwaVhacExrcEswYmI0bTI3WTNJaEV1TjZQX0JXZUdQOWFWaVVxNzZhOVF4N0ZZNnpFNHU2Qld2VW9WaWwwdzh0ZXpDUzNvc3pvVnR1eHpfTWs4a3FDMV9jMGFvUTBhdWhHME41ZDAxdTBDUG5uTGZuVQ?oc=5",
       "source": "NewsIT",
@@ -49,14 +193,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-27T15:16:51+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση δέχθηκε η Vodafone στη Βρετανία – Διέρρευσαν προσωπικά και τραπεζικά στοιχεία πελατών",
-      "link": "https://news.google.com/rss/articles/CBMi8AFBVV95cUxPbUJXbnc3azRTdnUtU1RjMmllemphckhCb3MyWnZxeTlETFdoQkZoWmRzVUFlYXNzOXdhWjJieFVNNGFFdkhUVTFxbDB6V2U3c1NfLW14LXJmZENvUDFFN1pvUmNDa2RfOVNpVlZsUWpkYV9LZWtzUWJVQ0FWYnJTT0RiT3BHZHcybG00bVdUenlPSHNxMElQcHQ0d0VuQ1lqaWtwbjBGSmtORzdRRkYxeW1kR3V4ZmxfRHh1TU02WFgwSGZvdEJHZzRnRzBGaW1JYl8xUjk0d1ZXdDRPYnhQd2xOMEo1eWc5NkwzWkktdWPSAfYBQVVfeXFMUDBUT2w2c0psRW9rano0SEUtOHhUTEdfUFB5WllJbE5nU0xyOHJuQUdsNnB5NTJVbVlUYU5iQ0xZVFpMUnBVZEJWbUpOQzV4TlVNeG96RjdYWnlJSC1LeTlETnUzU21Ib3B3SFlzRFRBQXRRSDBNdUxiWXBveGpWZ0hyQlZIMThmWUFvdEo1RzJuM25uNVp2SzlGYkh6UWZaOUZ3b2l3MnRLWHcySGE4Vk9qRnE5QnZBQ1hMcnVtd08wZmFoVzFDa2tWNkJXVi1pMVlnRElBLTkxcHJJWjU1SGRHY0pGa3JCQkw0aWM3Y0VFZGxPWC13?oc=5",
-      "source": "newmoney",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T15:12:45+00:00"
     },
     {
       "title": "Βρετανία: Κυβερνοεπίθεση στη Vodafone – Στα χέρια χάκερ δεδομένα πελατών",
@@ -147,86 +283,6 @@
       "published": "2026-12-27T12:53:29+00:00"
     },
     {
-      "title": "Πιθανή κυβερνοεπίθεση στην Τράπεζα της Κύπρου: Έκλεισε προσωρινά το web banking",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxNR2lsdWFfUWZ2SVBhcGd5dFM4VEYtQWxiNHpIRHVoS1AxWFU3LVQ5empHMXcyc0NJZVdqV0JHaHExZ2NCYVV5NDY4Y01VOTRYX1JuU3czTjc2U1JKMm0xZEFFcHVQU3FFVk04Q0p6bzVHNUZidmZwcC1rSkh0S1FFcm9LcXRjcy01NVBvc3F0MTZZdmVXMUZVYW5LY2RuaDZQTF9YejR3NE5aNU0?oc=5",
-      "source": "LiFO",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T12:34:25+00:00"
-    },
-    {
-      "title": "Λειτουργεί και πάλι το e-shop του Σκλαβενίτη μετά την κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPYXpvOHEwTVROZXNmTGctUmZmWk5ucVJlb0tVNTVkZ002c210NmR6RTlxQXVESnV3cGQyejRva194QlpXUWYyam9TeVc1eS1RSXpJaVRQSkNrQU5KLVp2OFVLSmlEOWQtMkp3NllMNnZxMWhnLWVUaUl2QnQ1cnBuTUppTlRsVDV5SGxDTmJEM212SjUxXzdJaVAyWnMxczZZNWYw0gGoAUFVX3lxTE5kREJoVG9JVUlPRllwRzk5aV9YVGc5bk12anNCWFV6Tk81OERERWdiQzQ3NS1sVlFwOEs5R1psWWJNOUxGcGJPTWU4SnlGSURoeXROVV8wYnZWN1BpZTZLR29qVTE0UDBseDVRTkR5eGwwOVVmcnR4M3ZKdFd1dlFVZ3BYUUpFMGtreGxIU3ZNeURNZWZHQlNaX1BIS1oyY0pBUDYzVDVNcg?oc=5",
-      "source": "Skai.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T12:32:33+00:00"
-    },
-    {
-      "title": "Σκλαβενίτης: Επανήλθε το e-shop μετά την κυβερνοεπίθεση – Τι πρέπει να προσέχουν οι πελάτες",
-      "link": "https://news.google.com/rss/articles/CBMixgFBVV95cUxNNTZjZ1FpNVUzNUNjaktCVUJGb3BIQ29LS013cFg1MXFZejBxdnJtNzZxQUdSQkFDVGd5MjN0cE5USzNZelVXTFVrVW4tNFEzZVlFWll4enQyOHJoR3lUN0NkcUJnYkNNdnM3QzE3MEhQVThyVEdFVHZONnZyd2tWVTJYNUtUT25Cc0JJS0dwbDNrUC1CX2hXVjRxNHJIVGhlVlNjUl9IN1hlckgzLTN2Q3l5Ri1zMnBxSmNtVGhKNTlTbmR5dVE?oc=5",
-      "source": "Η Εφημερίδα των Συντακτών",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T12:12:47+00:00"
-    },
-    {
-      "title": "Ενδεχόμενη κυβερνοεπίθεση στην Κύπρο, αναστολή ορισμένων υπηρεσιών",
-      "link": "https://news.google.com/rss/articles/CBMi0AJBVV95cUxPZ2xyRTA5cklyQ3hhOE9xY0dXT2FIbENyNTZfRDRmTURaN09DSzB1RFJIZGIxb05YcU9YaWNfMDdMLUpSTnA2VUlYTy1ScXoxMFBIUFFYSzhDWGJGYUloUlRwaFBQYkZra29CbWVRODNMbjJZUkNPWlVPdjY4Y1ZTVWFVSHJ1amRTY2IyMnRPVHpTeURFTlFSZzczM3hlMWtsVlVvRFRMYm05MVFMS0o4NXRTMHRkLVBtSlhoTnZhakNGNU5mOXVWbnVXdFF3dlVHb1lvUXhPQU5BVlFjSTRHSnRHRkxVVmF1U3lwSHQtaThqUzd5T1haQmZ1MmYzT3BpSFhUSy05dXhtbmJNVGZoV09Qa3hZS25oQldJckFEbURVN1EzcFVxU3phYW52OFRpT0Z5X2RVdFRjcXQzc1FjaHdVbjJ1Tmo4TXlIWGN6QXU?oc=5",
-      "source": "Sofokleous10.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T12:09:24+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην Τράπεζα Κύπρου - Ανέστειλε τις υπηρεσίες της",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxNcVdsMTlXRHNrd28xdmlmRFFtYVd2azhjNUcycHVacmxJODZES0QzbFRrRlFaYjExSmVTLXBIOWdUQWp2NWF0OElTZHJBem85ZDhua2tCN2tYcVZpN0VMc1VyX25LWnFHUm1HdUQ4Qkt5MVVraGpwbTNITWhQdG9mUFIzMzl1R2Q1TC0zOEM0QUhESGRnb0NkcDhybWlnN2FQN3RjUGEyZ1U?oc=5",
-      "source": "902",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T12:02:05+00:00"
-    },
-    {
-      "title": "Συναγερμός στην Tράπεζα Κύπρου για πιθανή κυβερνοεπίθεση - Ποιες υπηρεσίες έχουν ανασταλεί προσωρινά",
-      "link": "https://news.google.com/rss/articles/CBMihwJBVV95cUxOd21MczJDM2tMTlNqZ3Z6S0U0eWNhb0cyOE5GTTZrMGJmLVhOZnBJQUFtRWphM0w3UnBUV1dNQ0hXVFFUOUJFTVR0ajdZNEp1eGM3Yk00Vm0yNEJBbjMxNUlFWkQtUFloVUhNVzI4RHpGeVcyaHpSS2JBVTNvaUZFOGFlY2VsQk96Umh3aFVva0lfei1UdUkzUjhLa094aDYtN1ZOdU5vMGxyRUwzNl9taUtZSUxWclctdkVoZnd6UkctaF9RNldCekVYSlJZX18wdGM1dGpIUkR0d1Z3T3g3Z1d2VGMwZ1NhZ09VQmxmLS1HU0dNazdNUXpXTVdXaDRmczNyaFhSc9IB8wFBVV95cUxPc2RrVUdMNUFkdmMwYlduSTZsb2ktaERra0xabmtkQktROWhpOUJXOGttZ2M5blp6Mjl4bTNOUlJfSjJSNjFNVmdTLXl5Rno2VDBJMHlxcGVkN2FmSFpBSS1EUzM3YnAySzBVTnlzNUJId2puV0FNTjBOTG1FbDRiMWdoa0tpMmFGTmRWbkVuc2l4T2xOOFBWU0xkNnlEbXFyd0xNSnJxVEI1YVp1UE1VUWdBbDYtamJMbTlUclc2NFg0emQ0TkF0ODBOenBWR09PQjNSdFk3UkRzU2RPY0RhbG9YdVZ6ODlSNHBiZ3VMbWVGa1k?oc=5",
-      "source": "Athens Voice",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T11:29:11+00:00"
-    },
-    {
-      "title": "Συναγερμός για πιθανή κυβερνοεπίθεση στην Τράπεζα της Κύπρου",
-      "link": "https://news.google.com/rss/articles/CBMilwFBVV95cUxNMTdwM3hfOHBWYmVZRUE4MHpSZVhPb1RfejdLQWxkaU94Y2IzZ3lWajVVVUo5UVgwNFRpOWJtd0g1c2NJZ2NjT1JsZThuVDU4RUV6dll6dVd0dDZ0T3pIcEQzSG5RU1FUNEY5bndMdnRZMWVwaG5KamQzM2hfVXYxUW9heWQ1T2QwUVdnLWVZbDFlem9hUlJ30gGcAUFVX3lxTE82UGtCOUtmT0swUDRVTjZIR3FtRldpY21sbUhHZ3FWNEp3Qk45OWpVS3hhWTJxX1lURGJDdU42cUZxamtDSl9URGptak9ta0RCQkRYd2dNQTl1ank0dWhwUmZHSEZaY3VTUzZCSFZPV3BtOGdhdDVWZkFBVTc2VjRnOTRhb3hDVWNGc3ZpYzBjZWxiVFZ5TmxJdG5LTw?oc=5",
-      "source": "Zougla",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T11:28:32+00:00"
-    },
-    {
-      "title": "Πιθανή κυβερνοεπίθεση στην Τράπεζα Κύπρου – Εκτός λειτουργίας το Web Banking",
-      "link": "https://news.google.com/rss/articles/CBMiuAFBVV95cUxPZklER1JoUUFaNHZFeHNEWmxqWkdZTk9WVXd1eW9seU1iTUVja0RhUmhmRWMwMHlCUTFiQUs5OHMzTTBlZnFmTUxCbnFEcVh6VmdfQ0NSOGZYVlZFYnFPdGhWZzRWR0dINGozYTBfTWVOWnd1Q0RKTlZwTFhSN3hqZ0UzTGZJSnZKVEZya1I4aTQtOFFNU183ZS1MV0hnOTRaT1dtcDVwSFYyTllmcTdXTi1JLW40RWdP0gG-AUFVX3lxTE5tRjdSc2RFbm93UDd2Q3F1Wks4dVplSDl4eGdwY3Y4T2gwZXJ0UDgzSXRUaV9MbmhRemNKYzF2MVRsWTI3eV8wbkRkUmFLMVNhT0pnY2NNQjBWeF9VT21lM1lZbHVFU1V2WGlUVG9uU3ZuMVpFUWwxWFFFQzFpMUVGOUpUUlVMVUgtZ1NTdzRLdEp1Z1I5YVdQb3M2enplX3pkenF3RkpQdFRvV1ZaY0tkRTBfWUlkcDY0M0JmTkE?oc=5",
-      "source": "ertnews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T11:21:23+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην Τράπεζα Κύπρου: Αναστέλλονται οι υπηρεσίες της",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxOc1VQLXhUVnJpMlVFcFNPMjRYX1V0UWFock43NlVNM3NsVjNSRFlwVVNjSzVOV1Nub21XOHQ5NlZWaFJPSFVndC1kVVNxQXpta043SExBeG56eGs1X0lMZ0lfX1JHeHdpUFktTzlpRG5vLXBqQUIySDZFbV9JMTI2OXBKZ3MtU2s1X0hHMzBzMlVxZGRFM1V3MWpPWHZpbUhrRmhmakp3QlA?oc=5",
-      "source": "CNN.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T11:18:21+00:00"
-    },
-    {
-      "title": "Συναγερμός στην τράπεζα Κύπρου για πιθανή κυβερνοεπίθεση -Ποιες υπηρεσίες έχουν ανασταλεί προσωρινά",
-      "link": "https://news.google.com/rss/articles/CBMimgFBVV95cUxQQXpmd284bm9zNTVtTTd4QjdkUFZWNFpHcFU0T2tURGMwWHkxLWZMRTlRR2RmXzBsRTNEV0U3OUNnakU5QUFLWUlPbFdaTnJsS2JOM1dyWW1uVGhBYm1mbEQ4OWdvQTNycTVDZDNibGd6dmpsSUN0U0Y5Q3pUakNKaHpmUkZkVUJMTksxYzZ3Y1ZHc0E4cTdwRHZR?oc=5",
-      "source": "iefimerida.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-27T11:18:02+00:00"
-    },
-    {
       "title": "Τράπεζα Κύπρου: Πιθανή κυβερνοεπίθεση, εκτός Web Banking – Τι ισχύει για τις κάρτες",
       "link": "https://www.secnews.gr/762195/bank-of-cyprus-kyvernoepithesi-web-banking/",
       "source": "SecNews",
@@ -251,38 +307,6 @@
       "published": "2026-12-27T09:02:40+00:00"
     },
     {
-      "title": "Κίνα: Επίθεση με AI σε 50+ εταιρείες πληρωμών – Τι να ελέγξουν οι επιχειρήσεις με ERP",
-      "link": "https://www.secnews.gr/762178/kingdee-epithesi-ai-pliromes-kina/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-27T07:55:19+00:00"
-    },
-    {
-      "title": "Rogers: Κυβερνοεπίθεση στον Καναδά – πιθανή διαρροή στοιχείων πελατών",
-      "link": "https://www.secnews.gr/762172/rogers-kyvernoepithesi-dedomena-pelaton/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-27T06:53:30+00:00"
-    },
-    {
-      "title": "TCP RCE: Δημόσιο exploit δίνει root σε παλιούς διακομιστές Linux – Τι να ελέγξετε",
-      "link": "https://www.secnews.gr/762159/tcp-rce-linux-exploit-root/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-26T18:59:26+00:00"
-    },
-    {
-      "title": "Apache MINA SSHD: Έξι ευπάθειες, δύο κρίσιμες για αυθεντικοποίηση – Αναβαθμίστε σε 2.21.0",
-      "link": "https://www.secnews.gr/762151/mina-sshd-eupatheies-auth-bypass/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-26T16:59:31+00:00"
-    },
-    {
       "title": "Orlando Health confirms disruption caused by AI-powered ARTEX cyberattack",
       "link": "https://www.bleepingcomputer.com/news/security/orlando-health-confirms-ai-powered-artex-cyberattack/",
       "source": "BleepingComputer",
@@ -305,22 +329,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-26T14:31:40+00:00"
-    },
-    {
-      "title": "Blackboard εκτός λειτουργίας παγκοσμίως: Κλειστή σε Deree και Ευρωπαϊκό Παν. Κύπρου",
-      "link": "https://www.secnews.gr/762135/blackboard-ektos-leitourgias-pagkosmios/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-26T13:57:52+00:00"
-    },
-    {
-      "title": "Zurich Life: Διαρροή έως 1,5 εκατ. εγγραφών στην Ιαπωνία – Τι ισχύει για την Ελλάδα",
-      "link": "https://www.secnews.gr/762113/zurich-life-diarroi-dedomenon-iaponia/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-26T11:58:08+00:00"
     },
     {
       "title": "Nexi Breach Exposes Card Data From About 42,000 Transactions, Including Some CVVs",
@@ -465,14 +473,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-24T10:50:25+00:00"
-    },
-    {
-      "title": "MongoDB warns of critical flaw enabling admin password resets",
-      "link": "https://www.bleepingcomputer.com/news/security/critical-mongodb-ops-manager-flaw-lets-hackers-reset-admin-passwords/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-24T09:49:51+00:00"
     },
     {
       "title": "F5 Bets Agent Intent Will Become a Critical Security Control",
