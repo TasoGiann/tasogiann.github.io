@@ -4,22 +4,130 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <meta name="theme-color" content="#05080a">
-  <title>Anastasios Giannoulis | SOC Analyst</title>
+  <title>Anastasios Giannoulis | Aspiring SOC Analyst</title>
   <meta name="description" content="Anastasios (Tasos) Giannoulis — aspiring SOC Analyst. Home lab, detection work, learning roadmap and live cyber news.">
-  <meta property="og:title" content="Anastasios Giannoulis | SOC Analyst">
+  <meta property="og:title" content="Anastasios Giannoulis | Aspiring SOC Analyst">
   <meta property="og:description" content="Hands-on security labs, detection work and a path into SOC operations.">
   <meta property="og:type" content="website">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;700;800&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="style.css">
+  <style>
+*{box-sizing:border-box}
+:root{--green:#00fa62;--line:#252b33;--panel:#11171e;--mono:"JetBrains Mono",monospace;scroll-behavior:smooth;scroll-padding-top:68px;color-scheme:dark}
+body{margin:0;background:#090a0b;color:#a8b0bb;font:16px/1.75 Inter,Arial,sans-serif}
+a{color:inherit;text-decoration:none}
+a:hover,b,strong,.ps1,.link,.all-repos,.accent,.brand span,h2 span,.num,.stack-card span,.socials a{color:var(--green)}
+:focus-visible{outline:2px solid var(--green);outline-offset:4px}
+header,nav,.actions,.stats,.term-bar,.proj-top,.links,footer,.socials li{display:flex;align-items:center}
+header,footer,.proj-top,.socials li{justify-content:space-between}
+header{position:sticky;top:0;z-index:5;background:#090a0bf5;border-bottom:1px solid #ffffff0c;height:68px;padding:0 max(4%,(100% - 1240px)/2)}
+header,.mono,.hero,h1,h2,h3,.term-bar,.chip,.tags,.stack-card ul,.hex,.socials,.link,button{font-family:var(--mono)}
+.brand{font-weight:800;font-size:20px;color:white}
+nav{gap:6px;font-size:14px}
+nav a,button{padding:7px 12px;border-radius:4px}
+nav a[aria-current],nav a:hover,button{background:#00ff6014;color:var(--green)}
+button{display:none;border:1px solid #156338;cursor:pointer}
+.hero{text-align:center;background:linear-gradient(#ffffff06 1px,transparent 1px),linear-gradient(90deg,#ffffff06 1px,transparent 1px),#090a09;background-size:50px 50px;min-height:calc(100svh - 68px);display:flex;flex-direction:column;justify-content:center;align-items:center;position:relative;padding:68px 16px 100px}
+.hero p,h1,h2,h3{margin:0}
+.cmd{font-size:14px;color:#89928e}
+h1,h2,h3{color:#eeeef0;line-height:1.2}
+h1{font-size:clamp(36px,5.25vw,78px);letter-spacing:-.045em;margin:20px 0 7px;font-weight:800;text-shadow:1px 1px #a351be,-1px -1px #28a959}
+.handle{color:#818893;font-size:18px}
+.role{margin:24px 0 15px;color:var(--green);font-size:clamp(17px,2vw,24px);font-weight:700}
+.role:after,.brand:after{content:"|";animation:blink 1s steps(2,end) infinite;color:var(--green)}
+.brand:after{content:"_"}
+@keyframes blink{50%{opacity:0}}
+.lead{font:16px/1.75 Inter,Arial,sans-serif;text-wrap:balance}
+.lead span{color:#ce5bff;font:bold 18px var(--mono)}
+.actions,.stats{justify-content:center;gap:16px}
+.actions{margin:36px 0 48px}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;border:2px solid var(--green);color:var(--green);padding:13px 24px;font-size:14px;font-weight:700;border-radius:5px;transition:.2s}
+.primary,.btn:hover{background:var(--green);color:#041208;box-shadow:0 0 24px #00ff572e}
+.btn:hover{transform:translateY(-3px)}
+.stats{gap:clamp(24px,5vw,80px)}
+.num,.lbl{display:block}
+.num{font-size:32px;font-weight:800}
+.lbl{font-size:13px}
+.scroll{position:absolute;bottom:18px;font-size:10px;text-transform:uppercase;letter-spacing:2px;color:#808890}
+.scroll:before{content:"";display:block;width:17px;height:30px;margin:0 auto 7px;border:2px solid #404849;border-radius:15px;background:radial-gradient(ellipse 2px 4px at 50% 32%,var(--green) 85%,transparent)}
+.section{padding:96px max(5%,(100% - 1100px)/2)}
+.section:nth-child(even){background:#0d1016}
+h2{font-size:clamp(25px,4vw,40px);text-align:center;margin-bottom:56px}
+h3{font-size:19px;margin:14px 0}
+.about,.stack-grid,.proj-grid,.badges{display:grid;gap:22px;grid-template-columns:repeat(3,minmax(0,1fr))}
+.about{grid-template-columns:29% 1fr;align-items:center;gap:6%;max-width:1040px;margin:auto}
+img{width:100%;height:auto;border-radius:12px;border:2px solid var(--line);display:block}
+.term,.proj,.stack-card,.badge{border-radius:10px;border:1px solid var(--line);background:var(--panel);overflow:hidden}
+.term-bar{background:#0b1016;border-bottom:1px solid var(--line);gap:8px;padding:12px 16px;font-size:12px}
+.term-bar span{width:12px;height:12px;background:#ff6059;border-radius:50%}
+.term-bar span+span{background:#ffbd43}
+.term-bar span:last-of-type{background:#28c840}
+.term-bar b{margin-left:auto;color:#939ba6;font-weight:400}
+.term-body,.stack-card,.proj,.badge{padding:26px}
+.term-body p:first-child,.stack-card h3{margin-top:0}
+.term-body p:last-child{margin-bottom:0}
+.out:before{content:"$ ";color:var(--green);font-family:var(--mono)}
+.stack-card:hover,.proj:hover,.badge:hover{border-color:#207d48}
+ul,ol{list-style:none;padding:0}
+.stack-card ul,.tags{display:flex;gap:8px;flex-wrap:wrap;margin:20px 0 0}
+.stack-card li,.tags li,.chip{font-size:12px;background:#ffffff06;border:1px solid #303942;padding:4px 9px;border-radius:5px}
+.timeline,.contact{max-width:760px;margin:auto}
+.timeline li{border-left:1px solid #35404a;padding:0 0 34px 32px;position:relative}
+.timeline li:before{content:"";position:absolute;top:8px;left:-6px;width:11px;height:11px;border-radius:100%;background:currentColor}
+.active:before,.done:before,.chip,.hex{color:var(--green)}
+.goal .chip{color:inherit}
+.wip .chip,.amber,.active .chip{color:#ffd083}
+.badge{text-align:center}
+.hex{display:grid;place-items:center;margin:auto;width:90px;height:100px;background:#15402b;clip-path:polygon(50% 0,100% 25%,100% 75%,50% 100%,0 75%,0 25%);font-weight:800;font-size:21px;line-height:1.1}
+.wip .hex{background:#232b38;color:#bac4d2}
+.proj-grid{grid-template-columns:repeat(2,minmax(0,1fr))}
+.proj{display:flex;flex-direction:column;align-items:start}
+.proj-top,.snippet{width:100%;font-size:13px}
+.proj p{margin:0 0 12px}
+.snippet{background:#080b0e;padding:16px;overflow:auto;color:#8decae;margin-top:auto}
+.tags{margin:8px 0 20px}
+.links{gap:22px}
+.all-repos{display:block;text-align:center;margin-top:30px}
+.link:hover,.socials a:hover,.all-repos:hover,.intel a:hover{text-decoration:underline}
+.intel li{display:grid;grid-template-columns:160px 180px 1fr;align-items:center;gap:12px;padding:20px 0;border-bottom:1px solid var(--line)}
+.ts,.src,footer,.link,.all-repos,.socials{font-size:14px}
+.src{color:var(--green)}
+.intel a{color:#e2e6eb}
+.socials li{padding:10px 0;border-bottom:1px solid var(--line);overflow-wrap:anywhere}
+footer{padding:32px 5%;gap:12px;flex-wrap:wrap}
+@media(max-width:900px){
+.stack-grid,.badges{grid-template-columns:repeat(2,minmax(0,1fr))}
+button{display:block}
+nav{position:absolute;top:100%;left:0;right:0;background:#0b1016;padding:12px;display:none;grid-template-columns:1fr 1fr}
+button[aria-expanded=true]+nav{display:grid}
+.intel li{grid-template-columns:auto 1fr}
+.intel a{grid-column:1/-1}
+}
+@media(max-width:720px){
+.section{padding:64px 5%}
+.about,.proj-grid,.stack-grid,.badges{grid-template-columns:100%;gap:18px}
+img{max-width:220px;margin:auto}
+.term-body,.proj,.badge,.stack-card{padding:18px}
+h2{margin-bottom:34px}
+.socials li{align-items:start;flex-direction:column}
+h1{font-size:clamp(36px,10vw,54px);max-width:11ch}
+.hero{padding:38px 14px 86px}
+.lead{font-size:15px}
+.actions{gap:10px;margin:26px 0;flex-wrap:wrap}
+.btn{padding:12px;font-size:13px;gap:6px}
+.num{font-size:22px}
+.lbl{font-size:11px}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:8px;align-items:start}
+.role{margin:14px 0;font-size:clamp(15px,5vw,19px)}
+}
+@media(prefers-reduced-motion:reduce){:root{scroll-behavior:auto}*::after{animation:none!important}}
+</style>
 </head>
 <body>
-  <div class="bg-grid" aria-hidden="true"></div>
-
-  <header class="topbar">
-    <a class="brand" href="#top"><span class="prompt">&gt;_</span> tasos<span class="dim">@soc</span></a>
-    <nav aria-label="Main navigation">
+  <header><a class="brand" href="#top"><span>[</span>TasoGiann<span>]</span></a>
+    <button aria-controls="navigation" aria-expanded="false">Menu ☰</button>
+    <nav id="navigation" aria-label="Main navigation">
       <a href="#about">About</a>
       <a href="#stack">Skills</a>
       <a href="#roadmap">Roadmap</a>
@@ -33,56 +141,47 @@
   <main id="top">
     <!-- HERO -->
     <section class="hero">
-      <div class="term">
-        <div class="term-bar"><span></span><span></span><span></span><b>tasos@soc-lab: ~</b></div>
-        <div class="term-body">
-          <p class="cmd"><span class="ps1">tasos@soc-lab:~$</span> <span id="typed"></span><span class="caret">▋</span></p>
-          <div class="hero-out" id="hero-out">
-            <p class="status-line"><span class="dot-live"></span> open to junior SOC opportunities</p>
-            <h1>Anastasios Giannoulis</h1>
-            <p class="handle">// TasoGiann</p>
-            <p class="lead">Aspiring <strong>SOC Analyst</strong> learning to think like a defender: generating activity in my own lab, catching it in the logs and writing down what the evidence shows.</p>
-            <div class="actions">
-              <a class="btn primary" href="#projects">View projects</a>
-              <a class="btn" href="news.html">Live cyber news ↗</a>
-              <a class="btn ghost" href="https://github.com/TasoGiann" target="_blank" rel="noopener">GitHub ↗</a>
-            </div>
-          </div>
-        </div>
+      <p class="cmd"><span class="ps1">tasos@soc:~$</span> cat /etc/profile</p>
+      <h1>Anastasios Giannoulis</h1>
+      <p class="handle">// TasoGiann</p>
+      <div class="role">Aspiring SOC Analyst</div>
+      <p class="lead"><span>&gt;_</span> I investigate Windows logins and process activity in my home lab.<br>
+      I use Splunk and Sysmon to trace what happened and write up the evidence.</p>
+      <div class="actions">
+        <a class="btn primary" href="#projects">&lt;/&gt; View Projects</a>
+        <a class="btn" href="news.html">Cyber News ↗</a>
       </div>
-
       <div class="stats">
-        <div><span class="num" data-count="21000" data-suffix="+">0</span><span class="lbl">log events ingested in Splunk</span></div>
-        <div><span class="num" data-count="1">0</span><span class="lbl">certification earned</span></div>
-        <div><span class="num" data-count="2" data-suffix="nd">0</span><span class="lbl">year, BSc Cybersecurity</span></div>
+        <div><span class="num">21,000+</span><span class="lbl">Splunk events</span></div>
+        <div><span class="num">1</span><span class="lbl">Certification</span></div>
+        <div><span class="num">2nd</span><span class="lbl">Year of BSc</span></div>
       </div>
-      <a class="scroll" href="#about">scroll down ↓</a>
+      <a class="scroll" href="#about">Scroll down</a>
     </section>
 
     <!-- ABOUT -->
     <section id="about" class="section">
-      <div class="sec-head"><span class="file">~/about_me.sh</span><h2>&lt;About Me/&gt;</h2></div>
+      <h2><span>&lt;</span>About Me<span>/&gt;</span></h2>
       <div class="about">
         <div class="photo-wrap">
           <img src="assets/tasos.jpg" alt="Portrait of Anastasios Giannoulis" width="640" height="640">
-          <span class="photo-tag mono">id: tasos · loc: GR</span>
+          
         </div>
-        <div class="shell">
-          <p><span class="ps1">$</span> echo $BACKGROUND</p>
-          <p class="out">Years in customer-facing tech support and sales taught me to listen carefully, ask better questions, stay calm under pressure and explain technical problems clearly.</p>
-          <p><span class="ps1">$</span> echo $NOW</p>
-          <p class="out">Working towards my first <b>SOC Tier 1</b> role. Most evenings go into my home lab: Windows and Sysmon telemetry into Splunk, then hunting for what a defender can actually see.</p>
-          <p><span class="ps1">$</span> echo $NEXT</p>
-          <p class="out">Growing into <b>Digital Forensics &amp; Incident Response</b>, using investigative skills to protect people who can't protect themselves.</p>
-          <p><span class="ps1">$</span> echo $METHOD</p>
-          <p class="out accent">stay curious → verify the evidence → write it down.</p>
+        <div class="term">
+          <div class="term-bar"><span></span><span></span><span></span><b>about_me.sh</b></div>
+          <div class="term-body">
+            <p class="out">I’m Tasos, a second-year <b>Cybersecurity &amp; Networks</b> student in Greece. I’m looking for my first <b>Tier 1 SOC analyst</b> role.</p>
+            <p class="out">Working in tech support and sales taught me to ask focused questions and explain technical problems to people under pressure.</p>
+            <p class="out">In my lab, I compare successful and failed Windows logins in <b>Splunk</b>. I use <b>Sysmon</b> to check which processes ran around the same time.</p>
+            <p class="out">My long-term focus is digital forensics and incident response.</p>
+            <a class="link" href="#contact">&gt; Get in touch _</a>
+          </div>
         </div>
       </div>
     </section>
-
     <!-- STACK -->
     <section id="stack" class="section">
-      <div class="sec-head"><span class="file">~/stack.json</span><h2>&lt;Tech Stack/&gt;</h2></div>
+      <h2><span>&lt;</span>Tech Stack<span>/&gt;</span></h2>
       <div class="stack-grid">
         <div class="stack-card"><h3><span>01</span> SIEM &amp; Detection</h3><ul><li>Splunk</li><li>SPL</li><li>Sysmon</li><li>Windows Event Logs</li><li>Wazuh</li><li>TheHive</li></ul></div>
         <div class="stack-card"><h3><span>02</span> Frameworks</h3><ul><li>MITRE ATT&amp;CK</li><li>Cyber Kill Chain</li><li>NIST IR Lifecycle</li><li>Pyramid of Pain</li></ul></div>
@@ -95,10 +194,10 @@
 
     <!-- ROADMAP -->
     <section id="roadmap" class="section">
-      <div class="sec-head"><span class="file">~/roadmap.md</span><h2>&lt;The Roadmap/&gt;</h2></div>
+      <h2><span>&lt;</span>The Roadmap<span>/&gt;</span></h2>
       <ol class="timeline">
         <li class="done"><span class="chip">Completed</span><h3>TryHackMe — Cyber Security 101</h3><p>SEC1 certificate. Networking, Linux, Windows and core security concepts.</p></li>
-        <li class="active"><span class="chip">Active now</span><h3>CompTIA Security+ (SY0-701)</h3><p>All domains covered; drilling practice exams on weak areas.</p></li>
+        <li class="active"><span class="chip">Active now</span><h3>CompTIA Security+ (SY0-701)</h3><p>I’ve covered all domains and now use practice exams to identify gaps.</p></li>
         <li class="active"><span class="chip">Active now</span><h3>SOC Analyst Labs</h3><p>Investigation-style write-ups on Windows Security and Sysmon telemetry in Splunk.</p></li>
         <li class="goal"><span class="chip">Goal</span><h3>SOC Analyst — Tier 1</h3><p>First role in a security operations team.</p></li>
         <li class="goal"><span class="chip">Long term</span><h3>DFIR</h3><p>Digital forensics and incident response.</p></li>
@@ -107,7 +206,7 @@
 
     <!-- CERTS -->
     <section id="certs" class="section">
-      <div class="sec-head"><span class="file">~/certs/</span><h2>&lt;Certifications/&gt;</h2></div>
+      <h2><span>&lt;</span>Certifications<span>/&gt;</span></h2>
       <div class="badges">
         <div class="badge earned"><div class="hex"><span>SEC1</span></div><h3>Cyber Security 101</h3><p>TryHackMe</p><span class="chip">Earned</span></div>
         <div class="badge wip"><div class="hex"><span>SY0<br>701</span></div><h3>Security+</h3><p>CompTIA</p><span class="chip">In progress</span></div>
@@ -117,7 +216,7 @@
 
     <!-- PROJECTS -->
     <section id="projects" class="section">
-      <div class="sec-head"><span class="file">~/projects/</span><h2>&lt;Projects/&gt;</h2></div>
+      <h2><span>&lt;</span>Projects<span>/&gt;</span></h2>
       <div class="proj-grid">
         <article class="proj">
           <div class="proj-top"><span class="chip amber">In progress</span><span class="mono dim">lab/001</span></div>
@@ -143,14 +242,14 @@
 
     <!-- LATEST INTEL -->
     <section id="intel" class="section">
-      <div class="sec-head"><span class="file">~/feeds/latest.log</span><h2>&lt;Latest Intel/&gt;</h2></div>
+      <h2><span>&lt;</span>Latest Intel<span>/&gt;</span></h2>
       <ul class="intel" id="intel-list"><li class="dim mono">loading feed…</li></ul>
       <a class="all-repos mono" href="news.html">$ tail -f news.log ↗</a>
     </section>
 
     <!-- CONTACT -->
     <section id="contact" class="section">
-      <div class="sec-head"><span class="file">~/contact.sh</span><h2>&lt;Get In Touch/&gt;</h2></div>
+      <h2><span>&lt;</span>Get In Touch<span>/&gt;</span></h2>
       <div class="term contact">
         <div class="term-bar"><span></span><span></span><span></span><b>socials.txt</b></div>
         <div class="term-body">
@@ -172,6 +271,50 @@
     <span class="dim">Stay safe in cyberspace.</span>
   </footer>
 
-  <script src="home.js"></script>
+  <script>
+const menu=document.querySelector('button');
+const nav=document.querySelector('nav');
+function toggle(open){menu.setAttribute('aria-expanded',String(open))}
+menu.onclick=()=>toggle(menu.getAttribute('aria-expanded')!=='true');
+document.addEventListener('click',e=>{if(!menu.contains(e.target))toggle(false)});
+document.addEventListener('keydown',e=>{if(e.key==='Escape'&&menu.getAttribute('aria-expanded')==='true'){toggle(false);menu.focus()}});
+const anchors=[...nav.querySelectorAll('a[href^="#"]')];
+function highlight(){
+ const current=anchors.filter(a=>document.querySelector(a.hash).getBoundingClientRect().top<=innerHeight*.35).pop();
+ anchors.forEach(a=>a===current?a.setAttribute('aria-current','location'):a.removeAttribute('aria-current'));
+}
+addEventListener('scroll',highlight,{passive:true});
+highlight();
+const role=document.querySelector('.role');
+if(!matchMedia('(prefers-reduced-motion: reduce)').matches){
+ const words=[role.textContent,'Windows Log Analysis','Splunk Detection'];
+ let index=0;
+ function type(){
+  index=(index+1)%words.length;
+  let n=0;
+  function next(){
+   role.textContent=words[index].slice(0,++n);
+   setTimeout(n<words[index].length?next:type,n<words[index].length?65:3600);
+  }
+  next();
+ }
+ setTimeout(type,4400);
+}
+document.querySelector('#year').textContent=new Date().getFullYear();
+  const esc = (s) => String(s).replace(/[&<>"']/g, (c) =>
+    ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+  const safe = (u) => (/^https?:\/\//i.test(u) ? u : "#");
+  const hhmm = (iso) => iso ? new Date(iso).toLocaleString("en-GB", { day: "2-digit", month: "short", hour: "2-digit", minute: "2-digit" }) : "";
+  fetch("data/news.json", { cache: "no-store" }).then((r) => r.json()).then((d) => {
+    const now = Date.now() + 2 * 3600e3;
+    const items = (d.items || []).filter((i) => (i.lang || "en") === "en" && (!i.published || new Date(i.published) <= now)).slice(0, 4);
+    const list = document.getElementById("intel-list");
+    if (!items.length) { list.innerHTML = `<li class="dim mono">no headlines yet</li>`; return; }
+    list.innerHTML = items.map((i) => `
+      <li><span class="ts mono">[${esc(hhmm(i.published))}]</span>
+      <span class="src mono">${esc(i.source)}</span>
+      <a href="${esc(safe(i.link))}" target="_blank" rel="noopener noreferrer">${esc(i.title)}</a></li>`).join("");
+  }).catch(() => {document.querySelector('#intel-list').textContent='Headlines unavailable. Open the news feed below.'});
+</script>
 </body>
 </html>
