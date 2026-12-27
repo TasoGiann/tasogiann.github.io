@@ -82,7 +82,7 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
 .btn.primary { background: var(--green); color: #00140a; border-color: var(--green); box-shadow: 0 0 24px -6px var(--green); }
 .btn.ghost { background: transparent; }
 
-.stats { display: grid; grid-template-columns: repeat(4, 1fr); gap: 1px; margin-top: 1.5rem; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
+.stats { display: grid; grid-template-columns: repeat(3, 1fr); gap: 1px; margin-top: 1.5rem; background: var(--line); border: 1px solid var(--line); border-radius: var(--r); overflow: hidden; }
 .stats div { background: var(--bg-2); padding: 1.2rem 1rem; text-align: center; }
 .stats .num { display: block; font: 800 clamp(1.5rem, 4vw, 2.1rem) var(--mono); color: var(--green); }
 .stats .lbl { font: .78rem var(--mono); color: var(--muted); }
@@ -206,7 +206,7 @@ main { max-width: 1100px; margin: 0 auto; padding: 0 clamp(1rem, 4vw, 2rem); }
 @media (max-width: 760px) {
   .about { grid-template-columns: 1fr; }
   .photo-wrap { max-width: 280px; }
-  .stats { grid-template-columns: repeat(2, 1fr); }
+  .stats div { padding: 1rem .5rem; }
   .topbar { gap: 1rem; }
   .badges { grid-template-columns: repeat(2, 1fr); }
   .badge h3 { font-size: .85rem; }
