@@ -1,7 +1,191 @@
 {
-  "updated": "2026-12-29T02:59:54+00:00",
+  "updated": "2026-12-29T11:08:08+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "Εκμετάλλευση κρίσιμης ευπάθειας ByteDance UI-TARS",
+      "link": "https://www.secnews.gr/762519/cve-2026-81735-bytedance-ui-tars-eupatheia/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-29T11:00:00+00:00"
+    },
+    {
+      "title": "Microsoft Defender fails to block malicious sites on iPhones",
+      "link": "https://www.bleepingcomputer.com/news/microsoft/microsoft-defender-fails-to-block-malicious-sites-on-iphones/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T10:56:50+00:00"
+    },
+    {
+      "title": "mailcow: Κρίσιμη ευπάθεια SOGo εκθέτει όλα τα mailboxes",
+      "link": "https://www.secnews.gr/762489/mailcow-eypathheia-sogo-mailboxes/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-29T10:31:00+00:00"
+    },
+    {
+      "title": "Ansible Galaxy: Παραβίαση με σκοπό την κλοπή GitHub OAuth tokens χρηστών",
+      "link": "https://www.secnews.gr/762507/ansible-galaxy-hackers-github-oauth-tokens/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-29T10:05:00+00:00"
+    },
+    {
+      "title": "PaperCut: Κρίσιμες ευπάθειες RCE — Επείγον patch",
+      "link": "https://www.secnews.gr/762501/papercut-ng-mf-evpatheies-patch/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-29T09:37:00+00:00"
+    },
+    {
+      "title": "CISA confirms SonicWall auth bypass now exploited in attacks",
+      "link": "https://www.bleepingcomputer.com/news/security/cisa-confirms-sonicwall-auth-bypass-now-exploited-in-attacks/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T09:16:32+00:00"
+    },
+    {
+      "title": "Citrix Endpoint Management: Παραβίαση cloud με κλοπή δεδομένων",
+      "link": "https://www.secnews.gr/762498/citrix-endpoint-management-paraviasi-cloud/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-29T09:09:27+00:00"
+    },
+    {
+      "title": "Lantern VPN: Διαρροή signing keys Android και Linux",
+      "link": "https://www.secnews.gr/762495/lantern-vpn-diarroi-kleidion-android-linux/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-29T08:41:56+00:00"
+    },
+    {
+      "title": "Citrix discloses breach, urges customers to rotate credentials",
+      "link": "https://www.bleepingcomputer.com/news/security/citrix-urges-customers-to-rotate-api-keys-access-tokens-after-cloud-breach/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T08:14:58+00:00"
+    },
+    {
+      "title": "Hackers Exploit CVSS 10.0 ByteDance UI-TARS Flaw Still Unpatched in 3 npm Packages",
+      "link": "https://thehackernews.com/2026/12/hackers-exploit-cvss-100-bytedance-ui.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T07:50:25+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση σε τράπεζα στην Ελλάδα - Στο στόχαστρο περίπου 100 πελάτες",
+      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxNSzR4S2x4LWMwaXNHbWZrTVlIVlc3Vk5xdy1iTUI4N2U0cHFSRFJzdWtQMlJCWl84clh1d3pZNl9tZnZFclNHdWs3V3B3bXh1UDlhZ1I3SXp6OE1WNTlXNG9qVFJqSlh3QW43cngxZFlXN0N6bThJMjlaNkdJcEF1c0VGRzVtcnpzN0VLTGcyR3FIbEZqRTl5cWtqbG1rY0U2N2NoaVVGWENyXzhmeHc?oc=5",
+      "source": "AlfaVita",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-29T07:45:16+00:00"
+    },
+    {
+      "title": "Κυβερνοασφάλεια: Η νέα γραμμή άμυνας στις κρίσιμες ενεργειακές υποδομές",
+      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxOTDhRdmlTU2ZKQlhtV0FObWtiRXNoTzBaeHVBX1pFVzE3Wm4yLUdLNzJCN0ZYSlNadG9rM0o5NlU1cDVmRHhTQTJlTmVLM0FsbnZhZXhYSFYxYlFFQ1JjRktTV0I1bnJ4dndNWUdFU0JMTm81Q2l4MHViQ24ta2h0VXlVVDUtcnk1SUlqblpWTmtuZkFGeWNfUXhRR09tN084Z1FrRHlRZnVXS001YS1LQWxMZDI3SGpERXRweDNaYk9wUdIBxwFBVV95cUxQamdQY25ueDhoOXRNMjNFdy1vSUpEUkVseDZpbHM0eWZhUERJc2E4cm1kZUt1QUZEQ0RPd041SFQtRXgzYkpMa0RYUlFLdWlFOWMyQWw3c2lpbUZGTGlMSDNjNDdDWm1jN3pqbnBCNGd2ck5GVzluNGp1RGxzbXhzTl9ERG9hck90LVBJUG16RS16ZkRNWktmMV9YeHVJcngwY3FlQ0xOS09lVTZvbXlzYlRyUmNCMWctZF9kQmVoektWRUs0dHBn?oc=5",
+      "source": "newmoney",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-29T07:44:15+00:00"
+    },
+    {
+      "title": "Οι μεγάλες τράπεζες παγκοσμίως θέτουν πλέον την κυβερνοασφάλεια στην κορυφή των προτεραιοτήτων τους",
+      "link": "https://news.google.com/rss/articles/CBMi4wFBVV95cUxOekJzNXVhS1dYRlItdEZTdXgwZlNfSU1YYm1wMEtHMkJrZVM0TEN4Q2JQNnliVWtRYlJBLWZOeW5IYUFLeGhCOUhaT0YySGtIeXR2ZnRHZGUtd1pKNGxjbTMtUUF3OTF0RFJGYkkxZHUzYkhMazFsS2xTWFR5bmR4QTdBcE93ajltRUxrMlVBdzdYQmtBN3pBOE15ci1EeTEwZUw0ZE1tYzUwMTA4TksxRTRyQVl5RzZGWDlzM29MVUVDTXI0V0xxZVQ5czJFekc1ZEVMaGhpTF9Ed2RSakxNazlCaw?oc=5",
+      "source": "η ναυτεμπορικη",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-29T07:33:39+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Τράπεζα Χανίων: Στο στόχαστρο 100 λογαριασμοί πελατών",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPazh3Zmp4SVg3Uzl3R1VpVTMxN2RSQUNJUDJfbGhrVVdYLUFvQ0cyZjNIaHVoUlRWcTJGMm9xdjN5MElMTVR2VzR3NERFWWhkSVJIWk9xWUQxWGRIWHkzeHJnRTN2LXIyZzlWVnVhWldHLUFhTUFLbXlTS0IwWW00TldmWEhXbGYzUkFGeHE1dkxyN251UFh5VTFHalRreUptcmZxb084aFLSAa4BQVVfeXFMTWxrZHR6bzh6S21uM1BVN3JzX0J5UWYzUjhpb3c3emdsSEctWGFBeXhQXzhwcXJNQ0pwa0h5QmVxM2FTYXBSOXNha3RhZWRHcXk1N3dCWDM0NVQyb3pUQkU5U0Z4aVByVlN3blZPcWtJWmJKZWtuWGEzRlYwel80Uzl6V29WMXRlcEF1ZTViaWNfSkkxSXAxWTVSVnRhaWFrUnQ0OXFxdFdFcmZjeVJ3?oc=5",
+      "source": "Zougla",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-29T07:27:26+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στον ΕΛΓΟ-ΔΗΜΗΤΡΑ: Στο στόχαστρο το σύστημα «ΑΡΤΕΜΙΣ» με 50.000 εγγεγραμμένους χρήστες",
+      "link": "https://news.google.com/rss/articles/CBMi1AFBVV95cUxPdHJBblZLRThxQXRINWI2TVZzYWVid25pZC1mQ3VHcUZsVDdjZmJRMEdhTUczOTI0ZFZRZGlZZ3pjMUxuNGMtcnd6S0owemxlbVZob2k5TDUxNEJEa0lXekxlQ2h6UDhYYW9VdzdIcEtKeVpVc2VCbkJvaGRmZGZ5U2ZfQi1DblhHOU9wY2FWUnRqXzZSNzVadFBjM0w4MkMxOGxHSnhidTJEdEN5bGhDV0VyUklGcThWZXd2aHJ5TU1TeFhmU0lfcUhMX0Q0TzdwWE51RQ?oc=5",
+      "source": "Fortunegreece.com",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-29T07:13:56+00:00"
+    },
+    {
+      "title": "Από την κυβερνοασφάλεια στην κυβερνοανθεκτικότητα – Πώς τo ΑΙ αλλάζει τα δεδομένα κυβερνοασφάλειας",
+      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxPbFFxTjFSVGhIcTZ5SmFEdFhQWWZLZW5HVUhmRTVucGM2VGF2N196YzlZTE5hRWZwYTdiVEN1T0IwbFJwZlNGa1FpcHJvNGRKdzBfcEJCOXJYeHpYVjg2bzJzNUxDajUzYWE1RzNlWXFsekNaVVh3d2Vja2dnR3hULUZZMjEzaUlzT0tnTjdmRzhkY0lDeTdsMTF4d1QyUWxpXzlXOUxOZlV6V25BMFpZbU1LRUZJZXpGbGFsMkNiX0ROWVR6N2NUQ1lNcHVkOENKdFI1SUNHYUhoNGc?oc=5",
+      "source": "η ναυτεμπορικη",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-29T06:25:42+00:00"
+    },
+    {
+      "title": "Halo Confirms Hackers Are Exploiting Halo2Shell on Unpatched Self-Hosted HaloPSA Servers",
+      "link": "https://thehackernews.com/2026/12/halo-confirms-hackers-are-exploiting.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T04:18:04+00:00"
+    },
+    {
+      "title": "Lantern VPN Breach Exposed Android and Linux Signing Keys, Direct APK Downloads Still Use One",
+      "link": "https://thehackernews.com/2026/12/lantern-vpn-breach-exposed-android-and.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T04:07:44+00:00"
+    },
+    {
+      "title": "Citrix Says Hacker Stole Customer Data in Endpoint Management Cloud Breach, Urges Credential Rotation",
+      "link": "https://thehackernews.com/2026/12/citrix-says-hacker-stole-customer-data.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T03:48:40+00:00"
+    },
+    {
+      "title": "PaperCut Ships Urgent Patches After Attackers Chain Up to 4 Flaws for Remote Code Execution",
+      "link": "https://thehackernews.com/2026/12/papercut-ships-urgent-patches-after.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T03:36:54+00:00"
+    },
+    {
+      "title": "What Happens When Security Teams Give AI a Goal Instead of a Task",
+      "link": "https://thehackernews.com/2026/12/what-happens-when-security-teams-give.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T03:18:00+00:00"
+    },
+    {
+      "title": "Hackers Breached Ansible Galaxy and Planted Code Targeting Users’ GitHub OAuth Tokens",
+      "link": "https://thehackernews.com/2026/12/hackers-breached-ansible-galaxy-and.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T03:17:05+00:00"
+    },
+    {
+      "title": "mailcow Warns of Attacks Targeting SOGo Flaw That Can Expose Every Mailbox on a Server",
+      "link": "https://thehackernews.com/2026/12/mailcow-warns-of-attacks-targeting-sogo.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-29T03:01:25+00:00"
+    },
     {
       "title": "Japan suspends some online services after My Number Portal breach",
       "link": "https://www.bleepingcomputer.com/news/security/japan-suspends-some-online-services-after-my-number-portal-breach/",
@@ -27,20 +211,12 @@
       "published": "2026-12-28T20:55:09+00:00"
     },
     {
-      "title": "Μεγάλη διαρροή προσωπικών δεδομένων εργαζομένων μετά από κυβερνοεπίθεση στη Samsung | Το Κουτί της Πανδώρας",
-      "link": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQZnFydDYybThQcVhVeDhPWDE3a0lXV0tsNUYxZ1JwZ3FsSU9xd3JSS3otWXZ0NVpKLUlERllhUTYxczdBREhHSmtnSFVDeWJ1ZkdPMnpUYUtXMWMzelZtTnpoSmJ6R181dHBXbHBKc3c3RndjUHRwQ01YNEd3VTFha3AwN3RDNWVrT2FoVGZ6RGNNck92b1hBcWtPbnpRTHRHRllHdjA4amVrVnU4cW9WVTRhbURUenJaa0Z3d2dBc9IBxAFBVV95cUxOeURDVWFzVjlVMzVTdFZaYk5id19nanNWZWI2ejhHZjVfeW12NjJJU3hjTEJsNTJySk5xcTFkOVlnSE9EdC1VQTZvamVmdlBGcW1hQXBORFBMMGZmRGEyMVk2VXA3VkFycUtYSmp5N3lSdGRPeFVkQ0RHQ1I3NG1zY3lHUEswZ19EeXVMOXFFaWtxbGNNODJpWUpyaXBxZkg2dElqdk54WFpkeWxlamhBT1U1dWNvajVmeVhZUnFYOWNQZlZR?oc=5",
-      "source": "Το Κουτί της Πανδώρας",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-28T20:33:34+00:00"
-    },
-    {
       "title": "Τεχνητή νοημοσύνη: Πόσο ασφαλή είναι τα χρήματά μας στις τράπεζες στη νέα εποχή των κυβερνοεπιθέσεων;",
       "link": "https://news.google.com/rss/articles/CBMi7gFBVV95cUxPMU9wb3VCeklxWkl6TzA1d1UwRDdPZ3Rwbi1qNEdwQ250R0JaZXR1Z25pazhIa3g2TTlSZmM1d0FHamwtNVFIRElNNlVTeTU1MzE3MVJFaVRvQ1o0blVBY2o0bEFQMDRMN0dlYVJtUDloWFJKSmFEbjJjaVBHdkRDaWRudmdsSU5wSXVEdTVBU1BOdl9xN0JqUndwM3NmM1ZwcnhkN3l6N2ZWMXp6VHhtYWxtZ1RVT3NJU3k2M3otRXZPN1VUTG9iTko5NXhfNlZBT2dJVDlTbThEdDg5WGdodHF1QVkxSVlYUGRDR3Bn0gHzAUFVX3lxTE1wTGlPOUJTb2lYSXFlekRuU2N4OFI5clhHY19Dcmp0dENhQUprdFJ5Ykl4TlF4QWxaSDRhTDk2SWxiUFBUM0xZWnNHM2ZYckJtMnVjLWNIZWJiVzdsMllMN1hib0ZURzZodFhvb0kxQ3V2REljSDQ2djBlNm1RNDd4bFJwanAtN1JQUzRrQ2xQTmMtVXVjYmdqQ0NITllScF90RHNfcjVobHN0STRRblJJVWEwN1NURlFOOFZOM3gxdjF6OGRBMGZZSWo5bXI5ZUlqRXR6SjIxeW10NWprZmxHRzdQajNkdlRuOE0wMl9ncWtNTQ?oc=5",
       "source": "Athens Voice",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-28T20:32:03+00:00"
+      "published": "2026-12-28T20:32:00+00:00"
     },
     {
       "title": "HaloPSA urges self-hosted users to go offline amid zero-day attacks",
@@ -75,14 +251,6 @@
       "published": "2026-12-28T19:39:48+00:00"
     },
     {
-      "title": "Τράπεζα Χανίων: Δέχθηκε κυβερνοεπίθεση – Eπιχείρησαν να εισβάλουν σε λογαριασμούς πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxNdDlTUDFFZEpnbmNsS1oyUVVpdVFKel9sMXRzaVQ0Z1Itb3VmVDhtNmM2VVZ0T0ZYREU1aWt5NUM0SGpfcHpNWGM5Z1cya3FhcTM1ekFOTjFMbW11cVA2dElza05fMFBfamxaR19oVmRhejJhQkxSMUM4RTJZT2VXV2hPU1NkVmhHTGRRVkxVQ09lbDFndVU4Y3dlQl9ZTUx5Q3lldll1M1NkM0I2NWFTMjBjQlJ3ZUdiY01NeThvZHZGQQ?oc=5",
-      "source": "Οικονομικός Ταχυδρόμος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-28T19:05:07+00:00"
-    },
-    {
       "title": "Κυβερνοεπίθεση στην Τράπεζα Χανίων: Στόχος περίπου 100 πελάτες",
       "link": "https://news.google.com/rss/articles/CBMirAFBVV95cUxNN255NXpKVHBQUEF1VWFmellNQ0lxNVpUMndKOHhJUExGYXJsNktnanJtVUo4blBYOUQ1UC1PaDltSk1rUUJaNm9hTWI4cjkxOVcyMWNYNldvdHo5YkxELXNBV1UwU1o0Y09va01oc2VLeEtVM3hkUnRMRUhBQ3pqbERqWWJxQW12WUtDWE4xNTkxcHBmbmpacFd3NkkwT2o3bkNBZ1VXMHA1bF9R?oc=5",
       "source": "BusinessDaily",
@@ -108,7 +276,7 @@
     },
     {
       "title": "Κυβερνοεπίθεση στην Τράπεζα Χανίων – Eπιχείρησαν να εισβάλουν σε λογαριασμούς πελατών",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxNWjZYYmZMbVhjMXBaMV9XbTJIRk9XQ0tXTm9rOHhXYXZRejJJYkd0Z0EyXzhZNWh0d2Qwd2ZmNHNiS3RuMkwxU0VLSnBuOXprNzN1d1dDYXN3WUFLVGxvaEVISWZrVEluVUJ2VlpZRzFUUVE2SUs2ZXF1S2pmbjMxb0tmWUcyT043SXlQVHlrdzJUTDN0aWFhVG0xVW83MzBheHRLWGRuazFqbGFBaGNURkU3SHI2ak9nYWg4YmFqTGtORGRZQU9qTjE4UDZqeHcxbkFnWThOUFg2b03SAeABQVVfeXFMTUFqYk9lTGpnT0xvTjdTWXBzbU1qVDV5VnN5cnl5T3dWSGNLUE10WHhFUDdEQy1FNXpUMzN5Y2JjVE1BTEhlODEtMUhJRDdmZjF5bmcyREVkVVlIQjZIUldXVXZUZlQwaXZVVUpKbk5sRzBpQTlHbzhLZVpQd29seUJTYkQtMHRaSFRzVFpuMy1fTGxVb1JRRWpSZFpnUmFaV1Ayc0l2S2hSb0xESFQ3a0ZDN0o2UDhpM2dUdHRhVEwyeXhFQVZoT2ZydWNoNVRpZURLeWFUd2JoOEFZNVJ0aXU?oc=5",
+      "link": "https://news.google.com/rss/articles/CBMi0gFBVV95cUxPbEtsbmllVVVpT2pQNFA2OXpJUXM4TDdKRDZqQk9aSFNRWmJrMkhsZHl2d3czN3Q5aGNmNWFUOXhndlE2enB6eGItQzRZTklGQl92N2xVMEJ3ZWtQRjJJOU90NExRVng4UmVNN21rQ3N2V3NXcUdtc05FMTlBT2tIQ2JtdTBhbGhQczBJTTZjQjVYa0hlcjlub201bUhQMmdWQ0RMMFJoTGtSZEVvOUZkTmx1UzdQMUFmVks3N2ZnZGdzbGgzeVZpZzBkWkFYM0pSVmfSAdcBQVVfeXFMT01kODVjeEtYNUgwQy1GV0V3VGkyelFxclhSdTVsUVZTZXBhaHo4TFpYZktLQ20xcVN3WWdURjYtVVp1bC1CS1BlbTAwZURTRGd0dzBSWHQ0NGtHQ2E3SWR3QWtZdzhIcF84ckluZlQ4dDNqS3lpWnVhWDNMQzV6Q1M1QmFtODNzSTRfN0NrUjd2YzFIWVZzRGFHaldNbXdTSlNkcHpHVVJPSkRZOVpIUk5HM0NZSmpBLUJkNEpNSU9PY2pzMXFnWWhLZUlrbWtmRVc5NW54SVE?oc=5",
       "source": "in.gr",
       "tag": "news",
       "lang": "el",
@@ -147,14 +315,6 @@
       "published": "2026-12-28T17:27:24+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στην Τράπεζα Χανίων: Απόπειρα πρόσβασης σε λογαριασμούς περίπου 100 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMiwgFBVV95cUxPN1lVOW9OdE9XYlpVelJYZnVRZEJtQm5BTG8yaWYxNlB1azFmcUlOcW5LVWVkNnVXMFd4TzkwZ2ZUNldIc19HVktTQmJhUHB3RkF3azJmczRMajlMamZtaTUyMVFwZVV3aXRTTTJEOHZsU0VpeFhHMEdjOHZDWjdGR19kTElWeV9leS15WkZpVTItVkdNV0t2bjFRdFJYUFBZQW00Z041YUlSQzVua3ZPSEZxX0ZFRUtKcEYwMEpCVU9GZ9IBvAFBVV95cUxQeTVCZ09uNUQ2LW1nanFMRm9qOFEtenI2dDllZ2xtR0s3SGw0ZGFadEFYckdQRkdQbnByQ2luUXpIMk9vTExQdnNrcUxvaHItQkpCVDdVUzBkbWhmSXh2Y0RMS0hoenoyQjlsakFNMkE1SnRJX3FXaV84ZVBsUEhtcTNQZVRqTUh1UGtRdE1SdEFuM2ZTSlpMcjNfRU83OERvNzAxQzRFR00yOUZOa29ORnVpWmdPejdCUkV4cA?oc=5",
-      "source": "Ethnos",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-28T17:27:00+00:00"
-    },
-    {
       "title": "Κυβερνοεπίθεση στην Τράπεζα Χανίων - Eπιχείρησαν να εισβάλουν σε λογαριασμούς πελατών",
       "link": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxPSlI2WDhJbzh2RmktM0xWMGpIRjloaE9tcFEwbV91VEZGbmVueUJ2UWxiOUpESnRrdlIzcG5iaTd0el9CbzhIWUYxQXgtYTJxNll0QWFiOHVIaGxhUGFQQlN5V0hoY2N0QWd0YUw1RTJ0bktSTjk0UnVrU3lKeUVIX0RRQ2VERnVVbUlxSktVWGtBamtsdWc5dEQwdU9ReGlZWUhwOUxIZXpsRjNIS1JoZXRxRUt4SjVIVHBF?oc=5",
       "source": "toManifesto.gr",
@@ -171,7 +331,7 @@
       "published": "2026-12-28T17:03:27+00:00"
     },
     {
-      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Hack and More",
+      "title": "⚡ Recap: iPhone 0-Day, Halo2Shell, Uncensored AI Models, W3C Breach, Coinbase Exploit, and More",
       "link": "https://thehackernews.com/2026/12/recap-iphone-0-day-halo2shell.html",
       "source": "The Hacker News",
       "tag": "news",
@@ -211,14 +371,6 @@
       "published": "2026-12-28T16:38:27+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στην Τράπεζα Χανίων: Χάκερς επιχείρησαν να παραβιάσουν λογαριασμούς 100 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPNTdFTWRVdVdaVlZudGVoMWI1cTlQZHRMVS02dTNLdWZWazhLYmlwaERKRlRnRkctVktOX3JpXy16ZFZrcEpYZ1REV3RtTEkxXzU5QTNHQjFfT25TZlp1b1doUWFQUGUwUGFYWHFkS01DWnUtN2twRjFUem5STFRjODMzY1pkekRHYjNmRmF4eFBaRXQ1TkhnTllaV2VhY0dibmVmZ3JQZGtoNnRQTV9JVUJqMTZmWHlYMmQ2NkJwMDhseHRmaWNaVmNMbEHSAdIBQVVfeXFMT2dFWGlHekZtOXhEeVlYMXZHaElZa0dNcWJJS0t1bXFieXFOdnY2dFJVM2s1ZnhmMVJLYzF3TFljQ3RSWEt0ak1SMDdWamVBLV9xSmVQMHZ6TGwyYlA2OVpUUVRKcl9xSW1nVks2SXlTWG5nUWplemdibHMtT0Z2NWNuWU5BQVc1eHJrM2VuV28xQk93cy1MVUtaRFJhQzdlZlBsdF9OcmxmYjlPajc3RnBEaUFpOFVpQWU0YTl5dUcxRERndTNGa2ZTUlhKWEo2c2Jn?oc=5",
-      "source": "NewsIT",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-28T16:36:02+00:00"
-    },
-    {
       "title": "React2Shell Attacker Steals LiteLLM Master Key, Creates Virtual Key With $1 Million Budget",
       "link": "https://thehackernews.com/2026/12/react2shell-attacker-steals-litellm.html",
       "source": "The Hacker News",
@@ -227,52 +379,12 @@
       "published": "2026-12-28T16:27:40+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση και στην Τράπεζα Χανίων: Χάκερς προσπάθησαν να υποκλέψουν προσωπικά δεδομένα πελατών",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOMUdqUlJxbWFKS3FPbmM1eXlBXzFkaFV3Um9RYXFNVGh6YklpcXBfVnVqMFhWMUt5czdRYXc0LXlKTmpFQ3ZVNzNSQzRNejJiM3dsWF9Dc0p6Q1NKOG8zQkVEdGpKTUZtLWVTNmNDaEdzdVFFSkk2M1B0bHhsaHoyX2wwclBRWXBmZlBfbVYxR3dmNTVDeExuTW9zMXhvTUhmS21kRllLaUxkd0FrX3lLYk1zZU1reHNkQUFTTmVOUDgzSEgwMlBRODc3M3Q?oc=5",
-      "source": "Flash.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-28T16:21:36+00:00"
-    },
-    {
       "title": "Microsoft: Τέλος το Basic Authentication στο Exchange Online από το 2027",
       "link": "https://www.secnews.gr/762466/microsoft-authentication-exchange-online/",
       "source": "SecNews",
       "tag": "security",
       "lang": "el",
       "published": "2026-12-28T16:17:08+00:00"
-    },
-    {
-      "title": "Οι κβαντικοί υπολογιστές ανοίγουν αγορά δισεκατομμυρίων στην κυβερνοασφάλεια",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQNkUxRHlIYm0ybTk0c0pnak5rWkREbk9hdUZ1LU4xRWUwaHo4MmY5Nkp2VGlTeGJvY2NNYi1oNzFaU092MDBFbUNjUkdvdDA2YS1RVm5PM1NOSUVDUjl2SWxGRm9KVFl6OTNTd2NVcC1IZUNrcWtYSVBxS2VBM21vNURmMzFJWXZCZURkSjNKbFU5bmUwcXFQX0ZGTUNrdktrZmdVSmR2SkxBbldBa3fSAbMBQVVfeXFMTjdnZHhyeUkyYWJQdm5XTXp5Yk5FV0w2SnVyQVc1c3BSY1pwYUdHYWhBaTA1S293c2sycEdWVDZVRS1iTlhMaVZhMW9mbFlCb1FYUkI4d3A3YXVHeXZSNWF0N0ltaDI3TGt5ZzlwMXhyMkxJREhOdmpoOXFkV1h3bXFLU0hXdnJtOUlVTUtpVEVqYmhRMk92MHRvdXU0aGs1eGlvcmVuRnB3YmQzdWNWZFVIaDQ?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-28T16:12:16+00:00"
-    },
-    {
-      "title": "Hackers Backdoor 9 AdalFlow Releases on PyPI With Stealer That Can Survive Uninstallation",
-      "link": "https://thehackernews.com/2026/12/nine-backdoored-adalflow-releases-on.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T16:09:24+00:00"
-    },
-    {
-      "title": "CryRaster Hides 64 MB Windows Installer for CryBound RAT in npm Package's SVG Logo",
-      "link": "https://thehackernews.com/2026/12/cryraster-hides-64-mb-windows-installer.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T16:04:50+00:00"
-    },
-    {
-      "title": "Google Bans Use of Gemini to Crack Encryption Following OpenAI and Anthropic",
-      "link": "https://thehackernews.com/2026/12/google-bans-use-of-gemini-to-crack.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T15:47:05+00:00"
     },
     {
       "title": "Mistral AI discloses breach, asks users to rotate credentials",
@@ -339,14 +451,6 @@
       "published": "2026-12-28T13:28:56+00:00"
     },
     {
-      "title": "Academic publishing giant Springer Nature hit by cyberattack",
-      "link": "https://www.bleepingcomputer.com/news/security/academic-publishing-giant-springer-nature-hit-by-cyberattack/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T12:23:41+00:00"
-    },
-    {
       "title": "Anthropic: Απενεργοποίησε κρυφό μηχανισμό ελέγχου στο Claude Desktop",
       "link": "https://www.secnews.gr/762380/anthropic-apenergopoiei-kryfo-elegxo-claude/",
       "source": "SecNews",
@@ -361,110 +465,6 @@
       "tag": "advisory",
       "lang": "en",
       "published": "2026-12-28T12:00:00+00:00"
-    },
-    {
-      "title": "EZTV: Torrents με κακόβουλο λογισμικό και στο Pirate Bay – Τι να κάνετε",
-      "link": "https://www.secnews.gr/762361/eztv-hack-torrents-malware-windows/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-28T10:58:59+00:00"
-    },
-    {
-      "title": "Halo2Shell: Κρίσιμο exploit για HaloPSA – Offline υπηρεσίες",
-      "link": "https://www.secnews.gr/762277/halo2shell-halopsa-exploit-offline/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-28T10:25:00+00:00"
-    },
-    {
-      "title": "Apache ActiveMQ: Κρίσιμη ευπάθεια RCE",
-      "link": "https://www.secnews.gr/762274/apache-activemq-eupathheia-rce-websocket/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-28T10:00:00+00:00"
-    },
-    {
-      "title": "Mistral AI Vibe: Παραβίαση sandboxes με κώδικα και μυστικά πελατών",
-      "link": "https://www.secnews.gr/762271/mistral-ai-vibe-paraviasi-sandboxes/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-28T09:38:42+00:00"
-    },
-    {
-      "title": "Critical Cacti Flaw Lets Attackers Create Admin Accounts Without Logging In on Some Nginx Setups",
-      "link": "https://thehackernews.com/2026/12/critical-cacti-flaw-lets-attackers.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T05:46:55+00:00"
-    },
-    {
-      "title": "Vim: Ευπάθεια 8,5 εκτελεί εντολές με το άνοιγμα αρχείου – Πώς να προστατευτείτε",
-      "link": "https://www.secnews.gr/762264/vim-cve-2026-160591-ektelesi-entolon/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-28T04:57:13+00:00"
-    },
-    {
-      "title": "Intruder Breached Mistral AI's Vibe Sandboxes, Exposure of Customer Code and Secrets Unresolved",
-      "link": "https://thehackernews.com/2026/12/intruder-breached-mistral-ais-vibe.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T04:34:56+00:00"
-    },
-    {
-      "title": "Critical Apache ActiveMQ Flaw Allows Unauthenticated RCE on Brokers with WebSockets Enabled",
-      "link": "https://thehackernews.com/2026/12/critical-apache-activemq-flaw-allows.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T04:16:20+00:00"
-    },
-    {
-      "title": "Halo Takes Its Entire Hosted PSA Platform Offline After a No-Login Exploit for HaloPSA Goes Public",
-      "link": "https://thehackernews.com/2026/12/halo-takes-its-entire-hosted-psa.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T03:49:24+00:00"
-    },
-    {
-      "title": "Vim Flaw Can Run Commands When Users Open a Text File Despite Strict Modeline Checks",
-      "link": "https://thehackernews.com/2026/12/vim-flaw-can-run-commands-when-users.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-28T03:04:29+00:00"
-    },
-    {
-      "title": "Easypanel: δύο κρίσιμες ευπάθειες 9,9 με δημόσιο exploit – Τι να κάνετε",
-      "link": "https://www.secnews.gr/762258/easypanel-eupatheies-99-dimosio-exploit/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-27T22:58:31+00:00"
-    },
-    {
-      "title": "Vodafone data breach exposes banking details of some UK customers",
-      "link": "https://www.bleepingcomputer.com/news/security/vodafone-data-breach-exposes-banking-details-of-some-uk-customers/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-27T16:40:59+00:00"
-    },
-    {
-      "title": "Rogers warns of data breach impacting internet and TV customers",
-      "link": "https://www.bleepingcomputer.com/news/security/rogers-warns-of-data-breach-impacting-internet-and-tv-customers/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-27T15:37:46+00:00"
     },
     {
       "title": "Wireshark 5.0.1 Released, (Sun, Dec 27th)",
