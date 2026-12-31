@@ -1,7 +1,143 @@
 {
-  "updated": "2026-12-31T02:47:33+00:00",
+  "updated": "2026-12-31T11:04:58+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "Mobiliar: Παραβίαση σε στοιχεία σχεδόν 700.000 πελατών – Τι να προσέξουν",
+      "link": "https://www.secnews.gr/762949/mobiliar-kyvernoepithesi-700000-pelates/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T10:53:01+00:00"
+    },
+    {
+      "title": "Η Ισπανία κρατά ύποπτο για επίθεση στην αρχή κυκλοφορίας που συνδέεται με εργαλείο AI",
+      "link": "https://www.secnews.gr/762905/ispania-kratisi-ypoptou-gia-kyvernoepithesi/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T10:45:00+00:00"
+    },
+    {
+      "title": "J&T Banka: Κυβερνοεπίθεση με κλοπή 1,3 εκατ. ευρώ από 51 λογαριασμούς",
+      "link": "https://www.secnews.gr/762935/jt-banka-kyvernoepithesi-klopi-chrimaton/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T09:55:11+00:00"
+    },
+    {
+      "title": "Ubiquiti: Διορθώνει κρίσιμο σφάλμα παράκαμψης αυθεντικοποίησης",
+      "link": "https://www.secnews.gr/762861/ubiquiti-diorthosi-krisimes-efpatheies-unifi/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T09:30:00+00:00"
+    },
+    {
+      "title": "Η Anthropic απέκρουσε κυβερνοεπίθεση μετά την κλοπή κώδικα ΤΝ της Google",
+      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSVVxUWZnaEJUdjZxakZNWFVMOTlQYU5ySWpoa2NDZXJ2Z0JmeVBpd0dTVkdadVdKelhnS3F5ZmNIeVFYRWZZQzJmYVdDT1BLTHFxcTRmaENXN1QtZ1d2R25CN2l0VV9hN0hTYjYtRlBEd3ZZbUNIemx3MVFJWjFqWlJhS1pSdjJlZDRmT3d3Z3VQUS1fYjdldEk0ZXd0SUR5alNWZHN5eDNHVU0?oc=5",
+      "source": "Euronews.com",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-31T09:00:11+00:00"
+    },
+    {
+      "title": "37signals: Κλειδί σε δημόσιο κώδικα εξέθεσε 76.000 λογαριασμούς Basecamp και HEY",
+      "link": "https://www.secnews.gr/762915/37signals-basecamp-hey-diarroi-kleidi/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T08:57:07+00:00"
+    },
+    {
+      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
+      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-31T08:51:31+00:00"
+    },
+    {
+      "title": "CISA Flags 8 Actively Exploited Flaws in Trellix HX, VMware vCenter, and PaperCut",
+      "link": "https://thehackernews.com/2026/12/cisa-flags-8-actively-exploited-flaws.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-31T08:48:35+00:00"
+    },
+    {
+      "title": "Halo2Shell: AI hackers εκμεταλλεύτηκαν HaloPSA 24 μέρες πριν",
+      "link": "https://www.secnews.gr/762844/halo2shell-halopsa-ai-hackers-numa/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T08:40:00+00:00"
+    },
+    {
+      "title": "Google Rolls Out Post-Quantum TLS Protection for Supported Android 12 and Newer Devices",
+      "link": "https://thehackernews.com/2026/12/google-rolls-out-post-quantum-tls.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-31T08:34:19+00:00"
+    },
+    {
+      "title": "Vim flaw lets a crafted text file run commands when opened",
+      "link": "https://www.bleepingcomputer.com/news/security/vim-flaw-lets-a-crafted-text-file-run-commands-when-opened/",
+      "source": "BleepingComputer",
+      "tag": "news",
+      "lang": "en",
+      "published": "2026-12-31T08:15:23+00:00"
+    },
+    {
+      "title": "Zoho: Hackers έκλεψαν δεδομένα πελατών μέσω social engineering",
+      "link": "https://www.secnews.gr/762855/zoho-social-engineering-paraviasi-dedomenon/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T08:15:00+00:00"
+    },
+    {
+      "title": "Anthropic: Απέτρεψε επίθεση μετά την κλοπή κώδικα του Gemini – Προτεραιότητα η ασφάλεια",
+      "link": "https://www.secnews.gr/762892/anthropic-dario-amodei-apotrepsi-epithesis/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T07:55:25+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Telekom Payments: Άμεση αντίδραση της εταιρίας",
+      "link": "https://news.google.com/rss/articles/CBMitwFBVV95cUxPSzY0M1M1Si1UOGZtWVpDRWRJQXN2VnBZaEpvTDVjZmFxSkk2SEIxanBmdHBhV25LR2VHSktubW5KeGVXTG44ZVBaNEhpMWloeDFyaFhMRG05U2hJa3YwR0NwTGs0N1l6MkUxd2NCb3pJQ2EwUkNneDJHQlRzLWd6aWQ0bGpaOHpkeGh5eUpkbjYwaUUyQVZSanFkYkNzdGNvMGtWU0ExYzQxTVlGZXBndmhGSEpLWlE?oc=5",
+      "source": "STARTUPPER",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-31T07:03:32+00:00"
+    },
+    {
+      "title": "Xchanging Italy: Επίθεση έπληξε περίπου 30 εταιρείες – Deutsche Bank και Eurizon",
+      "link": "https://www.secnews.gr/762870/xchanging-italy-epithesi-30-etaireies/",
+      "source": "SecNews",
+      "tag": "security",
+      "lang": "el",
+      "published": "2026-12-31T06:58:39+00:00"
+    },
+    {
+      "title": "Ψηφιακή Διακυβέρνηση: Από τις διαστημικές υποδομές έως την κυβερνοασφάλεια – Ο απολογισμός του 2026 και οι στόχοι του 2027",
+      "link": "https://news.google.com/rss/articles/CBMi_AFBVV95cUxNVEx2dFV6QWpHTm9IM3BTR2xjenBHZXpBOGdUOGM0ejFERHZCN2Uza1BuRk13bGVLN1ZGYXJGNEhpdW1Xd1VXeVdjUWdOQW1WQTRjSzdIOVF5UVZaNlFTbHBIUmNrYVJCQlE0M19pY1FscDJqSVN4THdaOFlWRTZTLTdSak5wdXBwRUVIUkx3ZXZaZGlqRnd3VTZSbFhtZWlBNVVRSExYcDI3cXRwd015Mk5JOWdpUFJFNHM3UU1EeFd5R1lVN1BUU0RFUWtsak1VMmNnaUNfbVhrTkd0bWF1YjBnZ2h2NlJMZGg5ODc3MzBBN2ZYaGc3Yi1NbUw?oc=5",
+      "source": "Newsbeast",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-31T06:47:18+00:00"
+    },
+    {
+      "title": "Σκλαβενίτης: Δύο κυβερνοεπιθέσεις μέσα σε λίγες ημέρες - Ποια στοιχεία πελατών εκτέθηκαν, τι να προσέξετε",
+      "link": "https://news.google.com/rss/articles/CBMi3gFBVV95cUxQV3JESnF3MExQaXpBZ2g3S2taNDFYTTBfU0pscGNwNTFVNmtVVnNLZ1M3UEw3U05CZDRLcDJQYU02WGJ3VWc2c0tQSUEwcFVySno2d3FMRGpYeldubnFjZnhTQ09LeEVpUzJ4a2h2RGR5ejkzbVdzS2xyUXJ0ME9WcDZfVnRPeVFXRnQzX05xRWdNeWF2SVlTUDBUaXRZWGJ6OTl4Q2dxYm82N05Nd08wNi16WFZHUFY3QW13SlVncENsUnVha2xfV0hSazJwanFuaWNQdnloRkJKVWhubGfSAeoBQVVfeXFMTWhBTkFWbFBWUnlXeGdmV2pOSHBJV2Zac2c4d041UFAtN0NTMzl0OFhRSHhObHBVTkp2eURXR0xJYUVmd0daRk53eVJxOUdvaXR5ZWJVVGNsZ3FfY3g0UkNnV3lvM0NrZEJ4TW41R2JaUjk1OFNGUkJKaHJsb0p6RjVoSGFsYldrd3JjY3ZwNDVia3JobHVNZ2NUUktVdlM2enVKZEhPai1YWXZ6dlJ2aURhRWRqMnI5dDFmeFdwbENlYkpqanktU1hvVlhZWWdlTldKbGhKWEk4bVI2ZWlzR2dWNzZqemVKVzRR?oc=5",
+      "source": "The TOC",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-31T02:24:55+00:00"
+    },
     {
       "title": "NSA, CISA Urge Immediate Action on 3 Cryptographic Systems After AI Discoveries",
       "link": "https://thehackernews.com/2026/12/nsa-cisa-urge-immediate-action-on-3.html",
@@ -35,12 +171,12 @@
       "published": "2026-12-31T01:14:13+00:00"
     },
     {
-      "title": "AEAT: Δεύτερη διαρροή δεδομένων σε 2 εβδομάδες – Τι να προσέξετε",
-      "link": "https://www.secnews.gr/762838/aeat-ispania-eforia-diarroi-dedomenon/",
-      "source": "SecNews",
-      "tag": "security",
+      "title": "Κυβερνοεπίθεση στην ισπανική ποδοσφαιρική ομοσπονδία – Στο στόχαστρο το σύστημα Fenix",
+      "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxQZHB3cHV5dlZ4ZlZ4WjJfcjVXdGg2MTlINkV4Sm83M2dqZEl2UUlvWmEzMGFsemRyVVByMjgxMTZpc1RCYlJpVXhfLXNtS1BTeTVaeFZ1MWlzM2t1M210dVJ3UV9fc2NCSG9pLVExWjN4dW1LejJ0OXhNZUpZeE9ZM3JKX2kxbXBCS28tVXRQU2lpczZnTUtuYi1ucFlZYW13OWlDYkxiTUloUk5nMUdybUhnN2hMM1hDMGRYMV9iN20?oc=5",
+      "source": "CNN.gr",
+      "tag": "news",
       "lang": "el",
-      "published": "2026-12-30T22:54:14+00:00"
+      "published": "2026-12-30T23:43:28+00:00"
     },
     {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
@@ -51,20 +187,12 @@
       "published": "2026-12-30T22:47:28+00:00"
     },
     {
-      "title": "QEMU/KVM: Ευπάθεια CVE-2026-137688 επιτρέπει διαφυγή από VM – Τι να κάνετε",
-      "link": "https://www.secnews.gr/762833/qemu-kvm-cve-2026-137688-diafygi-apo-vm/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T21:53:10+00:00"
-    },
-    {
       "title": "Δέχθηκε κυβερνοεπίθεση η ισπανική ποδοσφαιρική ομοσπονδία",
       "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFYxekNKNlBTa3d6TGlXbHdmbEptOXF3WGlCenhFNTBiMjdpdkM3ZWE3SzZMcDZhazRGaGRDME9OekFKeXNLNUpiamV2LWEtUHJ6UlNNQ2o0N25PLXVQR1BORUw2eVJ1clJOeHVLZEhBMTlobWE1Zlp6RWtOVWV0eVlyUXZkbFV2SW5GU1l0X2gxQUJ0bTBKV19GRFpzdWZVZzRiUg?oc=5",
       "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-30T21:46:15+00:00"
+      "published": "2026-12-30T21:47:26+00:00"
     },
     {
       "title": "Η Anthropic απέτρεψε κυβερνοεπίθεση παρόμοια με της Google",
@@ -81,22 +209,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-30T21:37:54+00:00"
-    },
-    {
-      "title": "CISA KEV: Ενεργή εκμετάλλευση σε 8 ευπάθειες Trellix, PaperCut και VMware vCenter",
-      "link": "https://www.secnews.gr/762825/cisa-kev-trellix-papercut-vmware-vcenter/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T20:55:31+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην Telekom Payments: Πρόσβαση σε προσωπικά δεδομένα 275 πελατών",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxOU2VwZ2JibmlzXzRWLVJsUXU3MVlIMFlLbFdhMFVqanRZbGZmazhwV1lfWmN2em43czF3T20zb2h4X1dRWFJXYV9wdjdDdkxXLUVYX2RxVkFfellIUkZrb19OdGlTeDdTcE9xQU9Db1NoZDRUaXIxY0tRdkhxZ3VydFdZZk01OEVLeHBSZEh4TnZKNGFFTHhJSDhSMjZud3Z0d1k2M0FxaEQtYjZGV2RpZ0w4eThFOUFVbm5Ud05iMnpONzJPTFV3?oc=5",
-      "source": "Newsbeast",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-30T20:54:36+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση στην Telekom Payments",
@@ -123,14 +235,6 @@
       "published": "2026-12-30T19:20:00+00:00"
     },
     {
-      "title": "Livewire: Κρίσιμη ευπάθεια στο Laravel – Αναβαθμίστε στην 4.4.14",
-      "link": "https://www.secnews.gr/762823/livewire-rce-laravel-4-4-14/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T18:55:00+00:00"
-    },
-    {
       "title": "Google: Τι γνωρίζουμε για την κυβερνοεπίθεση και κλοπή κώδικα του Gemini",
       "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ09hbW43Ync3b0VBbVd2UlNvcnV1SXl3Rzd0blZVQkkxdTNpVTFmRlhoOVdHYl9wT0lFTEhLVnpxTnpuOGQxWHMtaHdoODFvdHo5eDFZQ0xtMnRfb3dPbFBUa1JJQnJfcnBxbzNPZUhSbEJUeEljNy13aFZhY1lINUstdWN4cjBkZ01YNkNtX2RXMFFoelRvMnhJal9lTzlzelhOcXpnOFQ2UdIBrwFBVV95cUxQaWxGSE52VGtkaHhrM0g2SkJxYnVJS1l4VUw3bk9zSFF6X2NjUXpUWFo0enJ0cmo2X05nNm41WERlTE1zY0RjTkIzdUloQkF6elBjZlhJM0l1NkVtbTlsUGdnOGEtSTVnbF9JUEthYVgtQ2NrdHlKOTVzVlZia19IREtlTlk3aDA4Z0hOcldEVlBmeFFmMFJoWktSSExvVldIcGVyR0d1WUg2UkRaOVdB?oc=5",
       "source": "Liberal.gr",
@@ -145,14 +249,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-30T17:57:16+00:00"
-    },
-    {
-      "title": "Telekom Payments: Διέρρευσαν δεδομένα 275 πελατών – Παράνομες συναλλαγές σε Payzy Pro",
-      "link": "https://www.secnews.gr/762813/telekom-payments-kyvernoepithesi-payzy/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T17:54:16+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση στην Telekom Payments - Παραβιάστηκαν στοιχεία 275 προσώπων",
@@ -219,28 +315,12 @@
       "published": "2026-12-30T17:27:36+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στην Telekom Payments - Ανακοίνωση της εταιρείας για τους λογαριασμούς που παραβιάστηκαν",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxOZVRGYXNLd0tJQ2E5Tm56QzJSa3dPeVV5NU5xRFUtYVNoM2ZaRURfaEkyNDVxVjNseVNEV3FEMDNpTUJBNEQxUHhkdTlDUGJYUElvcU90eXZtakZuZ2hhOVZkTkJ2Wm9GWngyei1JdFlYUmhYanZhY1hWV09qTmxmWUVBTVFfZkRsMmhXNmhKZmUwa2ctMTAyeXJxZk94X21CRWhkbV9yYWZjV0N5RTVEVnlvMkFPUUViSEZLRjBxdmpmelpOdVR5V0QyYTg3NW40UHc3amx3Y0VDdzBsVk04?oc=5",
-      "source": "Dnews",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-30T17:26:27+00:00"
-    },
-    {
       "title": "Κυβερνοεπίθεση στην Telekom Payments: Παραβιάστηκαν δεδομένα 275 ατόμων, παράνομες συναλλαγές σε 10 λογαριασμούς Payzy Pro",
       "link": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxPRjQ3UHE2ZE1hRzZvdFVFSWtfd3BoamdDM3QtRDUxZjZPMmtXNmdYY0gtRktfMGJ6ZVRSWU41TExzVmZyZy1uY0lMRUlYQnA4ZWtYM19vSlR2bG1meVQ0a21SWElUaVk1MnlnNU05bDB4OEszdG93MFFlWnNZRXM5RGpGWmtRb3RCUllpZV9CTGVQVXd1Nk5TZ1lnV190SXM1MmtENy1NNmxUdmN5WkxjYWNLU3ducW5tcV9yNEpoX1jSAcYBQVVfeXFMTnhpMENMX1g4eUszWFRhSUowRWUzbTNpc1FZYi1mMXRwNGdMUDEwSmFnQUJTU3RkZ0dlMklNdEU3OTloWHdFSkVVREVzbnZWX1labjBnOEMwTzRweFFSX3JWZG4xNWxTb0RyaHE4ejJ2QUNLQVdjb0EtSGYzdnVMZjEwd3RIOEJqRHJqaGVLT0s3eXAwVTJEWU14SWNQY0lWRWx6Ylc0T3RLd1pBc1p0SzdxaWJVQ1hYVlhZYjZ5OUQ1RldlbnFR?oc=5",
       "source": "Skai.gr",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-30T17:25:56+00:00"
-    },
-    {
-      "title": "Απίστευτη κυβερνοεπίθεση στη Γαλλία: Καρτούν με ροζ μαλλιά εμφανιζόταν στο σάιτ της Εθνοσυνέλευσης",
-      "link": "https://news.google.com/rss/articles/CBMiyAFBVV95cUxOMWoxTlJaS05FMjRVcGlyYk91YVo5clc4TE1KYnlPbU9sZUJpU3htNkVOV0hscmhWNDF5Tm9yQTVjYzMyZ1plM1FESHVhX1RQclZYaERKZ19MSnBGelVnOHdnVzlXXzVNcnVpaXE5WVZoc2xTWWRuRmE1eFJ1a2VUQzJCSlZwSUI3bXROWjZxSVo0UHV2ZFRwUGRXSVZ2ZWgxeUhsLVFtbDNEZVNVaEV5aFltTUEyRkNiam9XS1dyY2JQanNBTm5ia9IB1AFBVV95cUxOUlMxM3lWa1NBc2ptbktLZ2p2d29EWUMyUVRsY094VGI3SzgyOHNyc0JqZF9pVUh1U0NOcTIxLVJqUi1CQnd6LVFiQ052aDBZTklVbTI5OHc0YVgyOXVoMDcweDMtdDFKdzJILXhMMzMwbGU1ZHI1OWVXclYxMFA5dS14aERSMFhGR0NSTlFYV3lVN0dfbUIxNEZ3U0VJbVp6a2tNRHNjWHZBeEZVdzllSTRhQXBSbEdTN2dLWUpmX2UxVEJPNE9sOVdtRUlLVWZWUW1PVg?oc=5",
-      "source": "The TOC",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-30T17:24:10+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση στην Telekom Payments: Μη εξουσιοδοτημένες συναλλαγές σε 10 λογαριασμούς Payzy Pro",
@@ -267,52 +347,12 @@
       "published": "2026-12-30T17:19:00+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στην Telekom Payments: Διαρροή στοιχείων 275 πελατών – «Χτύπημα» σε 10 λογαριασμούς Payzy Pro",
-      "link": "https://news.google.com/rss/articles/CBMivgFBVV95cUxNdkIzLVdOUEpxWE1LT1IxRjVBZlRZZEMwa1NZVmZzVUpyYkVYX3hIc0M4akxEckh6d3dpWWJQQVE1ckw5cWdUN3g5YUk2a015NEstX3NJMEdqLWJFUkpZOHdma2EtZjlUbklJU2E5STlOX2NfaHJobDVTdl9Cbjk5dVBQX0MxbkdMT002RXFzLWdJRUsybjlacXdRbEZVTGZXUkF0ZWd1cWNLa1dBeXNIUWVfaGF0bnhLWkw3azJ3?oc=5",
-      "source": "AlfaVita",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-30T17:16:21+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην Telekom Payments",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQYUdXUlJ1ZXRtNmtNcEx4MDlsc01XUzktSHN1a3JUUldhYW1yZDVfS0c4ckhicFYyMnQ0bDBBOGd1TnNJTmV0bk1qX2lFWWhmZFlKakk4bVgtQXRoV2dINVM4NERSMDE2WUFMdTR6T0JjMl9ndWNoUktfTTRZcHB0dTYySW5QOU9XeHVQOE9CZ09QWTJ5c1lFQTE4X01BS2pjQjNGaWhFdHPSAa4BQVVfeXFMTTN4OXdueVJ5YnZkakJmZlhMd2kyWXVCWnpZeGxzQTJyLXdya3dqWkladHd6eW1DWE1XQllNUEF4MFJPZzRRUFhkbmgxUGIzMmlHUHJybExRRWFsNFM1UjlBMGkyQXRHdWJOTjRBRlI5RVpYbWF1OWVCVGNTcEsyUmRtbXVGUEFKWUpEeUotWDVMLVlKWXl0bzZHdGNSckFubFdPTFVjSDNXd0duUWxn?oc=5",
-      "source": "News 24/7",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-30T17:13:00+00:00"
-    },
-    {
-      "title": "Η Γαλλία προειδοποιεί για περισσότερες διακοπές στο διαδίκτυο λόγω κυβερνοεπιθέσεων",
-      "link": "https://www.secnews.gr/762782/gallia-proeidopoiei-epitheseis-diakopes/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T17:04:55+00:00"
-    },
-    {
-      "title": "Citrix NetScaler: 94 συνεδρίες σε 8 δευτερόλεπτα – Τι να κάνετε",
-      "link": "https://www.secnews.gr/762806/citrix-netscaler-cve-2026-19490/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T16:57:20+00:00"
-    },
-    {
       "title": "Princess Cruises phishing emails use real customer booking data",
       "link": "https://www.bleepingcomputer.com/news/security/princess-cruises-phishing-emails-use-real-customer-booking-data/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-30T16:31:42+00:00"
-    },
-    {
-      "title": "Electroline: Χάκερ ισχυρίζονται ότι έχουν στοιχεία 57.000 πελατών – Τι να προσέξετε",
-      "link": "https://www.secnews.gr/762796/electroline-ekviasmos-hackers-pelates/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T15:52:31+00:00"
     },
     {
       "title": "People Remember how you Make them Feel, (Wed, Dec 30th)",
@@ -345,14 +385,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-30T15:07:26+00:00"
-    },
-    {
-      "title": "Bank of Valletta: Τρίτη ημέρα χωρίς e-banking – Εκτέθηκαν στοιχεία πελατών",
-      "link": "https://www.secnews.gr/762784/bank-of-valletta-kyvernoepithesi-e-banking/",
-      "source": "SecNews",
-      "tag": "security",
-      "lang": "el",
-      "published": "2026-12-30T14:53:16+00:00"
     },
     {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
@@ -427,22 +459,6 @@
       "published": "2026-12-30T07:57:59+00:00"
     },
     {
-      "title": "CISA Flags 4 Actively Exploited Flaws in GLPI, CAREL and Nu.Validator Behind W3C Breach",
-      "link": "https://thehackernews.com/2026/12/cisa-flags-4-actively-exploited-flaws.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-30T05:18:45+00:00"
-    },
-    {
-      "title": "Apache Software Foundation Breached via Public Syncope Demo, Exposing Backups and Credentials",
-      "link": "https://thehackernews.com/2026/12/apache-software-foundation-breached-via.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-30T02:38:42+00:00"
-    },
-    {
       "title": "Why One-Size-Fits-All AI Governance Fails in APAC",
       "link": "https://www.darkreading.com/cybersecurity-operations/one-size-ai-governance-fails-apac",
       "source": "Dark Reading",
@@ -465,22 +481,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-29T20:36:45+00:00"
-    },
-    {
-      "title": "Hackers exploit critical RCE flaw in ByteDance AI agent",
-      "link": "https://www.bleepingcomputer.com/news/security/hackers-exploit-critical-rce-flaw-in-bytedance-ai-agent/",
-      "source": "BleepingComputer",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-29T19:17:32+00:00"
-    },
-    {
-      "title": "Google Confirms Hackers Stole Gemini 4 AI Model Code in Christmas Cyberattack",
-      "link": "https://thehackernews.com/2026/12/google-confirms-hackers-stole-gemini-4.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-29T16:11:48+00:00"
     },
     {
       "title": "ISC Stormcast For Tuesday, December 29th, 2026 https://isc.sans.edu/podcastdetail/10232, (Tue, Dec 29th)",
