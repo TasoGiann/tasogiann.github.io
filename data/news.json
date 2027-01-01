@@ -1,7 +1,47 @@
 {
-  "updated": "2027-01-01T00:44:12+00:00",
+  "updated": "2027-01-01T08:27:02+00:00",
   "failed_sources": [],
   "items": [
+    {
+      "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
+      "link": "https://thehackernews.com/2027/01/foxit-confirms-admin-console-breach.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2027-01-01T07:02:29+00:00"
+    },
+    {
+      "title": "Zapier Breach Exposes Customer Records and May Have Compromised API Keys and Access Tokens",
+      "link": "https://thehackernews.com/2027/01/zapier-breach-exposes-customer-records.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2027-01-01T06:54:38+00:00"
+    },
+    {
+      "title": "CISA Orders Federal Agencies to Patch HaloPSA by January 3 Amid Active Exploitation",
+      "link": "https://thehackernews.com/2027/01/cisa-orders-federal-agencies-to-patch.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2027-01-01T05:47:13+00:00"
+    },
+    {
+      "title": "Ζημίες 1 δισ. δολαρίων από την κυβερνοεπίθεση στον κολοσσό των σούπερ μάρκετ Woolworths",
+      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTXMyQnFjdmhiaENuazVhUmN1UktEeHRTYWk3Wk9EQk9hZkhmQ3dldFdIZWFiUktlSVZUSHFjNkYxUXN5OVBxeS1NUEswVzB0LXNHVzd2Rmh3VjF2WHlGakh1MjQ1cXVYbFljSlRFVWNSTlRCM1I2QkpLOVVwdHdhMzljNVZuR211MFhwcHR1QlpTNFBLQWF0Q2xQSTZpSmxQVWdUcDRGQ0dpWGtGamc5RGMzclc3WXJuZjNhTlNoeEpwcThjc29wS3pMWEZCT1BZRFk4VFJTRQ?oc=5",
+      "source": "Neos Kosmos",
+      "tag": "news",
+      "lang": "el",
+      "published": "2027-01-01T02:47:30+00:00"
+    },
+    {
+      "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
+      "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
+      "source": "The Hacker News",
+      "tag": "news",
+      "lang": "en",
+      "published": "2027-01-01T02:03:26+00:00"
+    },
     {
       "title": "Κυβερνοασφάλεια: Το νέο hot trend στα Χρηματιστήρια",
       "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXIwTkpmRHhxM0FDRmUyeU9BN1ZYRHk2bkEzZ1pmZ293aDdoUjVVLVBiNmlzcnVrVEVxVEVVLUpmSDRzX1lRNXZxTktQLUlDenNRSUtMTUVLRzQtVVNaYWhtekNiSW9NV3NBWTl5cjZWc080Zkk3MHgwRWhmUHVjbmRDb9IBiAFBVV95cUxQXzlSUkFJNzRuZmtFTTUtVmZ1TzlJX2d0NDE5d2E4TEtiNlNEcU5xTEJDRkdMWUJXVUY5cHlzeTVLYVZ3cmZwaU16dkg4TWJaMW9CX3RWZVAwZG1kOXBHc1FrcUdfNi04LXRPZ01nN1NzQl95ckc4V2J1OW5yN3JTYk9ETV9sU3FQ?oc=5",
@@ -19,20 +59,12 @@
       "published": "2026-12-31T20:56:54+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στον γαλλικό ιστότοπο διαχείρισης ταυτοτήτων – Ανεστάλη η λειτουργία του",
-      "link": "https://news.google.com/rss/articles/CBMi1AJBVV95cUxOM09ULUJkVjY3YkpZQ2F2RkJKSUVMWXVCV24xS2cxLUV2czBxRlQwcld6YXRHb3pMM2duc1BCREFxN1FKVUhNS2FoT3ZaMW8zdEw0RkNxVTA2cnNnZkZueDI0NFNkTXk4dlRHLWJHdno3dElacFJuc2NIN2ZuaS1wOUJjT0RLWVBQZmMyd1JKYmxjZEVGVDRJVHdBdXdHSjgyWXRQM0VSY1djR0Jwa09mb3Q3Q3hYYnI2dmxTSmF1MFIxaVR6WHJ6NWxueDV4a09yQndvTDVMSFNLUk5ER1BiQS1zekhCb0VZbW1WaE1tRERpeFJaYlVPSjhMRzBNUC1PZy1RWmdfOEFWS1ZGWDJLbHQ3WnNPWUZGTXBmRU4yX24wRC1TOE5WQVZBU1RJbXNod3g3SzB0NUp0MENrV0ZBQlQ2dGpaQng1X1VrdHFZQVRtbU5G?oc=5",
-      "source": "Europolitis.eu",
+      "title": "Γαλλία: Κυβερνοεπίθεση στον ιστότοπο διαχείρισης ταυτοτήτων",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGJLUHJ2MXkyTDU4UlhqazFZNGp3V1Y2SFJwZUYtYXk2UENfbUZyc0JmRG41Q2d4TXhvdlNzRW51dDJVYllCRm5yUlVxa3NTLVdkVjVyYjlGZDFsWFZJNjVpR1FWcHJyVjJpUTBhbGRGWXpMdFdDaTREaGtrY0lCSzMwSUhrSmNvaktwSlI5Y0JyZU52S0QxdmZZaWFCVVhYemx5eHlrbw?oc=5",
+      "source": "kathimerini",
       "tag": "news",
       "lang": "el",
-      "published": "2026-12-31T18:33:35+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Γαλλία: Εκτός λειτουργίας η πλατφόρμα έκδοσης ταυτοτήτων, διαβατηρίων και διπλωμάτων οδήγησης",
-      "link": "https://news.google.com/rss/articles/CBMihgJBVV95cUxOdkpQOVo3NjBMX3ZFWTdVLXJfZjVpb0NrczdWYjF3dkQzcVoxeUlIMy0tcUlhcjc2OGhxMXRWNldXc3lTTVZHVEJlRVo4WjRZd29MdzRQb3lQLXdwUHJXUUdQaTVrZlZKRy1QenJHVzdBWHVsRThZbW5NRG12TjgtS09LZW14NlV6LXRjMHRrajhwOVdDX3pkRnkxbjFkVWYyRHNMMU5xRW51WFQtSExRR2hxTGRwbVlNbFV1QWQwLXdhaUJrZkV1NHV5VS1qRTdybVFhNXpnUEtBTExYaE5uVDBXamhlejNmZndudlVnZTZnZTRUNEJiMS1ReW8xVWNMeDY2bm1n?oc=5",
-      "source": "ANT1 TV",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T18:16:30+00:00"
+      "published": "2026-12-31T20:07:21+00:00"
     },
     {
       "title": "Γαλλία: Εκτός λειτουργίας η πλατφόρμα έκδοσης ταυτοτήτων μετά από κυβερνοεπίθεση",
@@ -75,20 +107,20 @@
       "published": "2026-12-31T17:27:06+00:00"
     },
     {
+      "title": "Η Electroline επιβεβαιώνει κυβερνοεπίθεση – «Δεν επηρεάστηκαν κωδικοί και στοιχεία τραπεζικών καρτών",
+      "link": "https://news.google.com/rss/articles/CBMiygFBVV95cUxQSHM3Rnp5SVlab0FQdHNYcmxkcEgwaU1oLXY2S0hYZW0xUENkejNuMjVJVC1QUUFQODg2ZUd1S3MzQTRCX0hkbnJNbTJPUmRhSnJYalBNU3BmSmtKZ0s5dEh6RXJNSVFNUDJqb045bjI1ZzM3dzVhbmM5ZlBIV3EwSmJCZnJhT2RKbVRGSDg0dDNjaUV5cTRoSkxrSktBUkJhSFdiOHktNWMtTlhUMFBUUjBJMXhiXzVka1FkU0dEQTNNakZMQUdNNGNR?oc=5",
+      "source": "Ink.com",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-31T16:56:00+00:00"
+    },
+    {
       "title": "Γαλλία: Εκτός λειτουργίας η πλατφόρμα έκδοσης ταυτοτήτων και διαβατηρίων μετά από κυβερνοεπίθεση",
       "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQYkdlRGlyTVFWLXRCc2dMaFpXeGhnd05zanUyUDBlWUU4NEJEN0pHcVA5MzdmWHFrMDdtMkF6MlVtSXYwSk1FbU1xWkRXS1dFdUVZbEVsQmJRUWxYUWloTWVQeUNrNmR6S0ZwQ1Itbmd3T2ZoWjUxcUh3WjgtN2x1UEdZZTRmd1NpSm90WFdfTW1jMks4dl8wcHZJOXNsVGxMLUZWYkwtdXduWDRPV0RNNGZlcmo4ZkpYcjZFVUE1UEI1c3VBUTcw?oc=5",
       "source": "mononews.gr",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-31T16:55:30+00:00"
-    },
-    {
-      "title": "Κυβερνοασφάλεια: Σε επιφυλακή η ΚΤΚ – Τι πρέπει να προσέχει το κοινό",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxQWnpOdWhjQVVoWEZ3ZHBHT2VNc2JCNXZGbWhBV3Nldi15S0F6bTRESGFmNkNZalhOQWQwdlFFNUh5MDFBclhfenVqT3UyWDdHZndPcGRMdTYwRlBZbWpCQkc1d2l2SHlBNEVNa0V4MlIxOE80eWVNZUdBTTB5aWVPN0RtcVVoT2ZjN28zOEFwOS1WMkNNWG1RZGhaeUFWeWZQazNuYzVqS2VLdHhjcUE?oc=5",
-      "source": "Sigmalive",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T16:49:18+00:00"
     },
     {
       "title": "Κυβερνοεπίθεση στη Γαλλία: Εκτός λειτουργίας η πλατφόρμα έκδοσης ταυτοτήτων, διαβατηρίων και διπλωμάτων οδήγησης",
@@ -105,14 +137,6 @@
       "tag": "news",
       "lang": "el",
       "published": "2026-12-31T16:35:00+00:00"
-    },
-    {
-      "title": "Γαλλία: Ανέστειλε τη λειτουργία του ο ιστότοπος διαχείρισης ταυτοτήτων έπειτα από κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMiowJBVV95cUxQM2ZVb1FvT3plek9pUXI3R2piN1hrQUV6TWFuelYzZG5scEE0QUdJZElnUXpDNHBoZUwwM0dlT0tGZkxIVmVndU5jd1V0VnlOU1RDNHpwX0U0Y1FWUnNNT3lJUlE2WjIyVlVRRTNhMDFFcVhER1VjcE96WXVNR1p4bjZGWDZ2NkFXTnUyek9DWElpRHBFdGQwOVJtWFRaVnZmV0NoOENINi1aaWxXcFJDY19BZ29QYkxPekNLTzlTNG82dnlkVGhLNF9VaDY4SHNrRzUxS2JPLTZWMHdSajFBNEtpN0cwUmU0SVhBbFExMFBGSTdDczRwRDFvX2lsdzFrTHhXbVBWckdxZzdhTnRJZHJfaFV6em55ZmE4c2tBaFJsUlk?oc=5",
-      "source": "Skai.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T16:21:25+00:00"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -227,28 +251,12 @@
       "published": "2026-12-31T14:00:00+00:00"
     },
     {
-      "title": "Κυβερνοεπίθεση στο Πανεπιστήμιο Λευκωσίας: Ομάδα της Αρχής Ψηφιακής Ασφάλειας αναλαμβάνει δράση",
-      "link": "https://news.google.com/rss/articles/CBMi0AFBVV95cUxORmh5a1FhWkd2akprRV9wVzQ1bjlFdWRUdkRrUFpkek9nX1ZiRVhhVzJwSEdPTzREbGRYUmlmYVIwNFJINnpBQmQ4NlhIT3RmaDdNM3Z0UVRlTk9QWkpRTk1ObklucXJUV1JqYWJtTnRxVjR3YUtQTlh3RkItUV9aSV94LWg3QXdQWUlpdnJGeG1iT3R1Rm9pMkdIRWF5SGh0WURtZlNXdDM1b2ZUYWRaelhZeXNqX3NZNWN5N3dsVzFPYjRYczE3ZTVueUZNT18t?oc=5",
-      "source": "ΠΟΛΙΤΗΣ",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T13:35:00+00:00"
-    },
-    {
       "title": "Κυβερνοεπίθεση στην TUI: Στο στόχαστρο χάκερ προσωπικά και τραπεζικά δεδομένα πελατών – Τι να προσέξουν οι ταξιδιώτες",
       "link": "https://news.google.com/rss/articles/CBMiiwJBVV95cUxNWkE4b0NTaEtPZEFjcExZWHk3YUN5QURhdnM4QWR3YVZQR0tRWFQ1bXhQUHpvVTVuNUF2QkVvM3o3eldHdjVod3l3OUZ2UndVUUFJYXNwWVhTVmMyMURFbmR5eFdGcWgzbnhibHV2S2hBcl9Lc29YbmlGZUpFZlhRQUlicy1iZGVMcnFZMWs4VUhTREJ1ajR3cV8xSy1sYWtJVWRxMDg5cjJlRVoxZXZ3YkFZR3BSWXdPdURkV3NkZ3V2dTZrS2pCanFhaVFpbnVoeENWYUt6VnRRRjdjcVR0UUx3NVFnWDBYaXpUYXc5WUpoUEEyRmtVUXRWU1U4Y3h4WW8tMVJ4MW9xUWs?oc=5",
       "source": "ANT1 TV",
       "tag": "news",
       "lang": "el",
       "published": "2026-12-31T13:20:54+00:00"
-    },
-    {
-      "title": "Γιατί ανησυχεί τους ειδικούς η κυβερνοεπίθεση στη Google: Ο φόβος για τα «κλειδιά» των AI μοντέλων Gemini και οι κίνδυνοι για την ασφάλεια",
-      "link": "https://news.google.com/rss/articles/CBMikAFBVV95cUxPSmxWUkZDdEhUVnFGdXNnOF9qbVBoX21RUXVSd0twbkJValI3SmhHYi1BeWdJb1ktMExmSlplSGFlVFdtQjR1aXFvZzdPcEh1SDFsbkRhWE9mbmQ2QmNCbXlEbkh2N0VjcUFtUWI1bGotZ3JTZlFPS2h2Y0U2VjUtTDllM0kzeDV6VnYwN1dSQ20?oc=5",
-      "source": "iefimerida.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T12:52:51+00:00"
     },
     {
       "title": "CSE: Ιταλικές τράπεζες κλείνουν το e-banking από απόψε έως τις 4 Ιανουαρίου",
@@ -313,14 +321,6 @@
       "tag": "security",
       "lang": "el",
       "published": "2026-12-31T09:55:11+00:00"
-    },
-    {
-      "title": "Κουρουπάκη: «Η κυβερνοεπίθεση στον ΕΛΓΟ-ΔΗΜΗΤΡΑ εκθέτει το κράτος και απειλεί τους ελέγχους για τις παράνομες ελληνοποιήσεις",
-      "link": "https://news.google.com/rss/articles/CBMiZ0FVX3lxTE5FaVlabVktVjg4QzFRMGVVRjJaSEZFQ0FaR2Z2WjRyVnJ0RVczOFNYMEJRWXhrbHU4QUJtUlhLMnV2T0M0eW15ZXRqMTI4TjJwN0l3Q0ktUFVBVGRteXVmZkdDbkNaZ1E?oc=5",
-      "source": "ΝΙΚΗ",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T09:47:59+00:00"
     },
     {
       "title": "Ubiquiti: Διορθώνει κρίσιμο σφάλμα παράκαμψης αυθεντικοποίησης",
@@ -403,28 +403,44 @@
       "published": "2026-12-31T02:17:50+00:00"
     },
     {
-      "title": "Zoho Confirms Hackers Stole Customer Data After Compromising Two Employee Accounts",
-      "link": "https://thehackernews.com/2026/12/zoho-confirms-hackers-stole-customer.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-31T01:18:44+00:00"
-    },
-    {
-      "title": "AI-Assisted Hackers Abused HaloPSA Ticket API Weeks Before Halo2Shell Disclosure",
-      "link": "https://thehackernews.com/2026/12/ai-assisted-hackers-abused-halopsa.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-31T01:14:13+00:00"
-    },
-    {
       "title": "NSA confirms weaknesses in ECC, DSA, and Diffie-Hellman cryptography",
       "link": "https://www.bleepingcomputer.com/news/security/nsa-confirms-weaknesses-in-ecc-dsa-and-diffie-hellman-cryptography/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-30T22:47:28+00:00"
+    },
+    {
+      "title": "Δέχθηκε κυβερνοεπίθεση η ισπανική ποδοσφαιρική ομοσπονδία",
+      "link": "https://news.google.com/rss/articles/CBMipAFBVV95cUxPaFYxekNKNlBTa3d6TGlXbHdmbEptOXF3WGlCenhFNTBiMjdpdkM3ZWE3SzZMcDZhazRGaGRDME9OekFKeXNLNUpiamV2LWEtUHJ6UlNNQ2o0N25PLXVQR1BORUw2eVJ1clJOeHVLZEhBMTlobWE1Zlp6RWtOVWV0eVlyUXZkbFV2SW5GU1l0X2gxQUJ0bTBKV19GRFpzdWZVZzRiUg?oc=5",
+      "source": "Μακεδονικό Πρακτορείο Ειδήσεων",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-30T21:47:26+00:00"
+    },
+    {
+      "title": "Η Anthropic απέτρεψε κυβερνοεπίθεση παρόμοια με της Google",
+      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxPZnNiVklEbWg0bFMwVWJQb2ZndTd2VWJ5aWo2bnZQUzRra3NFbXZZNUFIUVdMNzdWMldYNm83QzFYSWpqRE9BLTEyM0hTS09PZC1UbHozV3l2bWx1MThEVXoxQkhGUDduRnlQWk1WM05ST1hGb2tjbmc5NVFjR1VCM0FxQnhQZUJFOU5QZmxjVTVSVGRuV2ZLN0c0SFpWaDg0dTJJVW9RQU4?oc=5",
+      "source": "ΤΟ ΒΗΜΑ",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-30T21:42:00+00:00"
+    },
+    {
+      "title": "Google: Τι γνωρίζουμε για την κυβερνοεπίθεση και κλοπή κώδικα του Gemini",
+      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxQQ09hbW43Ync3b0VBbVd2UlNvcnV1SXl3Rzd0blZVQkkxdTNpVTFmRlhoOVdHYl9wT0lFTEhLVnpxTnpuOGQxWHMtaHdoODFvdHo5eDFZQ0xtMnRfb3dPbFBUa1JJQnJfcnBxbzNPZUhSbEJUeEljNy13aFZhY1lINUstdWN4cjBkZ01YNkNtX2RXMFFoelRvMnhJal9lTzlzelhOcXpnOFQ2UdIBrwFBVV95cUxQaWxGSE52VGtkaHhrM0g2SkJxYnVJS1l4VUw3bk9zSFF6X2NjUXpUWFo0enJ0cmo2X05nNm41WERlTE1zY0RjTkIzdUloQkF6elBjZlhJM0l1NkVtbTlsUGdnOGEtSTVnbF9JUEthYVgtQ2NrdHlKOTVzVlZia19IREtlTlk3aDA4Z0hOcldEVlBmeFFmMFJoWktSSExvVldIcGVyR0d1WUg2UkRaOVdB?oc=5",
+      "source": "Liberal.gr",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-30T18:03:41+00:00"
+    },
+    {
+      "title": "Κυβερνοεπίθεση στην Telekom Payments - Παραβιάστηκαν στοιχεία 275 προσώπων",
+      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdlVBR0ZlSkxHbF91bmxudllnZ3UzTzluZGFXLTQ3cGNFRUVxd096cW9FN0VycWp2YWxNR056QjlwTE8xLVZFZEhzNWhnMUwwY0dXMTVYZ1pNVlEyb1JQRGVPR2IxMERRMTNZS2NiVkhZM3VUZ3NYQzNDUWJCNDNhWmstYUpCNTBKMER2NC1tdUUtY21lY0JuYkNIaExsMEtMLWpKbDVlTQ?oc=5",
+      "source": "LiFO",
+      "tag": "news",
+      "lang": "el",
+      "published": "2026-12-30T17:48:29+00:00"
     },
     {
       "title": "Princess Cruises phishing emails use real customer booking data",
@@ -449,22 +465,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-30T15:26:18+00:00"
-    },
-    {
-      "title": "Hacker Exploits Critical Citrix NetScaler Flaw to Obtain 94 Unauthorized Sessions in 8 Seconds",
-      "link": "https://thehackernews.com/2026/12/hacker-exploits-critical-citrix.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-30T15:18:58+00:00"
-    },
-    {
-      "title": "Ubiquiti Patches Critical Authentication Bypass Flaw in UniFi Routers, Gateways, and Firewalls",
-      "link": "https://thehackernews.com/2026/12/ubiquiti-patches-critical.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-30T15:07:26+00:00"
     },
     {
       "title": "Africa, Latin America Face Cyber-Risks as Digital Transformation Accelerates",
