@@ -1,78 +1,16 @@
 {
-  "updated": "2027-01-01T23:44:52+00:00",
-  "failed_sources": [],
+  "updated": "2027-01-02T06:31:32+00:00",
+  "failed_sources": [
+    "Google News GR"
+  ],
   "items": [
     {
-      "title": "Μάλτα: Τι συμβαίνει στην Τράπεζα της Βαλέτας μετά την κυβερνοεπίθεση που δέχτηκε",
-      "link": "https://news.google.com/rss/articles/CBMirgFBVV95cUxPa0JtQTFyUzNjRlAyQ3NRUnhtRkZhT01TVElXZzlPclZHSWIwbVUzaXFoRGJZWjZUVEdYUUl1Q2VBOEV5Sm8xeEc5UHh4aEM2WWJGQmNNQzhHcHpYQlZUZzhid19XemN4NHZxSWlpcHkyb2VyeFRPZ3VCTWQ0UExnbzluM2Y1OE9tMGtEc3lDVkNNVWw4MExXU1J1MlZQQlFqWHFGRkdGNWVqSmZSVWc?oc=5",
-      "source": "Rosa.gr",
+      "title": "New d0wnp0ur Exploit Kit Targets iOS 27 Users Through Hacked Websites Without User Interaction",
+      "link": "https://thehackernews.com/2027/01/new-d0wnp0ur-exploit-kit-targets-ios-27.html",
+      "source": "The Hacker News",
       "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T20:51:31+00:00"
-    },
-    {
-      "title": "Binance: Αναστέλλει υπηρεσίες του Wallet μετά από κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMiqAFBVV95cUxQT2F5dUEyVWpFUGxab3Q2c3Nydlc1Q1hKVVZ2bkQ2bnNkZzFyMmFyNlBCZ1QwMm5hMG9SNFllYU5aSGNOMExLX2ZFX2xfd0IxX0tIcHBhek9sS3U1RVdnVml0dE1lbWRyTTJCZWYybThxeW0xR1daRVY0Yk5BbEg3bUZMOHYyMURaSUMzQ2VMUThfWW5PcmxCamc4MTFsdnpxcG82RjNkQ0HSAa4BQVVfeXFMUHoyRjVSdlVyVXhRWnluWURsa2QxTmxybzJ4YzNzV0NmbmJ4S1o1a0dVTnREa2t1djhUa0t3ZmRwTkljaVpjWTNybW5Ja3kyUEVlcFIzbWpSUi1PTXlKQWh3V0VFeklkSXZsbmNmQUNSdzVTRDZneHlkZ2hQdkY4cFV4WVlCOFVveUd0aXlnMzBWbF9SUVZUejJlMU1nazFpelRYMDlkYm9wSHRKZ3Z3?oc=5",
-      "source": "Sofokleousin.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T20:41:04+00:00"
-    },
-    {
-      "title": "Κυβερνοασφάλεια: Ο κόσμος αντιμέτωπος με τον κίνδυνο ενός γενικευμένου ψηφιακού μπλακάουτ το 2027",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxOTjZSM1VNZFBwLXhrV0tfTUxubWRXMTFmWXhvWFJpQ3lNd2hHMFdiVlZocUpuLXFaa1dlSW0xWVRNU0JHcm5LNWVEX1VkWmRlZ0FEZzZTbFVCa08wcW11cG9VWlBkbjdOcGd0V3RUX1dXQklmTVFzTjR4ZjZzZmRXMmhaaURBOTdUUGdVY2JyamtHWERzeXhmc0R0RzkxdnNBT2hNQUdZRnVlVFcybXBLUFB2czV1cE5oUV84RW8yaFYybzZzM2xWdHBQUXrSAdIBQVVfeXFMUDhCMkRYcnFuTW9fWS1SUFMwQ0d5YTdGWnpBOUdieTNMRm5FampBTUpISTBybTdjSURYT0RzMDBUc283Ni1RQzU3T3JwbThmMVVDVGJacTVyZnE4SHJrVjJSQjJIV2d0RTBrQlFoR2NrZkVlUElRR3JKN2RYRHJiX1hIbEh4NDNLVk5xSWhwOFRHQ3hacDBvYnllSURtdlJnUXVrdjdKcjI1Q1daZkVmM2pvV0xTNlZ4VEMwcFc3NlBiRF95MG01TkpJd2NUcDZiYVFR?oc=5",
-      "source": "newmoney",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T18:55:36+00:00"
-    },
-    {
-      "title": "Μια κλοπή άνευ προηγουμένου – Τι γνωρίζουμε για την κυβερνοεπίθεση στην Google, οι δύο θεωρίες και οι κίνδυνοι",
-      "link": "https://news.google.com/rss/articles/CBMi6AFBVV95cUxOZWJHUXZkeTBBa01xY2xwbHFTaWlZZU5INDgwWGphTEpXRVhmeXl2akFrUUFkV1ZVb1o4ckxqeXJxWVpSTV9ydFI5Mmx0a1pxMjNHRkg5ekFvbG0wTTlmZ29LNFhxQXl3NlBhWEkxd2JpVUY2MGVqLUxPdHN3YnNCdjVLUzBpWi1NbzNnU091UHlIVG1HTzVBOWdYTW9CUlZ5N3BNYlktbXBpOEhEdVZkY2diSnpvUGZkLUp2b3BjTEFJdnh5NnBJNVVhWC10cWVyR2NUQzIyRGpHSWtPa2VwMWZrdjROTVVx0gHuAUFVX3lxTFA1Skd0UWloOWxaNlFJLVBGeXl6Zk5SLUFURWgtWGUwRzJvN2NEanpxSEFDRVZiblNTQW1Lb1BPZmlLTVN0cXpYaE5PdXVOWWp3VDVVTnZxX0wwWW9pejRpbFQtbUZQcHNsS01HVTRvb2E4Y21yQVlKa1NtVGUzRkpmLUZoZlFId014cWtxaHJ2YlhjSkNoR25lUmVLTVl3VWkxZUhfRDZoa09vdWZxaVJON2xvMnhWQWlvM29DV0VZak5ZRTZBYjE4aFVpeGdoY1Vjd3ZPZWZXLW1Vdll6R0lCckFIT1lTZTBMUVdFT2c?oc=5",
-      "source": "in.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T16:54:22+00:00"
-    },
-    {
-      "title": "Binance: Ανέστειλε τις υπηρεσίες του Wallet μετά από κυβερνοεπίθεση",
-      "link": "https://news.google.com/rss/articles/CBMiqgFBVV95cUxOVzVxVTAyM0lkQUdJOHhJeFp2VTVOaTVyWl85MVkwNUtHRWl6X3N1dElaRXE1ek5wUnNEUDR3UnI1cGczVUkzNHIyd1FRUUNrYkRhaVF2VDk5Tkpmckk0V3ZzU0ZxSXY1T0podjdvYS1iYzRmYmRQb0hjYUxPSEtHUmJIdXpfM2Y1eWp0SDU4YllTbEJRUHpmLVFHU0t2WFhzSWhBUGd0Z0VIUdIBrwFBVV95cUxQeXVpM3dtSUtxRVc5ei1WclB1TGRraFNhT01OOXNjNU9NZ1lBak1jcnZGYnFnZ29xdXdPN0lkN1ctMWwzMUlubDM1Z0FiWkJlaGxVNGxsbXMxZkFnTG9OV1VIM0RRaktFaDlyejlnTGFubGIwbjBibFJwM292NFdiSDNJZzhHdXBsZ3hIdkV2bE1xb1hYdjlRaGVvcm5UOG90R2J1dHFMaGR3dU4xOXNN?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T16:50:29+00:00"
-    },
-    {
-      "title": "Γερμανία: Κυβερνοεπίθεση στο CDU με μηνύματα κατά του Μερτς",
-      "link": "https://news.google.com/rss/articles/CBMiowFBVV95cUxPU2E3VEYtTDdXdTNleTJBNkZ5anYwRE5FR181Nllwd0NXclM4MFl2WHkwS01zQm4wR195NnA1b2lmZk92QkVZVXhZaGpMWmdOXzl0amJ6NWxTWlpMdWtOUGRMX2hONE52LWdJdm1Vb01XNUxfZ25RckNER2pzSkNvcXQ5eXBBOHotaFhfemgwa1dLUEVWS3Z5VzNMNDRjb2F1dF9R?oc=5",
-      "source": "PowerGame",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T16:17:57+00:00"
-    },
-    {
-      "title": "Γερμανία: Κυβερνοεπίθεση στο CDU με αιχμές κατά του Μερτς",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQZFBIZ2loTHhqZXBQcFFWbEdyTHZfdFhXYUU4dHF1Vk9zaTExZWk3aXNoTllfdXNsN2Vrak9aVS0wc2pHenA3ZlBZeGVPZzh3Z0tzRGh3dXJSaTh3UE5BdWVLekVORTYya1lRc1BER0J1cGpiTEdDXzN6dlpnc2tkRHdiWTJsT2czS2JrSHFndUc4TXBkb0paVER2VQ?oc=5",
-      "source": "Οικονομικός Ταχυδρόμος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T15:28:04+00:00"
-    },
-    {
-      "title": "Η Ρωσίδα χάκερ που καταζητείται για κυβερνοεπίθεση σε ψυγεία σούπερ μάρκετ - Καταστράφηκαν τρόφιμα αξίας εκατομμυρίων",
-      "link": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxQSE16MjJRSHhHYnZzRkZ1TFdIZ1NKSHBHSmZfNHdtMDBJNEZVd0Jscm11RDdSNWNyZTh1LVJXNUkyM1JWcllCWm5UbUowLVhHM1FhemhrTlJjZEszTGRFRFd2X0o2MkIxYnBXZlpyM1JuOVV5QlhhaC1nYlh0VGtibkdBM0tDbGtJd1FpR2gxM2dvNW5pc1dkYUpaN19oU2VQMTFjdU1aQmZSaGlDcGs3a0tvaTBTdk90cl81eW14TFJjb00yaVZqd3lUU2ZSUzlDd2E3Y1ZGNXhNU2RsNGtJ0gHaAUFVX3lxTFBZSUI4eG9SLW9IeEpOXzlFR3U1MGpmNE9CMk53QjRPUmtGdTRPTW9MellYYi00ZG9MbnVTb1M0Q1BGUkpkazlIS1Qzd0pER183OTNQZk9jQWFRTk55UlVGbEZsMTVvWF9Yd09aSnI4bk1KUkdyUGdicEZiQUM3MlFyYkxPcHc4RXhrVnF6LVd1Vm5UNWxSQ05NbC1OTW9xSHR0eDRUc0t6UlgzMjc3TFNlLVNmeGRXc0ZWclc3Y1VhY1Ffd0lkME9uNVFxS2daSkd0ZkZSVU94SkVn?oc=5",
-      "source": "Ethnos",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T14:03:00+00:00"
-    },
-    {
-      "title": "Tech: Πέντε μεγάλες απειλές για την κυβερνοασφάλεια το 2027",
-      "link": "https://news.google.com/rss/articles/CBMihgFBVV95cUxPcDQzMU1RdXhxMTNHRjBqeFRSSUNPS2E3dDJleFBfM0RmaDQ2NVE0eE1YNVloSXBKVlNGNUg4Ni0wUjFFLUVlREU5Z29kSmJLMnB3b3hSVUpDcUJCUU92cnpvUTJ0MUFBc0psUHJoSFB4dl9tdUhWMlhqVXhtSy1LUzBPTzVOQQ?oc=5",
-      "source": "Pieria24",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T13:36:07+00:00"
+      "lang": "en",
+      "published": "2027-01-02T01:52:58+00:00"
     },
     {
       "title": "New iOS exploit kit \"d0wnp0ur\" targets iPhones to steal session cookies",
@@ -89,38 +27,6 @@
       "tag": "threat-intel",
       "lang": "en",
       "published": "2027-01-01T13:20:57+00:00"
-    },
-    {
-      "title": "Νέα Υόρκη: Σε ισχύ ο νόμος για την κυβερνοασφάλεια – Υποχρεωτική αναφορά κρίσιμων περιστατικών εντός 72 ωρών",
-      "link": "https://news.google.com/rss/articles/CBMi0wFBVV95cUxPUGVfTG5RU2dRMkt6REpTUk5iQVBWa19CbV9KMW51dlNOdnRiN1pxc3VNTGlSU1Q0SWctbFgtbGVnT292QkRSTVREc1NDZzBXZ2pEcndEczdKVmltLUNFc1JfaFByX1ViaFV4cmoxZC1kMk96bC0zMUtWMFZZdlBCcXBhVjk0Z3dESXdLNWM1Y0NWa2FHUjhtLWxQU1JjNUhBUlU0U3hQVlhvTm8xV3BpVUtpaDJiWlAyVW1SaTBvdE1jWEJpM3J4NnhQQk1Cbk16R1hn0gHYAUFVX3lxTFBaU2diNm05b2RQRV9zZXFTRFFNemhoQkU2bFp0RXg3WlNkYkFLR0NEaU5ITWpiNDJfZGQ2bWd0aXpIbXdJVVJBdUZmTXVOT2JYRTdEY3R1bkcwWW8yeUs0aHBjbDZvc2JEWEVvN2R2c1pOMGVVVVhuMzBhSDB3U3lHNW53Vkp1ckdoSVpCd2JqUFRVeW9ySTdwamJIX2xIWUo5ZnlraUZZSHZMVnZuUl9wZHAwanV0TG1BRHV3cDlaZW1MSnRGeWR0TGtyMjF5OHNNM01uYkNMVg?oc=5",
-      "source": "ertnews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T13:01:21+00:00"
-    },
-    {
-      "title": "Κυβερνοασφάλεια: Πέντε μεγάλες απειλές για το 2027",
-      "link": "https://news.google.com/rss/articles/CBMipgFBVV95cUxPN3RDdE1Lc3g4MzVOWHZTdWVISFJNbm15NmFmMG5oR21PZ0tGTjNSdU8ycnduYS1yTjRaM0h6ODN0SnJKR0huZmtuRG1JcGhJWHBMMXNITG0teEJHcjlxNGhmbGdMZHZaSFlRMmVGeWV0Mklsa3hQcldYSUZzeFdLT3gxVmJGSk1MQTl2WHprN2UwakMtUGZhRUM0M3l2RW4tT3AtSFJ30gGrAUFVX3lxTE15NTFYSE1iNVpuNEpXcWdadC1aQkxPdFNlMG83TEwtdURhUFNWcHBteW92TTJ3R3FvLVhVaVBtQ2pZSU9RMnY3eHVSNlUyVmZsSDBiTDVHd0xmOWZCNDlQMzZrUjExNlhESmVNQlF5SGU3WE9fYjktRTlaN1pCS2xuTDZTc2d1WXd4cXMzN0VoVHRHdWRvVWtWOTZLWWVNSlkwc2JwX08yZ1VqYw?oc=5",
-      "source": "ertnews.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T13:00:42+00:00"
-    },
-    {
-      "title": "Τρεις ημέρες μετά από κυβερνοεπίθεση σε μεγάλη τράπεζα – Τι συνέβη με τα ΑΤΜ και τις καταθέσεις",
-      "link": "https://news.google.com/rss/articles/CBMi2wFBVV95cUxOc0hsb2FvWjNlb2prbm9MbWpEb19FV21MQjlZZzJPMExQM0xOVGkxWVF4a2ZocUpHNV9HWVc1eUQ3UmJRTGNiZW4yMHJLZkFOeU1GamVnNUFTbHZ6c2swcFJ5MDcxVWI1bDRHZ0dmNTFoOTJSLTBiSlpVREMycmFsVlNVQldXc2pHb2I4VkdvM1plY2FDZURNZ3piWUZ2b1JiN284bUpHbm5LbXI0OXB6VnZxTTc0ZjBETVNYbXNoeHZLeGJfVkRoUWNCVnVzMFB2VHZoNXJ3WjZ5VE0?oc=5",
-      "source": "Dnews",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T12:24:19+00:00"
-    },
-    {
-      "title": "Από τις κυβερνοεπιθέσεις στη NIS2: Το νέο κόστος για τις επιχειρήσεις",
-      "link": "https://news.google.com/rss/articles/CBMirwFBVV95cUxOSUJUQ2RvRnNpc2hoZ0NsYUJ2WU5DRHk5Y2ZkNk5lY0I1YW9PdzZHY0k0QTRndFlIRjVrcmJUc2U2TUdIRVZDVmx1TFRackZDUlJjQnZEM01GRFBHbzZ3YmduaXNPWWtwYVQ1OXQxcURMcldFSFFObXJjRzJ0bUxaTWEtb2VEdVB0SUxwRTZ5b20tc0EtZjVYemZIQzlQdEh1MW1HYXF5TjN1MkJYZHBB?oc=5",
-      "source": "BusinessDaily",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T12:04:03+00:00"
     },
     {
       "title": "AI-Powered Autonomous Pentesting in 2027: Why Proof of Exploit Beats Vulnerability Count",
@@ -147,14 +53,6 @@
       "published": "2027-01-01T10:32:44+00:00"
     },
     {
-      "title": "ABB: Η κυβερνοασφάλεια πρέπει να γίνει βασικό κριτήριο επιλογής βιομηχανικού εξοπλισμού",
-      "link": "https://news.google.com/rss/articles/CBMixwFBVV95cUxQZlVWVFQxenV1QTlGTWFoVnFZU3g0SUh3WFR6NzRKT09RYXJtcTN3Sl9leENvb09YUDVPLURfVU01a3RVUlFwX1JuN1BnbzVKRDlfNlpGTHpkVmJtaGNuTGdMVTdEVDFTUUtHRUlCaWdjZzRDcjBiMkZMVlRaYkwweHd5RFM3NWFiZGhjaDlRclhYX2lRU1hia0Uwb21rSENFbm5hZ1BqeUM1SWhQQ2ZQaXRZWUQ0ODA4RWR5TXJLTnkyTS1jQmE4?oc=5",
-      "source": "Οικονομικός Ταχυδρόμος",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T10:17:15+00:00"
-    },
-    {
       "title": "Google Ads στέλνουν χρήστες iPhone σε ψεύτικο site που κλέβει κωδικούς – Τι να κάνετε",
       "link": "https://www.secnews.gr/763036/google-ads-iphone-pseytiko-site-streaming/",
       "source": "SecNews",
@@ -177,22 +75,6 @@
       "tag": "security",
       "lang": "el",
       "published": "2027-01-01T09:54:08+00:00"
-    },
-    {
-      "title": "AI και κυβερνοασφάλεια: Οι νέες απειλές του 2027, το κόστος για τις επιχειρήσεις και οι επενδύσεις δισεκατομμυρίων",
-      "link": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxORnpJc29TcEdZS05xUlJDVVE4TFhsam0zS2twVnhlWUtnT0xQYWk5TVE0SVIwSkJhYVBHeXlUZ190MzBvcnV5dFFmSnN4T0pzaURCOFFUc0FPQVE1bnVkWjEycG9ERkV0elgtcjVCN0gwRXdYci0yM3BBUThTVGV6WnJFUTdYWV9RT2RzajRzRFRoZVZlSVZoaXVqeUV2VkhWTTRBYlRQMVBpa0RqaFFDbEk1ZGxZSERYY2lzZXg4bXhRMDRQcUE2MnlvUEZqVkoyYzNrdVFRNHVUSXBiTllSWmRXcUlhbmFwZkFRbGQ1Q3hodERw0gH6AUFVX3lxTFBURUVJSUhWa3U4UTgzcmJLMjM3Um83Zmw3SUp5cDhrWkpPVVJiaTZaX1Z3MUZ2elA4bXBQTmNONnNZdUJOb0FjVUdoSkU1bVdlc2szNDFlYjRvcEt3emMxdjItbFhSTlBsX2pQQXFKQU44YnV4V09EYXhDcDdnbVhtLTVnMkFDRTYxOXpYU2drOU4wNjNzb0NGRUZsd21IN2VyUGwydTR3a2lFd0tVcDlpbWlHa05wM2NRSDE4a0pzamtoX2RwZ2M1MXBtb01XNlREamNOV1ZMY1lSYlV5QlpUX0tIRjRGeTRsLXdQMzIxZ3JwbWlmRVJEU3c?oc=5",
-      "source": "newmoney",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T09:30:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην TUI: Κίνδυνος διαρροής στοιχείων διαβατηρίων",
-      "link": "https://news.google.com/rss/articles/CBMimwFBVV95cUxQVUtaMUVZbWo0OWFRR3d5Wk8wVFJUa0RnV1BqRlA1b3FxVTYtakxqeFhUODY2OWJ0Z0ZSbTBYYnJnWVFESjFXUGJxMG8xRzR3ZHRNTV95cWw4aTViOGtOeFhYQklJWHhfV3Mya05kS0I0eVJFX2lkT00yWjVlYnI2UGVaR081TU0ycjdabmhydmZkWTlQUGdLa3BWaw?oc=5",
-      "source": "Techblog",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T09:00:03+00:00"
     },
     {
       "title": "Foxit Confirms Admin Console Breach, Urges Microsoft Entra Users to Revoke App Secrets",
@@ -219,14 +101,6 @@
       "published": "2027-01-01T05:47:13+00:00"
     },
     {
-      "title": "Ζημίες 1 δισ. δολαρίων από την κυβερνοεπίθεση στον κολοσσό των σούπερ μάρκετ Woolworths",
-      "link": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxPTXMyQnFjdmhiaENuazVhUmN1UktEeHRTYWk3Wk9EQk9hZkhmQ3dldFdIZWFiUktlSVZUSHFjNkYxUXN5OVBxeS1NUEswVzB0LXNHVzd2Rmh3VjF2WHlGakh1MjQ1cXVYbFljSlRFVWNSTlRCM1I2QkpLOVVwdHdhMzljNVZuR211MFhwcHR1QlpTNFBLQWF0Q2xQSTZpSmxQVWdUcDRGQ0dpWGtGamc5RGMzclc3WXJuZjNhTlNoeEpwcThjc29wS3pMWEZCT1BZRFk4VFJTRQ?oc=5",
-      "source": "Neos Kosmos",
-      "tag": "news",
-      "lang": "el",
-      "published": "2027-01-01T02:47:30+00:00"
-    },
-    {
       "title": "ThreatsDay: FBI Data Breach, Record OpenSSH Fixes, AI-Run Ransomware and 17 More Stories",
       "link": "https://thehackernews.com/2027/01/threatsday-fbi-data-breach-record.html",
       "source": "The Hacker News",
@@ -235,44 +109,12 @@
       "published": "2027-01-01T02:03:26+00:00"
     },
     {
-      "title": "Κυβερνοασφάλεια: Το νέο hot trend στα Χρηματιστήρια",
-      "link": "https://news.google.com/rss/articles/CBMigwFBVV95cUxPLXIwTkpmRHhxM0FDRmUyeU9BN1ZYRHk2bkEzZ1pmZ293aDdoUjVVLVBiNmlzcnVrVEVxVEVVLUpmSDRzX1lRNXZxTktQLUlDenNRSUtMTUVLRzQtVVNaYWhtekNiSW9NV3NBWTl5cjZWc080Zkk3MHgwRWhmUHVjbmRDb9IBiAFBVV95cUxQXzlSUkFJNzRuZmtFTTUtVmZ1TzlJX2d0NDE5d2E4TEtiNlNEcU5xTEJDRkdMWUJXVUY5cHlzeTVLYVZ3cmZwaU16dkg4TWJaMW9CX3RWZVAwZG1kOXBHc1FrcUdfNi04LXRPZ01nN1NzQl95ckc4V2J1OW5yN3JTYk9ETV9sU3FQ?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T22:00:00+00:00"
-    },
-    {
       "title": "Virginia declares state of emergency over escalating AI cyberattacks",
       "link": "https://www.bleepingcomputer.com/news/security/virginia-declares-state-of-emergency-over-escalating-ai-cyberattacks/",
       "source": "BleepingComputer",
       "tag": "news",
       "lang": "en",
       "published": "2026-12-31T20:56:54+00:00"
-    },
-    {
-      "title": "Γαλλία: Κυβερνοεπίθεση στον ιστότοπο διαχείρισης ταυτοτήτων",
-      "link": "https://news.google.com/rss/articles/CBMipwFBVV95cUxOdGJLUHJ2MXkyTDU4UlhqazFZNGp3V1Y2SFJwZUYtYXk2UENfbUZyc0JmRG41Q2d4TXhvdlNzRW51dDJVYllCRm5yUlVxa3NTLVdkVjVyYjlGZDFsWFZJNjVpR1FWcHJyVjJpUTBhbGRGWXpMdFdDaTREaGtrY0lCSzMwSUhrSmNvaktwSlI5Y0JyZU52S0QxdmZZaWFCVVhYemx5eHlrbw?oc=5",
-      "source": "kathimerini",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T20:07:21+00:00"
-    },
-    {
-      "title": "Γαλλία: Κυβερνοεπίθεση στον ιστότοπο διαχείρισης ταυτοτήτων",
-      "link": "https://news.google.com/rss/articles/CBMilAFBVV95cUxQbUI3RnMxYmpBNXFBY0o4WXIzMVRvMlFuWVJqQ3VpOWZNZDkwRUctQkNHd1k1dm9KYkVZTzluaVM0NU1DaTBUUEpXa2FBU1Z0QlNxLTFqUXRsejg2NWJwOHNzX2RJOUVKb2w2N0JKS2ZRMjFhZkJfbFl5Q2ZSb1pfSEhYV3RjZnVjUXdIeHFrS2QyenpQ0gGaAUFVX3lxTE9CdkZFaU5KMXl3R1ZhdVlUV3R2VnJYWTRFLTNfaEk0VWE1V2ZVS3hMaXAxOWtlTEZ5OTgwN1NndTdHR2pSNEh6M0dmRG44T1F6bEZzeUdmeUZBRTF2RGJFS1Z0TlBwTkIyOENxcXFpVHBfN2RYYkhyRE9SM1ZmYlZHbTdqaVNsQzF4Wjc0ZEk1UVBmaExjOEw2anc?oc=5",
-      "source": "News 24/7",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T17:37:00+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στη Γαλλία: Εκτός λειτουργίας η πλατφόρμα έκδοσης ταυτοτήτων, διαβατηρίων και διπλωμάτων οδήγησης",
-      "link": "https://news.google.com/rss/articles/CBMi8gFBVV95cUxOZG4wbmNqckpuTVFMNHRmVXg4cUl5SEpDS2JhbjZGTFVtblBEV1FieGZjWldkQTFQZ2dxNWdpWTRodWZEWWlwY3puYkZJY3gtemFDTnExWkc3eWNNZkRKaHJqS1RIcGVTV2FHUlBDczJNY3JzVXdWaEJPdFJsdGNUTWdHQU44LVktMTZWdkIwX0YxSWc3a2swRzcxSTljMEJRMThnd1RPcC10NjNyQWN2U2VXOVBuUGtkSkJCbWFxTzM3M3RfeDFwTWpmN0p3dmpOWVRFc3dFeHJfRkdNWVNyRzF1aVNlVHo3em5DalVvcTJod9IB9wFBVV95cUxPRk5lakZYMENIMlZDOWEyTGkwU3lQYkkxQ0RwOWdQWWVNSFF4V0VIZks2S19Da2xhM05JS1NkSjZvRDY5V3diLUdJRVN6TDhwcWxsS0p1SWpycFM3bHM1THRJWndPMkttZG9VVkNhb1ZIRFlrbm5rQXhaZElzMHFFOTVUVzctay02TEN4TVIwRkU3Q2tTb08tMFdHNlNqZTZZSzFWSGJ2YkVoR2ZEcERTVXY4eUR6YmdISmxqR3JHMk9qNkFncUNTZUpSLTFCd3lNV1NMNC1VS3piYUkyMUhOakZpdDBvSVlEUzN6R3duZnctN3RsMlRN?oc=5",
-      "source": "ProtoThema",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T16:37:52+00:00"
     },
     {
       "title": "Anthropic confirms failed cyberattacks amid Google AI breach",
@@ -299,22 +141,6 @@
       "published": "2026-12-31T15:17:26+00:00"
     },
     {
-      "title": "Αυστραλία: Κυβερνοεπίθεση κόστισε 647 εκατ. δολάρια σε αλυσίδα σούπερ μάρκετ",
-      "link": "https://news.google.com/rss/articles/CBMitAFBVV95cUxQcnhrVTJuSXI2dU5jbmM3LS04X0FiWXA0UGdmdGlkanR6X3E2V19Sc04tS1A1VzFrcS1ScWpZa1pRcnpSbzY1ME9LbHlOSDlnMzU5VnZPcW1MZ1RmUXZFVlpaTFBXZzc5TmdCcjdPMUJoSEZWU1dyU3MxX0dMQ0ZjZ043dDBhVHZKMnk5eHJaVlBxQ2d3VWdvV0VQSW0ydjRmbUVNZ0E4VDV1a1RiNjNCWVVYMEnSAboBQVVfeXFMT1ZxTEhadU5TNmo0ZHhUcnhpamZ1ZTRseGNGdTBRNF9fcW1sN3c2T0FpZG5hSzRBM2s1UE41Q2duak02djVxdEZOQnBhSXlDYzFHRmh2dmVtaTF6VDRaMEFXZkhabi0tLXMtazBoQkhOSzR5dDFxbjBXYUpBWVIxSlZ4eEs5aURQUUlaZkh4a1pOY1Q5TVpWSlNkVUdFUUd4SXdkSmswdjlCT0piN0N3RnIwQk5LN3lTdjR3?oc=5",
-      "source": "Liberal.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T15:13:14+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση κόστισε σε σούπερ μάρκετ στην Αυστραλία 647 εκατ. δολάρια",
-      "link": "https://news.google.com/rss/articles/CBMifEFVX3lxTFBYNk8xZjdDX0ptaXpISHg3UkpTVXZHdTNzZzhkc1BMUnJOU04wcmR3cUczekdzcVJKVFF1ajlqSE5QR21MZUtKMjV4NHJlUVhOZ09KNWphOTZrbnhOWTF0VWZFaVcyZHZZRkJtSzNDVnRKdTg1RzF4V2FjUVk?oc=5",
-      "source": "iefimerida.gr",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T15:02:01+00:00"
-    },
-    {
       "title": "GitHub Actions: Κρίσιμη ευπάθεια στο control plane απειλεί CI/CD",
       "link": "https://www.secnews.gr/762976/github-actions-efpatheia-control-plane-cicd/",
       "source": "SecNews",
@@ -337,14 +163,6 @@
       "tag": "news",
       "lang": "en",
       "published": "2026-12-31T14:30:54+00:00"
-    },
-    {
-      "title": "Κυβερνοεπίθεση στην TUI: Στο στόχαστρο τα προσωπικά δεδομένα των ταξιδιωτών",
-      "link": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPek9MaHMyVUFZUWtkUW1jUjZVdnpkZl9ZMkwxVGQ2NnZSdkltRnNKQ3l5c2QwdzFqYXhmU20tOUVhcWtxR19fMG4xcE9VV2w2a0FnUFNGNUg1Vzc3Wld2LVMtSHRNWmt5N0FrUW9sdktQajRPeFNKUVhzaHN4a1AtMlljTkZsZ3FZWEVhRzJtY0hiclNpbGVVM3FybXRzYWQ1UXFRek5NaTdOaHlrMnlBRTZ5TGt2NmJ3SkpteHoyajB2a2R4dDFrd19mYU3SAdIBQVVfeXFMTnhuUm1rWVFUMGFScGFrRjQtSTVmb2dOVlhXbUpkeFhWRXRDaTBZU05zTkpzX2l2QXltUnI0V1BIRUo1SHQ4Q2IzdlJuYk5ITHBwYTZudTRKaXlFSmJydTdydnBsck9RUDZoTTFCZURPVG1jVWNNOW9UODZmdGNlNkRHUkphM2VsRkhuZHZIRmRzZ2xXckZCRVMzYlpxZ1k1UmNxWkR4T2lkdFE2b2Y2cFlabk43S1UzVGYtRkEyMmV2V0JRTnNfbGF1Q1pZemsxWkR3?oc=5",
-      "source": "Athens Voice",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T14:27:00+00:00"
     },
     {
       "title": "The Good News: Cybersecurity's Bright Spots in 2026",
@@ -425,22 +243,6 @@
       "tag": "security",
       "lang": "el",
       "published": "2026-12-31T09:30:00+00:00"
-    },
-    {
-      "title": "Η Anthropic απέκρουσε κυβερνοεπίθεση μετά την κλοπή κώδικα ΤΝ της Google",
-      "link": "https://news.google.com/rss/articles/CBMiqwFBVV95cUxPSVVxUWZnaEJUdjZxakZNWFVMOTlQYU5ySWpoa2NDZXJ2Z0JmeVBpd0dTVkdadVdKelhnS3F5ZmNIeVFYRWZZQzJmYVdDT1BLTHFxcTRmaENXN1QtZ1d2R25CN2l0VV9hN0hTYjYtRlBEd3ZZbUNIemx3MVFJWjFqWlJhS1pSdjJlZDRmT3d3Z3VQUS1fYjdldEk0ZXd0SUR5alNWZHN5eDNHVU0?oc=5",
-      "source": "Euronews.com",
-      "tag": "news",
-      "lang": "el",
-      "published": "2026-12-31T09:00:11+00:00"
-    },
-    {
-      "title": "Anthropic Also Faced Cyberattack Similar to One That Led to Google’s Gemini 4 Code Theft",
-      "link": "https://thehackernews.com/2026/12/anthropic-also-faced-cyberattack.html",
-      "source": "The Hacker News",
-      "tag": "news",
-      "lang": "en",
-      "published": "2026-12-31T08:51:31+00:00"
     },
     {
       "title": "New Vim flaw allows Linux, macOS command execution when opening files",
